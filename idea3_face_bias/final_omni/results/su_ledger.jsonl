@@ -60,3 +60,4 @@
 {"job": "24677872", "name": "drv", "partition": "gpuA100x4-interactive", "hours": 0.95, "rate": 4.0, "submitted": "2026-11-27T09:24:51"}
 {"job": "24689963", "name": "drv", "partition": "gpuA100x4-interactive", "hours": 0.95, "rate": 4.0, "submitted": "2026-11-27T11:15:29"}
 {"job": "24691536", "name": "drv", "partition": "gpuA40x4-interactive", "hours": 0.95, "rate": 2.0, "submitted": "2026-11-27T12:24:45"}
+{"job": "24693112", "name": "drv", "partition": "gpuA100x8-interactive", "hours": 0.95, "rate": 6.0, "submitted": "2026-11-27T13:37:02"}
