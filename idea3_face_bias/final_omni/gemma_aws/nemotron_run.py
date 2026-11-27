@@ -62,6 +62,11 @@ def setup():
         print('Downloading Nemotron (about 62 GB)', flush=True)
         q.sh([str(q.PY), '-c', f"from huggingface_hub import snapshot_download as s; print(s('{WEIGHTS[0]}', revision='{WEIGHTS[1]}', ignore_patterns=['media/*'], max_workers=16))"], env=e2)
         (q.HF / '.weights_ok_nemotron').touch()
+    if not (q.HF / '.radio_ok').exists():   # vision code the model loads from a second repo (pinned, as cached on Delta)
+        rev = '0057b339059c0b9e1b4ba996f975410ebbfdfcc8'
+        q.sh([str(q.PY), '-c', f"from huggingface_hub import snapshot_download as s; print(s('nvidia/C-RADIOv4-H', revision='{rev}', allow_patterns=['*.py', '*.json']))"], env=e2)
+        ref = q.HF / 'hub/models--nvidia--C-RADIOv4-H/refs'; ref.mkdir(parents=True, exist_ok=True); (ref / 'main').write_text(rev)
+        (q.HF / '.radio_ok').touch()
     out = subprocess.run([str(q.PY), '-c', 'import torch, transformers; print(torch.__version__, transformers.__version__, torch.cuda.get_device_name(0), torch.cuda.get_device_capability(0))'],
                          env=e, capture_output=True, text=True)
     print('environment:', out.stdout.strip() or out.stderr[-800:], flush=True)
