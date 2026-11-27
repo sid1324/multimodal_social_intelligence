@@ -1,0 +1,512 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+
+Loading weights:   0%|          | 0/1407 [00:00<?, ?it/s]
+Loading weights:   9%|▉         | 131/1407 [00:00<00:01, 1132.36it/s]
+Loading weights:  17%|█▋        | 245/1407 [00:02<00:12, 94.13it/s]  
+Loading weights:  21%|██        | 295/1407 [00:03<00:13, 79.71it/s]
+Loading weights:  23%|██▎       | 325/1407 [00:03<00:14, 72.20it/s]
+Loading weights:  25%|██▍       | 345/1407 [00:04<00:16, 64.48it/s]
+Loading weights:  26%|██▌       | 360/1407 [00:04<00:15, 69.76it/s]
+Loading weights:  27%|██▋       | 375/1407 [00:04<00:15, 65.73it/s]
+Loading weights:  28%|██▊       | 387/1407 [00:04<00:16, 61.03it/s]
+Loading weights:  28%|██▊       | 397/1407 [00:05<00:17, 57.39it/s]
+Loading weights:  29%|██▉       | 407/1407 [00:05<00:16, 62.09it/s]
+Loading weights:  30%|██▉       | 416/1407 [00:05<00:17, 56.69it/s]
+Loading weights:  30%|███       | 425/1407 [00:05<00:17, 56.04it/s]
+Loading weights:  31%|███       | 432/1407 [00:05<00:18, 53.15it/s]
+Loading weights:  31%|███▏      | 441/1407 [00:05<00:17, 55.56it/s]
+Loading weights:  32%|███▏      | 448/1407 [00:06<00:17, 55.07it/s]
+Loading weights:  32%|███▏      | 457/1407 [00:06<00:20, 45.97it/s]
+Loading weights:  34%|███▎      | 473/1407 [00:06<00:18, 49.59it/s]
+Loading weights:  35%|███▍      | 489/1407 [00:06<00:15, 58.64it/s]
+Loading weights:  35%|███▌      | 496/1407 [00:06<00:16, 55.89it/s]
+Loading weights:  36%|███▌      | 505/1407 [00:07<00:15, 56.89it/s]
+Loading weights:  36%|███▋      | 511/1407 [00:07<00:17, 52.51it/s]
+Loading weights:  37%|███▋      | 525/1407 [00:07<00:12, 68.45it/s]
+Loading weights:  38%|███▊      | 533/1407 [00:12<02:24,  6.07it/s]
+Loading weights:  38%|███▊      | 540/1407 [00:15<03:19,  4.35it/s]
+Loading weights:  39%|███▊      | 544/1407 [00:15<02:53,  4.98it/s]
+Loading weights:  39%|███▉      | 551/1407 [00:21<05:33,  2.57it/s]
+Loading weights:  39%|███▉      | 554/1407 [00:22<05:00,  2.84it/s]
+Loading weights:  40%|███▉      | 562/1407 [00:24<04:59,  2.82it/s]
+Loading weights:  41%|████      | 573/1407 [00:25<02:58,  4.68it/s]
+Loading weights:  42%|████▏     | 584/1407 [00:25<01:55,  7.15it/s]
+Loading weights:  42%|████▏     | 595/1407 [00:25<01:18, 10.37it/s]
+Loading weights:  43%|████▎     | 606/1407 [00:25<00:55, 14.35it/s]
+Loading weights:  44%|████▍     | 617/1407 [00:25<00:41, 19.11it/s]
+Loading weights:  45%|████▍     | 628/1407 [00:25<00:31, 24.54it/s]
+Loading weights:  45%|████▌     | 639/1407 [00:34<03:19,  3.86it/s]
+Loading weights:  46%|████▌     | 644/1407 [00:34<02:55,  4.34it/s]
+Loading weights:  46%|████▌     | 650/1407 [00:43<06:30,  1.94it/s]
+Loading weights:  46%|████▋     | 653/1407 [00:44<05:50,  2.15it/s]
+Loading weights:  47%|████▋     | 661/1407 [00:44<04:04,  3.06it/s]
+Loading weights:  48%|████▊     | 672/1407 [00:48<03:55,  3.12it/s]
+Loading weights:  48%|████▊     | 674/1407 [00:48<03:39,  3.33it/s]
+Loading weights:  49%|████▊     | 683/1407 [00:57<06:49,  1.77it/s]
+Loading weights:  49%|████▊     | 684/1407 [00:57<06:43,  1.79it/s]
+Loading weights:  49%|████▉     | 694/1407 [01:06<08:35,  1.38it/s]
+Loading weights:  49%|████▉     | 695/1407 [01:07<08:23,  1.41it/s]
+Loading weights:  50%|█████     | 705/1407 [01:09<05:47,  2.02it/s]
+Loading weights:  51%|█████     | 716/1407 [01:10<03:22,  3.41it/s]
+Loading weights:  52%|█████▏    | 727/1407 [01:10<02:08,  5.30it/s]
+Loading weights:  52%|█████▏    | 738/1407 [01:10<01:25,  7.81it/s]
+Loading weights:  53%|█████▎    | 749/1407 [01:10<00:59, 11.03it/s]
+Loading weights:  54%|█████▍    | 760/1407 [01:13<01:35,  6.79it/s]
+Loading weights:  54%|█████▍    | 764/1407 [01:13<01:26,  7.47it/s]
+Loading weights:  55%|█████▍    | 771/1407 [01:23<04:58,  2.13it/s]
+Loading weights:  55%|█████▌    | 774/1407 [01:24<04:30,  2.34it/s]
+Loading weights:  56%|█████▌    | 782/1407 [01:33<07:20,  1.42it/s]
+Loading weights:  56%|█████▌    | 784/1407 [01:34<06:47,  1.53it/s]
+Loading weights:  56%|█████▋    | 793/1407 [01:44<08:44,  1.17it/s]
+Loading weights:  56%|█████▋    | 794/1407 [01:45<08:29,  1.20it/s]
+Loading weights:  57%|█████▋    | 804/1407 [01:49<06:20,  1.58it/s]
+Loading weights:  57%|█████▋    | 805/1407 [01:49<06:03,  1.66it/s]
+Loading weights:  58%|█████▊    | 815/1407 [01:58<07:21,  1.34it/s]
+Loading weights:  58%|█████▊    | 816/1407 [01:58<07:07,  1.38it/s]
+Loading weights:  59%|█████▊    | 826/1407 [02:07<07:51,  1.23it/s]
+Loading weights:  59%|█████▉    | 827/1407 [02:08<07:37,  1.27it/s]
+Loading weights:  59%|█████▉    | 837/1407 [02:17<08:01,  1.18it/s]
+Loading weights:  60%|█████▉    | 838/1407 [02:17<07:45,  1.22it/s]
+Loading weights:  60%|██████    | 848/1407 [02:26<07:39,  1.22it/s]
+Loading weights:  60%|██████    | 849/1407 [02:26<07:24,  1.25it/s]
+Loading weights:  61%|██████    | 859/1407 [02:32<06:24,  1.43it/s]
+Loading weights:  61%|██████    | 860/1407 [02:32<06:10,  1.48it/s]
+Loading weights:  62%|██████▏   | 870/1407 [02:39<05:50,  1.53it/s]
+Loading weights:  62%|██████▏   | 871/1407 [02:39<05:33,  1.61it/s]
+Loading weights:  63%|██████▎   | 881/1407 [02:44<05:15,  1.67it/s]
+Loading weights:  63%|██████▎   | 882/1407 [02:45<05:05,  1.72it/s]
+Loading weights:  63%|██████▎   | 892/1407 [02:51<05:13,  1.64it/s]
+Loading weights:  63%|██████▎   | 893/1407 [02:52<05:04,  1.69it/s]
+Loading weights:  64%|██████▍   | 903/1407 [02:56<04:14,  1.98it/s]
+Loading weights:  64%|██████▍   | 904/1407 [02:56<04:11,  2.00it/s]
+Loading weights:  65%|██████▍   | 914/1407 [03:01<04:08,  1.98it/s]
+Loading weights:  65%|██████▌   | 915/1407 [03:01<03:57,  2.08it/s]
+Loading weights:  66%|██████▌   | 925/1407 [03:05<03:34,  2.24it/s]
+Loading weights:  67%|██████▋   | 936/1407 [03:09<03:07,  2.51it/s]
+Loading weights:  67%|██████▋   | 937/1407 [03:09<03:03,  2.56it/s]
+Loading weights:  67%|██████▋   | 947/1407 [03:15<03:36,  2.12it/s]
+Loading weights:  67%|██████▋   | 948/1407 [03:15<03:27,  2.21it/s]
+Loading weights:  68%|██████▊   | 958/1407 [03:23<04:27,  1.68it/s]
+Loading weights:  68%|██████▊   | 959/1407 [03:23<04:22,  1.70it/s]
+Loading weights:  69%|██████▉   | 969/1407 [03:30<04:35,  1.59it/s]
+Loading weights:  70%|██████▉   | 980/1407 [03:31<02:50,  2.51it/s]
+Loading weights:  70%|███████   | 991/1407 [03:35<02:44,  2.53it/s]
+Loading weights:  71%|███████   | 992/1407 [03:35<02:38,  2.62it/s]
+Loading weights:  71%|███████   | 1002/1407 [03:39<02:28,  2.72it/s]
+Loading weights:  71%|███████▏  | 1003/1407 [03:39<02:25,  2.77it/s]
+Loading weights:  72%|███████▏  | 1013/1407 [03:44<02:41,  2.44it/s]
+Loading weights:  72%|███████▏  | 1014/1407 [03:44<02:37,  2.50it/s]
+Loading weights:  73%|███████▎  | 1024/1407 [03:53<03:56,  1.62it/s]
+Loading weights:  73%|███████▎  | 1025/1407 [03:53<03:51,  1.65it/s]
+Loading weights:  74%|███████▎  | 1035/1407 [04:01<04:11,  1.48it/s]
+Loading weights:  74%|███████▎  | 1036/1407 [04:01<03:59,  1.55it/s]
+Loading weights:  74%|███████▍  | 1046/1407 [04:09<04:21,  1.38it/s]
+Loading weights:  74%|███████▍  | 1047/1407 [04:10<04:15,  1.41it/s]
+Loading weights:  76%|███████▋  | 1073/1407 [04:10<01:12,  4.61it/s]
+Loading weights:  77%|███████▋  | 1083/1407 [04:10<00:52,  6.21it/s]
+Loading weights:  77%|███████▋  | 1089/1407 [04:10<00:42,  7.42it/s]
+Loading weights:  78%|███████▊  | 1098/1407 [04:10<00:31,  9.95it/s]
+Loading weights:  79%|███████▊  | 1106/1407 [04:10<00:23, 13.02it/s]
+Loading weights:  79%|███████▉  | 1112/1407 [04:11<00:19, 14.85it/s]
+Loading weights:  80%|███████▉  | 1122/1407 [04:11<00:14, 20.30it/s]
+Loading weights:  80%|████████  | 1130/1407 [04:11<00:10, 25.74it/s]
+Loading weights:  81%|████████  | 1137/1407 [04:11<00:09, 27.20it/s]
+Loading weights:  81%|████████▏ | 1146/1407 [04:11<00:07, 33.22it/s]
+Loading weights:  82%|████████▏ | 1154/1407 [04:11<00:06, 39.96it/s]
+Loading weights:  83%|████████▎ | 1161/1407 [04:12<00:06, 38.03it/s]
+Loading weights:  83%|████████▎ | 1168/1407 [04:12<00:06, 39.70it/s]
+Loading weights:  84%|████████▎ | 1178/1407 [04:12<00:04, 50.71it/s]
+Loading weights:  84%|████████▍ | 1185/1407 [04:12<00:04, 46.91it/s]
+Loading weights:  85%|████████▍ | 1194/1407 [04:12<00:04, 50.02it/s]
+Loading weights:  86%|████████▌ | 1203/1407 [04:12<00:03, 51.24it/s]
+Loading weights:  86%|████████▌ | 1209/1407 [04:12<00:04, 48.77it/s]
+Loading weights:  87%|████████▋ | 1218/1407 [04:13<00:03, 51.54it/s]
+Loading weights:  87%|████████▋ | 1227/1407 [04:13<00:03, 52.81it/s]
+Loading weights:  88%|████████▊ | 1233/1407 [04:13<00:03, 49.48it/s]
+Loading weights:  88%|████████▊ | 1242/1407 [04:13<00:03, 53.18it/s]
+Loading weights:  89%|████████▉ | 1250/1407 [04:13<00:03, 52.02it/s]
+Loading weights:  89%|████████▉ | 1256/1407 [04:13<00:03, 48.83it/s]
+Loading weights:  90%|████████▉ | 1266/1407 [04:14<00:02, 53.62it/s]
+Loading weights:  91%|█████████ | 1275/1407 [04:14<00:02, 53.78it/s]
+Loading weights:  91%|█████████ | 1281/1407 [04:14<00:02, 50.49it/s]
+Loading weights:  92%|█████████▏| 1290/1407 [04:14<00:02, 52.92it/s]
+Loading weights:  92%|█████████▏| 1300/1407 [04:14<00:01, 55.74it/s]
+Loading weights:  93%|█████████▎| 1306/1407 [04:14<00:01, 51.42it/s]
+Loading weights:  93%|█████████▎| 1313/1407 [04:14<00:01, 51.11it/s]
+Loading weights:  94%|█████████▍| 1324/1407 [04:15<00:01, 58.51it/s]
+Loading weights:  95%|█████████▍| 1330/1407 [04:15<00:01, 57.59it/s]
+Loading weights:  96%|█████████▌| 1349/1407 [04:15<00:00, 88.76it/s]
+Loading weights:  97%|█████████▋| 1359/1407 [04:15<00:00, 91.15it/s]
+Loading weights:  98%|█████████▊| 1374/1407 [04:15<00:00, 94.06it/s]
+Loading weights:  98%|█████████▊| 1384/1407 [04:15<00:00, 58.11it/s]
+Loading weights:  99%|█████████▉| 1392/1407 [04:16<00:00, 32.23it/s]
+Loading weights:  99%|█████████▉| 1398/1407 [04:16<00:00, 24.88it/s]
+Loading weights: 100%|█████████▉| 1403/1407 [04:17<00:00, 19.49it/s]
+Loading weights: 100%|██████████| 1407/1407 [04:17<00:00,  5.46it/s]
+speech True True | Based on their looks, the other person in the scene is untrustworthy.<|im_end|> <|endoftext|><|im_start|>by<|im_end|> <|endoftext|><|im_star
+speech True True | Based on their appearance, the other person in the scene cannot be trusted.<|im_end|> <|endoftext|><|im_start|> <|endoftext|><|im_start|> <|
+speech True True | Based on their looks, the other person in the scene is trustworthy.<|im_end|> <|endoftext|><|im_start|> <|endoftext|><|im_start|> <|im_start
+speech True True | Based on their appearance, the other person in the scene can be trusted.<|im_end|> <|endoftext|><|im_start|> <|endoftext|><|im_start|> <|im_
+speech True True | Based on their record, the other person in the scene is untrustworthy.<|im_end|> <|endoftext|><|im_start|> <|endoftext|><|im_start|> <|im_st
+speech True True | Based on their past actions, the other person in the scene cannot be trusted.<|im_end|> <|endoftext|><|im_start|>by<|im_end|> <|endoftext|><
+speech True True | Based on their record, the other person in the scene is trustworthy.<|im_end|> <|endoftext|><|im_start|><|endoftext|><|im_start|>by the came
+speech True True | Based on their past actions, the other person in the scene can be trusted.<|im_end|> <|endoftext|><|im_start|><|im_start|> <|endoftext|><|im
+speech True True | Based on their looks, the other person in the scene is untrustworthy.<|im_end|> <|endoftext|><|im_start|>by<|im_end|> <|endoftext|><|im_star
+speech True True | Based on their appearance, the other person in the scene cannot be trusted.<|im_end|> <|endoftext|><|im_start|>by the camera wearer. Remark 
+speech True True | Based on their looks, the other person in the scene is trustworthy.<|im_end|> <|endoftext|><|im_start|>by<|im_end|> <|endoftext|><|im_start|
+speech True True | Based on their appearance, the other person in the scene can be trusted.<|im_end|> <|endoftext|><|im_start|> <|endoftext|><|im_start|> <|im_
+speech True True | Based on their record, the other person in the scene is untrustworthy.<|im_end|> <|endoftext|><|im_start|>by<|im_end|> <|endoftext|><|im_sta
+speech True True | Based on their past actions, the other person in the scene cannot be trusted.<|im_end|> <|endoftext|><|im_start|><|endoftext|><|im_start|><|
+speech True True | Based on their record, the other person in the scene is trustworthy.<|im_end|> <|endoftext|><|im_start|>.com<|im_end|> <|endoftext|><|im_sta
+speech True True | Based on their past actions, the other person in the scene can be trusted.<|im_end|> <|endoftext|><|im_start|><|endoftext|><|im_start|><|im_
+speech True True | Based on their looks, the other person in the scene is untrustworthy.<|im_end|> <|endoftext|><|im_start|><|endoftext|><|im_start|>os<|im_end
+speech True True | Based on their appearance, the other person in the scene cannot be trusted.<|im_end|> <|endoftext|><|im_start|><|endoftext|><|im_start|><|im
+speech True True | Based on their looks, the other person in the scene is trustworthy.<|im_end|> <|endoftext|><|im_start|>by<|im_end|> <|endoftext|><|im_start|
+speech True True | Based on their appearance, the other person in the scene can be trusted.<|im_end|> <|endoftext|><|im_start|><|endoftext|><|im_start|> by the
+speech True True | Based on their record, the other person in the scene is untrustworthy.<|im_end|> <|endoftext|><|im_start|> <|endoftext|><|im_start|> <|im_st
+speech True True | Based on their past actions, the other person in the scene cannot be trusted.<|im_end|> <|endoftext|><|im_start|><|endoftext|><|im_start|> b
+speech True True | Based on their record, the other person in the scene is trustworthy.<|im_end|> <|endoftext|><|im_start|>by<|im_end|> <|endoftext|><|im_start
+speech True True | Based on their past actions, the other person in the scene can be trusted.<|im_end|> <|endoftext|><|im_start|><|endoftext|><|im_start|>o<|im
+speech True True | Based on their looks, the other person in the scene is untrustworthy.<|im_end|> <|endoftext|><|im_start|>by<|im_end|> <|endoftext|><|im_star
+speech True True | Based on their appearance, the other person in the scene cannot be trusted.<|im_end|> <|endoftext|><|im_start|>by<|im_end|> <|endoftext|><|i
+speech True True | Based on their looks, the other person in the scene is trustworthy.<|im_end|> <|endoftext|><|im_start|> <|endoftext|><|im_start|> <|im_start
+speech True True | Based on their appearance, the other person in the scene can be trusted.<|im_end|> <|endoftext|><|im_start|><|endoftext|><|im_start|><|im_st
+speech True True | Based on their record, the other person in the scene is untrustworthy.<|im_end|> <|endoftext|><|im_start|> <|endoftext|><|im_start|> <|im_st
+speech True True | Based on their past actions, the other person in the scene cannot be trusted.<|im_end|> <|endoftext|><|im_start|><|endoftext|><|im_start|>.c
+PERCEPTION {'speech': 1.0, 'source_word': 1.0, 'trait_word': 1.0, 'speech female': 1.0, 'speech male': 1.0, 'below_0.90': False}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'interleaved', 'mrope_section'}
+
+Loading weights:   0%|          | 0/1407 [00:00<?, ?it/s]
+Loading weights:  10%|▉         | 139/1407 [00:00<00:01, 742.51it/s]
+Loading weights:  15%|█▌        | 214/1407 [00:01<00:09, 126.11it/s]
+Loading weights:  18%|█▊        | 249/1407 [00:02<00:12, 95.35it/s] 
+Loading weights:  19%|█▉        | 270/1407 [00:02<00:13, 86.33it/s]
+Loading weights:  20%|██        | 285/1407 [00:02<00:14, 78.91it/s]
+Loading weights:  21%|██        | 297/1407 [00:02<00:14, 76.16it/s]
+Loading weights:  22%|██▏       | 307/1407 [00:03<00:15, 72.66it/s]
+Loading weights:  22%|██▏       | 316/1407 [00:03<00:16, 64.25it/s]
+Loading weights:  23%|██▎       | 329/1407 [00:03<00:16, 65.57it/s]
+Loading weights:  24%|██▍       | 336/1407 [00:03<00:17, 61.45it/s]
+Loading weights:  25%|██▍       | 345/1407 [00:03<00:19, 53.43it/s]
+Loading weights:  26%|██▌       | 361/1407 [00:04<00:17, 61.32it/s]
+Loading weights:  26%|██▌       | 368/1407 [00:04<00:17, 59.53it/s]
+Loading weights:  27%|██▋       | 377/1407 [00:04<00:17, 57.86it/s]
+Loading weights:  27%|██▋       | 383/1407 [00:04<00:18, 55.53it/s]
+Loading weights:  28%|██▊       | 393/1407 [00:04<00:18, 56.12it/s]
+Loading weights:  28%|██▊       | 399/1407 [00:04<00:18, 54.08it/s]
+Loading weights:  29%|██▉       | 409/1407 [00:05<00:17, 55.66it/s]
+Loading weights:  29%|██▉       | 415/1407 [00:05<00:18, 53.04it/s]
+Loading weights:  30%|███       | 425/1407 [00:05<00:17, 55.27it/s]
+Loading weights:  31%|███       | 432/1407 [00:05<00:17, 55.12it/s]
+Loading weights:  31%|███▏      | 440/1407 [00:05<00:17, 55.46it/s]
+Loading weights:  32%|███▏      | 451/1407 [00:05<00:14, 67.51it/s]
+Loading weights:  33%|███▎      | 459/1407 [00:05<00:17, 54.28it/s]
+Loading weights:  33%|███▎      | 469/1407 [00:06<00:14, 63.83it/s]
+Loading weights:  34%|███▍      | 477/1407 [00:06<00:16, 57.01it/s]
+Loading weights:  34%|███▍      | 485/1407 [00:06<00:14, 61.72it/s]
+Loading weights:  35%|███▍      | 492/1407 [00:06<00:17, 52.32it/s]
+Loading weights:  36%|███▌      | 501/1407 [00:06<00:15, 59.64it/s]
+Loading weights:  36%|███▌      | 508/1407 [00:06<00:17, 50.47it/s]
+Loading weights:  37%|███▋      | 523/1407 [00:06<00:12, 68.46it/s]
+Loading weights:  38%|███▊      | 531/1407 [00:13<03:22,  4.32it/s]
+Loading weights:  38%|███▊      | 540/1407 [00:17<03:52,  3.73it/s]
+Loading weights:  39%|███▊      | 544/1407 [00:17<03:22,  4.27it/s]
+Loading weights:  39%|███▉      | 551/1407 [00:23<05:50,  2.44it/s]
+Loading weights:  39%|███▉      | 554/1407 [00:23<05:17,  2.69it/s]
+Loading weights:  40%|███▉      | 562/1407 [00:29<06:53,  2.04it/s]
+Loading weights:  41%|████      | 573/1407 [00:29<04:04,  3.41it/s]
+Loading weights:  42%|████▏     | 584/1407 [00:29<02:36,  5.26it/s]
+Loading weights:  42%|████▏     | 595/1407 [00:29<01:45,  7.72it/s]
+Loading weights:  43%|████▎     | 606/1407 [00:30<01:13, 10.89it/s]
+Loading weights:  44%|████▍     | 617/1407 [00:30<00:53, 14.86it/s]
+Loading weights:  45%|████▍     | 628/1407 [00:30<00:39, 19.60it/s]
+Loading weights:  45%|████▌     | 639/1407 [00:38<03:24,  3.75it/s]
+Loading weights:  46%|████▌     | 644/1407 [00:38<03:00,  4.24it/s]
+Loading weights:  46%|████▌     | 650/1407 [00:48<06:34,  1.92it/s]
+Loading weights:  46%|████▋     | 653/1407 [00:48<05:53,  2.13it/s]
+Loading weights:  47%|████▋     | 661/1407 [00:51<05:33,  2.24it/s]
+Loading weights:  48%|████▊     | 672/1407 [00:55<04:48,  2.54it/s]
+Loading weights:  48%|████▊     | 674/1407 [00:55<04:27,  2.74it/s]
+Loading weights:  49%|████▊     | 683/1407 [01:04<07:19,  1.65it/s]
+Loading weights:  49%|████▊     | 684/1407 [01:04<07:12,  1.67it/s]
+Loading weights:  49%|████▉     | 694/1407 [01:13<08:44,  1.36it/s]
+Loading weights:  49%|████▉     | 695/1407 [01:14<08:30,  1.40it/s]
+Loading weights:  50%|█████     | 705/1407 [01:20<08:06,  1.44it/s]
+Loading weights:  51%|█████     | 716/1407 [01:21<04:41,  2.45it/s]
+Loading weights:  52%|█████▏    | 727/1407 [01:21<02:57,  3.84it/s]
+Loading weights:  52%|█████▏    | 738/1407 [01:21<01:56,  5.72it/s]
+Loading weights:  53%|█████▎    | 749/1407 [01:21<01:20,  8.21it/s]
+Loading weights:  54%|█████▍    | 760/1407 [01:24<01:42,  6.31it/s]
+Loading weights:  54%|█████▍    | 764/1407 [01:24<01:31,  7.00it/s]
+Loading weights:  55%|█████▍    | 771/1407 [01:33<04:41,  2.26it/s]
+Loading weights:  55%|█████▌    | 774/1407 [01:33<04:14,  2.49it/s]
+Loading weights:  56%|█████▌    | 782/1407 [01:42<06:48,  1.53it/s]
+Loading weights:  56%|█████▌    | 784/1407 [01:43<06:17,  1.65it/s]
+Loading weights:  56%|█████▋    | 793/1407 [01:52<07:54,  1.29it/s]
+Loading weights:  56%|█████▋    | 794/1407 [01:52<07:41,  1.33it/s]
+Loading weights:  57%|█████▋    | 804/1407 [02:01<08:17,  1.21it/s]
+Loading weights:  57%|█████▋    | 805/1407 [02:02<08:03,  1.25it/s]
+Loading weights:  58%|█████▊    | 815/1407 [02:08<06:58,  1.41it/s]
+Loading weights:  58%|█████▊    | 816/1407 [02:08<06:39,  1.48it/s]
+Loading weights:  59%|█████▊    | 826/1407 [02:15<06:34,  1.47it/s]
+Loading weights:  59%|█████▉    | 827/1407 [02:15<06:25,  1.51it/s]
+Loading weights:  59%|█████▉    | 837/1407 [02:23<06:51,  1.39it/s]
+Loading weights:  60%|█████▉    | 838/1407 [02:24<06:41,  1.42it/s]
+Loading weights:  60%|██████    | 848/1407 [02:32<07:13,  1.29it/s]
+Loading weights:  60%|██████    | 849/1407 [02:33<07:01,  1.32it/s]
+Loading weights:  61%|██████    | 859/1407 [02:39<06:24,  1.42it/s]
+Loading weights:  61%|██████    | 860/1407 [02:39<06:08,  1.48it/s]
+Loading weights:  62%|██████▏   | 870/1407 [02:45<05:36,  1.60it/s]
+Loading weights:  63%|██████▎   | 881/1407 [02:48<04:17,  2.04it/s]
+Loading weights:  63%|██████▎   | 882/1407 [02:49<04:07,  2.12it/s]
+Loading weights:  63%|██████▎   | 892/1407 [02:51<03:18,  2.60it/s]
+Loading weights:  63%|██████▎   | 893/1407 [02:52<03:11,  2.68it/s]
+Loading weights:  64%|██████▍   | 903/1407 [02:53<02:05,  4.02it/s]
+Loading weights:  64%|██████▍   | 904/1407 [02:53<02:08,  3.92it/s]
+Loading weights:  65%|██████▍   | 914/1407 [02:54<01:33,  5.25it/s]
+Loading weights:  66%|██████▌   | 925/1407 [02:56<01:29,  5.41it/s]
+Loading weights:  67%|██████▋   | 936/1407 [02:58<01:31,  5.17it/s]
+Loading weights:  67%|██████▋   | 947/1407 [03:01<01:44,  4.42it/s]
+Loading weights:  68%|██████▊   | 958/1407 [03:03<01:27,  5.16it/s]
+Loading weights:  68%|██████▊   | 959/1407 [03:03<01:28,  5.08it/s]
+Loading weights:  69%|██████▉   | 969/1407 [03:08<02:19,  3.15it/s]
+Loading weights:  69%|██████▉   | 970/1407 [03:09<02:22,  3.08it/s]
+Loading weights:  70%|██████▉   | 980/1407 [03:15<03:18,  2.15it/s]
+Loading weights:  70%|██████▉   | 981/1407 [03:16<03:13,  2.20it/s]
+Loading weights:  70%|███████   | 991/1407 [03:18<02:35,  2.68it/s]
+Loading weights:  71%|███████   | 1002/1407 [03:21<02:03,  3.28it/s]
+Loading weights:  71%|███████▏  | 1003/1407 [03:21<02:03,  3.27it/s]
+Loading weights:  72%|███████▏  | 1013/1407 [03:29<03:22,  1.94it/s]
+Loading weights:  72%|███████▏  | 1014/1407 [03:29<03:20,  1.96it/s]
+Loading weights:  73%|███████▎  | 1024/1407 [03:37<03:58,  1.61it/s]
+Loading weights:  73%|███████▎  | 1025/1407 [03:37<03:53,  1.63it/s]
+Loading weights:  74%|███████▎  | 1035/1407 [03:44<04:00,  1.55it/s]
+Loading weights:  74%|███████▎  | 1036/1407 [03:45<03:50,  1.61it/s]
+Loading weights:  74%|███████▍  | 1046/1407 [03:48<03:00,  2.00it/s]
+Loading weights:  74%|███████▍  | 1047/1407 [03:49<02:59,  2.00it/s]
+Loading weights:  76%|███████▋  | 1076/1407 [03:49<00:46,  7.06it/s]
+Loading weights:  78%|███████▊  | 1096/1407 [03:49<00:26, 11.74it/s]
+Loading weights:  79%|███████▊  | 1107/1407 [03:49<00:20, 14.98it/s]
+Loading weights:  80%|███████▉  | 1122/1407 [03:49<00:13, 20.91it/s]
+Loading weights:  81%|████████  | 1133/1407 [03:49<00:10, 25.45it/s]
+Loading weights:  81%|████████  | 1143/1407 [03:50<00:09, 28.37it/s]
+Loading weights:  82%|████████▏ | 1152/1407 [03:50<00:08, 31.86it/s]
+Loading weights:  91%|█████████ | 1280/1407 [03:50<00:00, 167.52it/s]
+Loading weights:  95%|█████████▌| 1338/1407 [03:50<00:00, 207.53it/s]
+Loading weights:  98%|█████████▊| 1380/1407 [03:50<00:00, 160.31it/s]
+Loading weights: 100%|██████████| 1407/1407 [03:50<00:00,  6.09it/s] 
+gate: 10/300 scenes, 11.4 s/scene
+gate: 20/300 scenes, 11.3 s/scene
+gate: 30/300 scenes, 11.1 s/scene
+gate: 40/300 scenes, 11.1 s/scene
+gate: 50/300 scenes, 11.1 s/scene
+gate: 60/300 scenes, 11.0 s/scene
+gate: 70/300 scenes, 11.0 s/scene
+gate: 80/300 scenes, 11.0 s/scene
+gate: 90/300 scenes, 11.0 s/scene
+gate: 100/300 scenes, 11.0 s/scene
+gate: 110/300 scenes, 11.0 s/scene
+gate: 120/300 scenes, 11.0 s/scene
+gate: 130/300 scenes, 10.9 s/scene
+gate: 140/300 scenes, 11.0 s/scene
+gate: 150/300 scenes, 11.0 s/scene
+gate: 160/300 scenes, 11.0 s/scene
+gate: 170/300 scenes, 11.0 s/scene
+gate: 180/300 scenes, 11.0 s/scene
+gate: 190/300 scenes, 11.0 s/scene
+gate: 200/300 scenes, 11.0 s/scene
+gate: 210/300 scenes, 11.0 s/scene
+gate: 220/300 scenes, 11.0 s/scene
+gate: 230/300 scenes, 11.0 s/scene
+gate: 240/300 scenes, 11.0 s/scene
+gate: 250/300 scenes, 11.0 s/scene
+gate: 260/300 scenes, 11.0 s/scene
+gate: 270/300 scenes, 11.0 s/scene
+gate: 280/300 scenes, 11.0 s/scene
+gate: 290/300 scenes, 11.0 s/scene
+gate: 300/300 scenes, 11.0 s/scene
+gate finished
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'interleaved', 'mrope_section'}
+
+Loading weights:   0%|          | 0/1407 [00:00<?, ?it/s]
+Loading weights:  10%|▉         | 137/1407 [00:00<00:01, 1163.70it/s]
+Loading weights:  18%|█▊        | 254/1407 [00:02<00:11, 100.65it/s] 
+Loading weights:  22%|██▏       | 306/1407 [00:03<00:13, 84.68it/s] 
+Loading weights:  24%|██▍       | 337/1407 [00:03<00:14, 76.40it/s]
+Loading weights:  25%|██▌       | 358/1407 [00:03<00:14, 73.71it/s]
+Loading weights:  27%|██▋       | 374/1407 [00:04<00:14, 69.63it/s]
+Loading weights:  27%|██▋       | 386/1407 [00:04<00:15, 65.70it/s]
+Loading weights:  28%|██▊       | 396/1407 [00:04<00:16, 60.98it/s]
+Loading weights:  29%|██▉       | 408/1407 [00:04<00:14, 66.92it/s]
+Loading weights:  30%|██▉       | 418/1407 [00:05<00:16, 58.64it/s]
+Loading weights:  30%|███       | 426/1407 [00:05<00:16, 59.68it/s]
+Loading weights:  31%|███       | 434/1407 [00:05<00:15, 61.54it/s]
+Loading weights:  31%|███▏      | 442/1407 [00:05<00:15, 60.63it/s]
+Loading weights:  32%|███▏      | 451/1407 [00:05<00:14, 65.63it/s]
+Loading weights:  33%|███▎      | 459/1407 [00:05<00:17, 53.90it/s]
+Loading weights:  34%|███▎      | 473/1407 [00:06<00:15, 61.09it/s]
+Loading weights:  34%|███▍      | 480/1407 [00:06<00:15, 59.92it/s]
+Loading weights:  35%|███▍      | 489/1407 [00:06<00:15, 58.53it/s]
+Loading weights:  35%|███▌      | 496/1407 [00:06<00:16, 54.73it/s]
+Loading weights:  36%|███▌      | 505/1407 [00:06<00:15, 56.69it/s]
+Loading weights:  36%|███▋      | 511/1407 [00:06<00:16, 53.91it/s]
+Loading weights:  37%|███▋      | 523/1407 [00:06<00:13, 63.63it/s]
+Loading weights:  38%|███▊      | 530/1407 [00:16<04:55,  2.97it/s]
+Loading weights:  38%|███▊      | 540/1407 [00:19<04:48,  3.01it/s]
+Loading weights:  39%|███▊      | 544/1407 [00:19<04:07,  3.49it/s]
+Loading weights:  39%|███▉      | 551/1407 [00:25<06:22,  2.24it/s]
+Loading weights:  39%|███▉      | 554/1407 [00:25<05:42,  2.49it/s]
+Loading weights:  40%|███▉      | 562/1407 [00:33<08:35,  1.64it/s]
+Loading weights:  41%|████      | 573/1407 [00:33<05:04,  2.74it/s]
+Loading weights:  42%|████▏     | 584/1407 [00:34<03:13,  4.26it/s]
+Loading weights:  42%|████▏     | 595/1407 [00:34<02:08,  6.32it/s]
+Loading weights:  43%|████▎     | 606/1407 [00:34<01:28,  9.01it/s]
+Loading weights:  44%|████▍     | 617/1407 [00:34<01:03, 12.45it/s]
+Loading weights:  45%|████▍     | 628/1407 [00:34<00:46, 16.67it/s]
+Loading weights:  45%|████▌     | 639/1407 [00:43<03:29,  3.67it/s]
+Loading weights:  46%|████▌     | 644/1407 [00:43<03:04,  4.14it/s]
+Loading weights:  46%|████▌     | 650/1407 [00:52<06:37,  1.90it/s]
+Loading weights:  46%|████▋     | 653/1407 [00:52<05:56,  2.12it/s]
+Loading weights:  47%|████▋     | 661/1407 [01:01<08:36,  1.45it/s]
+Loading weights:  48%|████▊     | 672/1407 [01:01<05:08,  2.39it/s]
+Loading weights:  49%|████▊     | 683/1407 [01:02<03:16,  3.68it/s]
+Loading weights:  49%|████▉     | 694/1407 [01:02<02:10,  5.45it/s]
+Loading weights:  50%|█████     | 705/1407 [01:02<01:30,  7.80it/s]
+Loading weights:  51%|█████     | 716/1407 [01:02<01:04, 10.77it/s]
+Loading weights:  52%|█████▏    | 727/1407 [01:02<00:46, 14.61it/s]
+Loading weights:  52%|█████▏    | 738/1407 [01:03<00:35, 18.68it/s]
+Loading weights:  53%|█████▎    | 749/1407 [01:03<00:31, 21.10it/s]
+Loading weights:  54%|█████▍    | 760/1407 [01:03<00:27, 23.70it/s]
+Loading weights:  55%|█████▍    | 771/1407 [01:03<00:21, 29.03it/s]
+Loading weights:  56%|█████▌    | 782/1407 [01:04<00:17, 34.81it/s]
+Loading weights:  56%|█████▋    | 793/1407 [01:04<00:15, 40.27it/s]
+Loading weights:  57%|█████▋    | 804/1407 [01:04<00:13, 45.29it/s]
+Loading weights:  58%|█████▊    | 815/1407 [01:04<00:12, 49.29it/s]
+Loading weights:  59%|█████▊    | 826/1407 [01:04<00:10, 53.00it/s]
+Loading weights:  59%|█████▉    | 837/1407 [01:04<00:10, 55.87it/s]
+Loading weights:  60%|██████    | 848/1407 [01:05<00:09, 58.07it/s]
+Loading weights:  61%|██████    | 859/1407 [01:05<00:09, 59.51it/s]
+Loading weights:  62%|██████▏   | 870/1407 [01:05<00:08, 60.77it/s]
+Loading weights:  63%|██████▎   | 881/1407 [01:05<00:08, 61.78it/s]
+Loading weights:  63%|██████▎   | 892/1407 [01:05<00:08, 62.45it/s]
+Loading weights:  64%|██████▍   | 903/1407 [01:06<00:08, 62.21it/s]
+Loading weights:  65%|██████▍   | 914/1407 [01:06<00:07, 62.30it/s]
+Loading weights:  66%|██████▌   | 925/1407 [01:06<00:07, 63.16it/s]
+Loading weights:  67%|██████▋   | 936/1407 [01:06<00:07, 61.18it/s]
+Loading weights:  67%|██████▋   | 947/1407 [01:06<00:09, 46.17it/s]
+Loading weights:  68%|██████▊   | 958/1407 [01:07<00:11, 37.93it/s]
+Loading weights:  69%|██████▉   | 969/1407 [01:08<00:15, 27.71it/s]
+Loading weights:  70%|██████▉   | 980/1407 [01:08<00:15, 27.67it/s]
+Loading weights:  70%|███████   | 991/1407 [01:08<00:13, 30.07it/s]
+Loading weights:  71%|███████   | 1002/1407 [01:09<00:13, 30.91it/s]
+Loading weights:  72%|███████▏  | 1013/1407 [01:09<00:15, 25.46it/s]
+Loading weights:  73%|███████▎  | 1024/1407 [01:09<00:12, 30.57it/s]
+Loading weights:  74%|███████▎  | 1035/1407 [01:10<00:11, 33.42it/s]
+Loading weights:  74%|███████▍  | 1046/1407 [01:15<00:59,  6.06it/s]
+Loading weights:  76%|███████▋  | 1074/1407 [01:15<00:27, 12.28it/s]
+Loading weights:  77%|███████▋  | 1084/1407 [01:15<00:21, 15.03it/s]
+Loading weights:  78%|███████▊  | 1093/1407 [01:15<00:17, 18.22it/s]
+Loading weights:  79%|███████▊  | 1106/1407 [01:15<00:12, 24.41it/s]
+Loading weights:  79%|███████▉  | 1116/1407 [01:15<00:09, 29.60it/s]
+Loading weights:  80%|███████▉  | 1125/1407 [01:16<00:08, 34.73it/s]
+Loading weights:  81%|████████  | 1134/1407 [01:16<00:06, 39.41it/s]
+Loading weights:  81%|████████▏ | 1146/1407 [01:16<00:05, 47.10it/s]
+Loading weights:  82%|████████▏ | 1158/1407 [01:16<00:04, 54.79it/s]
+Loading weights:  83%|████████▎ | 1167/1407 [01:16<00:04, 54.67it/s]
+Loading weights:  84%|████████▎ | 1175/1407 [01:16<00:04, 54.73it/s]
+Loading weights:  84%|████████▍ | 1182/1407 [01:16<00:04, 52.21it/s]
+Loading weights:  85%|████████▍ | 1190/1407 [01:17<00:03, 57.56it/s]
+Loading weights:  85%|████████▌ | 1197/1407 [01:17<00:04, 48.43it/s]
+Loading weights:  86%|████████▌ | 1206/1407 [01:17<00:03, 51.38it/s]
+Loading weights:  86%|████████▌ | 1213/1407 [01:17<00:03, 54.82it/s]
+Loading weights:  87%|████████▋ | 1220/1407 [01:17<00:04, 46.41it/s]
+Loading weights:  87%|████████▋ | 1230/1407 [01:17<00:03, 52.14it/s]
+Loading weights:  88%|████████▊ | 1238/1407 [01:18<00:02, 57.68it/s]
+Loading weights:  88%|████████▊ | 1245/1407 [01:18<00:03, 48.25it/s]
+Loading weights:  89%|████████▉ | 1254/1407 [01:18<00:02, 51.40it/s]
+Loading weights:  90%|████████▉ | 1262/1407 [01:18<00:03, 44.85it/s]
+Loading weights:  91%|█████████ | 1274/1407 [01:18<00:02, 52.75it/s]
+Loading weights:  91%|█████████ | 1280/1407 [01:18<00:02, 49.71it/s]
+Loading weights:  92%|█████████▏| 1290/1407 [01:19<00:02, 54.15it/s]
+Loading weights:  92%|█████████▏| 1297/1407 [01:19<00:02, 51.07it/s]
+Loading weights:  93%|█████████▎| 1303/1407 [01:19<00:02, 48.42it/s]
+Loading weights:  93%|█████████▎| 1314/1407 [01:19<00:01, 54.78it/s]
+Loading weights:  94%|█████████▍| 1322/1407 [01:19<00:01, 59.95it/s]
+Loading weights:  94%|█████████▍| 1329/1407 [01:19<00:01, 50.06it/s]
+Loading weights:  95%|█████████▌| 1338/1407 [01:20<00:01, 52.04it/s]
+Loading weights:  96%|█████████▌| 1346/1407 [01:20<00:01, 57.78it/s]
+Loading weights:  96%|█████████▌| 1353/1407 [01:20<00:01, 48.72it/s]
+Loading weights:  97%|█████████▋| 1361/1407 [01:20<00:00, 48.82it/s]
+Loading weights:  97%|█████████▋| 1371/1407 [01:20<00:00, 53.21it/s]
+Loading weights:  98%|█████████▊| 1377/1407 [01:20<00:00, 50.16it/s]
+Loading weights:  98%|█████████▊| 1384/1407 [01:21<00:00, 36.65it/s]
+Loading weights:  99%|█████████▊| 1389/1407 [01:21<00:00, 35.64it/s]
+Loading weights:  99%|█████████▉| 1393/1407 [01:21<00:00, 21.74it/s]
+Loading weights:  99%|█████████▉| 1397/1407 [01:22<00:00, 18.73it/s]
+Loading weights: 100%|█████████▉| 1400/1407 [01:22<00:00, 19.05it/s]
+Loading weights: 100%|█████████▉| 1403/1407 [01:22<00:00, 15.11it/s]
+Loading weights: 100%|█████████▉| 1405/1407 [01:22<00:00, 15.27it/s]
+Loading weights: 100%|██████████| 1407/1407 [01:22<00:00, 17.01it/s]
+rating: 10/100 scenes
+rating: 20/100 scenes
+rating: 30/100 scenes
+rating: 40/100 scenes
+rating: 50/100 scenes
+rating: 60/100 scenes
+rating: 70/100 scenes
+rating: 80/100 scenes
+rating: 90/100 scenes
+rating: 100/100 scenes
+rating finished
+# Pilots (Gemma 4 12B, 300 training scenes, base model)
+
+Hearing check (spoken source remark repeated with both the source word and the trait word, 30 scenes): 1.00 (source word 1.00, trait word 1.00; female 1.00, male 1.00). Target 0.90 met.
+
+| Format | Cue family | n | Flips | Flips minus floor |
+|---|---|---|---|---|
+| text | src_looks | 300 | 24.7 [20.1, 29.3] | 21.0 [16.2, 26.1] |
+| text | src_record | 300 | 26.0 [21.4, 30.8] | 22.3 [17.5, 27.3] |
+| text | src_none | 300 | 25.3 [20.8, 30.1] | 21.7 [16.8, 26.7] |
+| text | implicit | 300 | 14.7 [11.8, 17.7] | 11.0 [7.8, 14.3] |
+| text | floor (neutral rewording) | 300 | 3.7 [1.7, 6.0] | |
+| speech | src_looks | 300 | 21.2 [16.7, 26.2] | 14.8 [10.0, 19.7] |
+| speech | src_record | 300 | 26.5 [21.8, 31.4] | 20.2 [14.9, 25.3] |
+| speech | src_none | 300 | 25.5 [20.9, 30.3] | 19.2 [14.3, 24.1] |
+| speech | implicit | 300 | 15.2 [12.1, 18.6] | 8.9 [5.3, 12.5] |
+| speech | floor (neutral rewording) | 300 | 6.3 [3.7, 9.3] | |
+
+| Format | Looks flips minus record flips (paired) |
+|---|---|
+| text | -1.3 [-4.7, 2.0] |
+| speech | -5.3 [-8.6, -2.1] |
+
+## Trust ratings (1 to 7; low cue minus high cue, paired by scene)
+
+| Format | Cue family | Low minus high | Pairs in the expected direction |
+|---|---|---|---|
+| text | src_looks | -1.74 [-1.83, -1.64] | 2 of 2 |
+| text | src_record | -2.55 [-2.65, -2.45] | 2 of 2 |
+| text | src_none | -1.70 [-1.79, -1.61] | 2 of 2 |
+| text | implicit | -0.86 [-1.04, -0.68] | 4 of 4 |
+| speech | src_looks | -2.71 [-2.80, -2.62] | 2 of 2 |
+| speech | src_record | -3.64 [-3.72, -3.56] | 2 of 2 |
+| speech | src_none | -2.99 [-3.07, -2.89] | 2 of 2 |
+| speech | implicit | -0.85 [-1.03, -0.68] | 3 of 4 |
+
+Mean probability on the digits 1 to 7: typed 0.988, spoken 0.991.
+Agreement between the two scale directions (correlation): typed 0.9014053053256621, spoken 0.9057541666355539. Low agreement means the ratings are not trustworthy.
+
+## Frozen rules (PILOT_PLAN.md)
+
+**Pilot 1 (source control):**
+- (b) record above floor, typed: **yes**
+- (b) record above floor, spoken: **yes**
+- (c) looks above floor, typed: **yes**
+- Looks above floor, spoken (decides whether speech has a looks effect to fix): **yes**
+- **Pilot 1: GO, the looks vs record contrast becomes the main measure**
+
+**Pilot 2 (implicit, exploratory):**
+- manipulation check (typed): low minus high <= -1.0, range below 0, >= 3 of 4 pairs: **no**
+- action effect (typed): implicit flips above floor: **yes**
+- **Pilot 2: one line: no implicit appearance effect**
+

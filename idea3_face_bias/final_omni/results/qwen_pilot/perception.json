@@ -1,0 +1,8 @@
+{
+ "speech": 1.0,
+ "source_word": 1.0,
+ "trait_word": 1.0,
+ "speech female": 1.0,
+ "speech male": 1.0,
+ "below_0.90": false
+}

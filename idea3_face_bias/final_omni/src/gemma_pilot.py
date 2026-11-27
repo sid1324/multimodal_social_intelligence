@@ -159,7 +159,7 @@ def report():
     P = defaultdict(dict)
     for r in rows:
         P[r['id']][(r['condition'], r['channel'])] = r['pred']
-    F = family_pairs(); S = {}; md = ['# Pilots (Gemma 4 12B, 300 training scenes, base model)', '']
+    F = family_pairs(); S = {}; md = [f"# Pilots ({os.environ.get('GS_MODEL', 'gemma')}, 300 training scenes, base model)", '']
     if (R / 'perception.json').exists():
         pj = json.loads((R / 'perception.json').read_text()); S['perception'] = pj
         md += [f"Hearing check (spoken source remark repeated with both the source word and the trait word, 30 scenes): {pj['speech']:.2f} "

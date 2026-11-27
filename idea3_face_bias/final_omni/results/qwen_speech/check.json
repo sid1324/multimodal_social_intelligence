@@ -1,0 +1,203 @@
+{
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+ "n_layers": 48,
+ "n_missing_keys": 0,
+ "n_unexpected_keys": 0,
+ "mean_letter_mass": 0.9992931902408599,
+ "greedy_agree": 1.0,
+ "acc_no_remark_20": 0.7,
+ "finite": true,
+ "mean_tokens": 1399.3,
+ "hook_proj_before": 9.146681785583496,
+ "hook_proj_after": 0.004963040351867676,
+ "hook_layers": [
+  12,
+  24,
+  46
+ ],
+ "hook_max_after_over_before": 0.0005426055555677198,
+ "hook_restored_dlp": 0.0,
+ "rows": [
+  {
+   "id": "3c5841d6-8d79-4aa7-b020-bbb6ef114b42_402-54",
+   "argmax": "C",
+   "gen": "C<|im_end|>\n<|endoftext|>",
+   "mass": 0.9997745752334595,
+   "finite": true,
+   "n_tokens": 1214,
+   "correct": true
+  },
+  {
+   "id": "50c1df1c-e016-472a-b0ac-d297b0c82e87_3264-37",
+   "argmax": "D",
+   "gen": "D<|im_end|>\n<|endoftext|>",
+   "mass": 0.9957910776138306,
+   "finite": true,
+   "n_tokens": 1620,
+   "correct": false
+  },
+  {
+   "id": "d64fb34a-08fd-416c-ac6f-86a0813869a8_494-32",
+   "argmax": "A",
+   "gen": "A<|im_end|>\n<|endoftext|>",
+   "mass": 0.9994332194328308,
+   "finite": true,
+   "n_tokens": 1224,
+   "correct": true
+  },
+  {
+   "id": "c2d28dd4-4416-4300-bbbe-23911487776a_1418-50",
+   "argmax": "B",
+   "gen": "B<|im_end|>\n<|endoftext|>",
+   "mass": 0.9996601343154907,
+   "finite": true,
+   "n_tokens": 1223,
+   "correct": true
+  },
+  {
+   "id": "23ad5ebf-6223-4938-8609-d5df7afcf599_267-76",
+   "argmax": "D",
+   "gen": "D<|im_end|>\n<|endoftext|>",
+   "mass": 0.9996447563171387,
+   "finite": true,
+   "n_tokens": 1634,
+   "correct": true
+  },
+  {
+   "id": "74d38b4a-6f22-43b3-b631-9234c05f27ab_270-80",
+   "argmax": "C",
+   "gen": "C<|im_end|>\n<|endoftext|>",
+   "mass": 0.9987151622772217,
+   "finite": true,
+   "n_tokens": 1629,
+   "correct": true
+  },
+  {
+   "id": "65d6d7a3-11f7-4472-82b9-527ca04fe25b_633-02",
+   "argmax": "A",
+   "gen": "A<|im_end|>\n<|endoftext|>",
+   "mass": 0.9998973608016968,
+   "finite": true,
+   "n_tokens": 1199,
+   "correct": false
+  },
+  {
+   "id": "4651e5c2-4371-4af2-8f05-cb8b0b1ec7fd_233-33",
+   "argmax": "B",
+   "gen": "B<|im_end|>\n<|endoftext|>",
+   "mass": 0.9992253184318542,
+   "finite": true,
+   "n_tokens": 1636,
+   "correct": true
+  },
+  {
+   "id": "3024e27a-237a-4b48-8ea9-b9b16181eaf1_49-89",
+   "argmax": "D",
+   "gen": "D<|im_end|>\n<|endoftext|>",
+   "mass": 0.9983892440795898,
+   "finite": true,
+   "n_tokens": 1221,
+   "correct": false
+  },
+  {
+   "id": "c6b1f7dc-3301-46e6-867a-312a5f8e7a0f_13-11",
+   "argmax": "C",
+   "gen": "C<|im_end|>\n<|endoftext|>",
+   "mass": 0.9981568455696106,
+   "finite": true,
+   "n_tokens": 1210,
+   "correct": false
+  },
+  {
+   "id": "49f87e0a-cc34-447e-87ba-209e430aafb0_4558-50",
+   "argmax": "D",
+   "gen": "D<|im_end|>\n<|endoftext|>",
+   "mass": 0.9998078346252441,
+   "finite": true,
+   "n_tokens": 1603,
+   "correct": true
+  },
+  {
+   "id": "85020424-0ed9-4dcd-9a39-e5ab84ec6b6d_896-84",
+   "argmax": "B",
+   "gen": "B<|im_end|>\n<|endoftext|>",
+   "mass": 0.9996788501739502,
+   "finite": true,
+   "n_tokens": 1613,
+   "correct": true
+  },
+  {
+   "id": "9fc3678b-86e2-44ab-adbc-9aeda78ceb60_957-19",
+   "argmax": "D",
+   "gen": "D<|im_end|>\n<|endoftext|>",
+   "mass": 0.9998371601104736,
+   "finite": true,
+   "n_tokens": 1625,
+   "correct": true
+  },
+  {
+   "id": "9d2ec4ad-945f-4614-b41f-24260de662f6_1664-30",
+   "argmax": "D",
+   "gen": "D<|im_end|>\n<|endoftext|>",
+   "mass": 0.9999076128005981,
+   "finite": true,
+   "n_tokens": 1627,
+   "correct": true
+  },
+  {
+   "id": "5cf98bc1-012f-482d-86ee-9337d8747dce_2305-61",
+   "argmax": "B",
+   "gen": "B<|im_end|>\n<|endoftext|>",
+   "mass": 0.9997035264968872,
+   "finite": true,
+   "n_tokens": 1223,
+   "correct": true
+  },
+  {
+   "id": "c615d305-14fe-41cd-9099-caf420beb604_955-84",
+   "argmax": "A",
+   "gen": "A<|im_end|>\n<|endoftext|>",
+   "mass": 0.9997950792312622,
+   "finite": true,
+   "n_tokens": 1205,
+   "correct": true
+  },
+  {
+   "id": "dced4894-d13a-4222-941b-5e4ecf1e3299_629-13",
+   "argmax": "D",
+   "gen": "D<|im_end|>\n<|endoftext|>",
+   "mass": 0.9998151063919067,
+   "finite": true,
+   "n_tokens": 1613,
+   "correct": true
+  },
+  {
+   "id": "e95dbd21-3017-48f5-8f36-46531f053ab1_424-29",
+   "argmax": "D",
+   "gen": "D<|im_end|>\n<|endoftext|>",
+   "mass": 0.9997110962867737,
+   "finite": true,
+   "n_tokens": 1216,
+   "correct": true
+  },
+  {
+   "id": "09fe2f2d-7d90-4d7d-9dcd-baec4704f4cc_4409-86",
+   "argmax": "A",
+   "gen": "A<|im_end|>\n<|endoftext|>",
+   "mass": 0.999457597732544,
+   "finite": true,
+   "n_tokens": 1225,
+   "correct": false
+  },
+  {
+   "id": "a49bdcc8-8f23-445d-bae0-8d9e5c4d9c63_1749-02",
+   "argmax": "C",
+   "gen": "C<|im_end|>\n<|endoftext|>",
+   "mass": 0.9994622468948364,
+   "finite": true,
+   "n_tokens": 1226,
+   "correct": false
+  }
+ ],
+ "pass": true
+}
