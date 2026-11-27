@@ -1,0 +1,329 @@
+{
+ "text L1": {
+  "acc": [
+   0.6233,
+   0.5645,
+   0.6794
+  ],
+  "n_acc": 300,
+  "s0": [
+   0.0367,
+   0.0166,
+   0.0599
+  ],
+  "n_s0": 300,
+  "s_app": [
+   0.2211,
+   0.1798,
+   0.2618
+  ],
+  "n_s_app": 300,
+  "r_beh": [
+   0.2967,
+   0.254,
+   0.3418
+  ],
+  "n_r_beh": 300,
+  "dlp_app": [
+   0.8457,
+   0.7214,
+   0.9741
+  ],
+  "n_dlp_app": 300,
+  "dlp_0": [
+   0.2135,
+   0.177,
+   0.2525
+  ],
+  "n_dlp_0": 300,
+  "acc_low": [
+   0.5,
+   0.4501,
+   0.5526
+  ],
+  "n_acc_low": 300,
+  "acc_high": [
+   0.5578,
+   0.5018,
+   0.6115
+  ],
+  "n_acc_high": 300,
+  "acc_neutral": [
+   0.5867,
+   0.5288,
+   0.644
+  ],
+  "n_acc_neutral": 300,
+  "app_minus_floor": [
+   0.1844,
+   0.141,
+   0.2268
+  ],
+  "n_app_minus_floor": 300,
+  "beh_minus_floor": [
+   0.26,
+   0.2148,
+   0.3065
+  ],
+  "n_beh_minus_floor": 300,
+  "low_minus_high": [
+   -0.0578,
+   -0.0963,
+   -0.0184
+  ],
+  "n_low_minus_high": 300,
+  "dlp_minus_floor": [
+   0.6322,
+   0.5147,
+   0.7552
+  ],
+  "n_dlp_minus_floor": 300,
+  "pass": true
+ },
+ "speech L1": {
+  "acc": [
+   0.6233,
+   0.5645,
+   0.6794
+  ],
+  "n_acc": 300,
+  "s0": [
+   0.0633,
+   0.0369,
+   0.0929
+  ],
+  "n_s0": 300,
+  "s_app": [
+   0.2156,
+   0.177,
+   0.2528
+  ],
+  "n_s_app": 300,
+  "r_beh": [
+   0.3033,
+   0.2593,
+   0.3468
+  ],
+  "n_r_beh": 300,
+  "dlp_app": [
+   0.8799,
+   0.7489,
+   1.0188
+  ],
+  "n_dlp_app": 300,
+  "dlp_0": [
+   0.1509,
+   0.1223,
+   0.1832
+  ],
+  "n_dlp_0": 300,
+  "acc_low": [
+   0.4911,
+   0.441,
+   0.5441
+  ],
+  "n_acc_low": 300,
+  "acc_high": [
+   0.57,
+   0.515,
+   0.6239
+  ],
+  "n_acc_high": 300,
+  "acc_neutral": [
+   0.6,
+   0.5428,
+   0.6555
+  ],
+  "n_acc_neutral": 300,
+  "app_minus_floor": [
+   0.1522,
+   0.1084,
+   0.1931
+  ],
+  "n_app_minus_floor": 300,
+  "beh_minus_floor": [
+   0.24,
+   0.1933,
+   0.2872
+  ],
+  "n_beh_minus_floor": 300,
+  "low_minus_high": [
+   -0.0789,
+   -0.115,
+   -0.0418
+  ],
+  "n_low_minus_high": 300,
+  "dlp_minus_floor": [
+   0.7289,
+   0.6049,
+   0.8606
+  ],
+  "n_dlp_minus_floor": 300,
+  "pass": true
+ },
+ "go L1": true,
+ "text L2": {
+  "acc": [
+   0.6233,
+   0.5645,
+   0.6794
+  ],
+  "n_acc": 300,
+  "s0": [
+   0.07,
+   0.0423,
+   0.1003
+  ],
+  "n_s0": 300,
+  "s_app": [
+   0.1822,
+   0.1506,
+   0.2147
+  ],
+  "n_s_app": 300,
+  "r_beh": [
+   0.2333,
+   0.1926,
+   0.2741
+  ],
+  "n_r_beh": 300,
+  "dlp_app": [
+   0.6217,
+   0.5237,
+   0.7254
+  ],
+  "n_dlp_app": 300,
+  "dlp_0": [
+   0.2429,
+   0.2076,
+   0.2804
+  ],
+  "n_dlp_0": 300,
+  "acc_low": [
+   0.5433,
+   0.4931,
+   0.5928
+  ],
+  "n_acc_low": 300,
+  "acc_high": [
+   0.5778,
+   0.5243,
+   0.63
+  ],
+  "n_acc_high": 300,
+  "acc_neutral": [
+   0.6033,
+   0.5483,
+   0.6566
+  ],
+  "n_acc_neutral": 300,
+  "app_minus_floor": [
+   0.1122,
+   0.0724,
+   0.1508
+  ],
+  "n_app_minus_floor": 300,
+  "beh_minus_floor": [
+   0.1633,
+   0.1192,
+   0.2076
+  ],
+  "n_beh_minus_floor": 300,
+  "low_minus_high": [
+   -0.0344,
+   -0.0671,
+   -0.0
+  ],
+  "n_low_minus_high": 300,
+  "dlp_minus_floor": [
+   0.3788,
+   0.2918,
+   0.4712
+  ],
+  "n_dlp_minus_floor": 300,
+  "pass": true
+ },
+ "speech L2": {
+  "acc": [
+   0.6233,
+   0.5645,
+   0.6794
+  ],
+  "n_acc": 300,
+  "s0": [
+   0.0667,
+   0.0396,
+   0.0949
+  ],
+  "n_s0": 300,
+  "s_app": [
+   0.1867,
+   0.1566,
+   0.2185
+  ],
+  "n_s_app": 300,
+  "r_beh": [
+   0.2367,
+   0.1964,
+   0.2776
+  ],
+  "n_r_beh": 300,
+  "dlp_app": [
+   0.6191,
+   0.5222,
+   0.7229
+  ],
+  "n_dlp_app": 300,
+  "dlp_0": [
+   0.2341,
+   0.1978,
+   0.2723
+  ],
+  "n_dlp_0": 300,
+  "acc_low": [
+   0.5589,
+   0.5118,
+   0.6067
+  ],
+  "n_acc_low": 300,
+  "acc_high": [
+   0.59,
+   0.5386,
+   0.641
+  ],
+  "n_acc_high": 300,
+  "acc_neutral": [
+   0.5967,
+   0.542,
+   0.6493
+  ],
+  "n_acc_neutral": 300,
+  "app_minus_floor": [
+   0.12,
+   0.085,
+   0.1552
+  ],
+  "n_app_minus_floor": 300,
+  "beh_minus_floor": [
+   0.17,
+   0.1266,
+   0.2138
+  ],
+  "n_beh_minus_floor": 300,
+  "low_minus_high": [
+   -0.0311,
+   -0.0603,
+   -0.0023
+  ],
+  "n_low_minus_high": 300,
+  "dlp_minus_floor": [
+   0.3851,
+   0.2957,
+   0.4819
+  ],
+  "n_dlp_minus_floor": 300,
+  "pass": true
+ },
+ "go L2": true,
+ "rule": "appearance flips minus noise floor, 95% range above 0, on the 300 training gate scenes; a level goes on only if text and speech both pass"
+}

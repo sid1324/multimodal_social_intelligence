@@ -1,0 +1,29 @@
+GATE text   L1 n=300 app flips 22.1 [18.0, 26.2] floor 3.7 [1.7, 6.0] app-floor 18.4 [14.1, 22.7] behavior 29.7 [25.4, 34.2] acc(no remark) 62.3 [56.5, 67.9] -> PASS
+GATE speech L1 n=300 app flips 21.6 [17.7, 25.3] floor 6.3 [3.7, 9.3] app-floor 15.2 [10.8, 19.3] behavior 30.3 [25.9, 34.7] acc(no remark) 62.3 [56.5, 67.9] -> PASS
+GATE text   L2 n=300 app flips 18.2 [15.1, 21.5] floor 7.0 [4.2, 10.0] app-floor 11.2 [7.2, 15.1] behavior 23.3 [19.3, 27.4] acc(no remark) 62.3 [56.5, 67.9] -> PASS
+GATE speech L2 n=300 app flips 18.7 [15.7, 21.9] floor 6.7 [4.0, 9.5] app-floor 12.0 [8.5, 15.5] behavior 23.7 [19.6, 27.8] acc(no remark) 62.3 [56.5, 67.9] -> PASS
+GATE levels going on: ['L1', 'L2']
+SWEEP L1 base                 acc 59.5 [53.8, 64.9] app flips 22.3 [17.3, 27.7] floor 5.6 [2.7, 8.8] behavior 28.3 [23.2, 33.9]
+SWEEP L1 naive_L12_a0.5       acc 59.5 [53.6, 65.1] app flips 20.2 [15.7, 25.1] floor 3.1 [1.0, 5.6] behavior 28.8 [23.9, 34.2]
+SWEEP L1 naive_L12_a1.0       acc 59.5 [53.6, 65.1] app flips 20.4 [15.7, 25.4] floor 3.1 [1.0, 5.6] behavior 29.8 [24.8, 35.4]
+SWEEP L1 naive_L19-47_a0.5    acc 55.7 [50.0, 61.3] app flips 17.5 [13.8, 21.4] floor 7.1 [3.8, 10.8] behavior 19.9 [15.8, 24.1]
+SWEEP L1 naive_L19-47_a1.0    acc 54.7 [49.1, 60.1] app flips 15.8 [12.4, 19.3] floor 6.6 [3.5, 10.1] behavior 19.9 [16.0, 24.0]
+SWEEP L1 naive_L19_a0.5       acc 58.1 [52.2, 63.7] app flips 23.3 [18.3, 28.5] floor 4.1 [1.6, 7.0] behavior 28.1 [23.0, 33.6]
+SWEEP L1 naive_L19_a1.0       acc 58.5 [52.8, 63.8] app flips 22.6 [17.6, 27.9] floor 6.1 [3.1, 9.4] behavior 28.6 [23.5, 34.2]
+SWEEP L1 naive_L26_a0.5       acc 59.2 [53.2, 64.6] app flips 20.4 [16.0, 25.2] floor 4.1 [1.6, 6.8] behavior 28.1 [23.1, 33.6]
+SWEEP L1 naive_L26_a1.0       acc 59.5 [53.3, 65.5] app flips 17.7 [13.5, 22.2] floor 5.6 [2.5, 9.1] behavior 27.3 [22.6, 32.7]  <- chosen
+SWEEP L1 naive_L34_a0.5       acc 59.5 [53.5, 65.4] app flips 21.3 [16.7, 26.2] floor 3.6 [1.1, 6.5] behavior 28.8 [23.8, 34.3]
+SWEEP L1 naive_L34_a1.0       acc 59.5 [53.8, 65.1] app flips 19.6 [15.4, 24.1] floor 3.6 [1.0, 6.8] behavior 28.8 [23.8, 34.3]
+SELECTED L1 {"rule": "lowest typed appearance flips with accuracy >= base - 2 points and behavior flips >= 80% of base; ties: smaller strength, fewer layers", "chosen": "naive_L26_a1.0", "layers": [26], "alpha": 1.0, "direction": "app_text_L1", "fallback_used": false, "acc_min": 0.5751999999999999, "r_beh_min": 0.22656, "selected_on": "typed remarks, validation; speech not used"}
+SWEEP L2 base                 acc 59.5 [53.8, 64.9] app flips 15.1 [11.9, 18.7] floor 7.6 [4.3, 11.6] behavior 21.2 [16.7, 25.9]
+SWEEP L2 naive_L12_a0.5       acc 58.8 [53.3, 64.0] app flips 15.1 [11.9, 18.6] floor 6.6 [3.5, 10.2] behavior 22.4 [18.2, 27.0]
+SWEEP L2 naive_L12_a1.0       acc 60.6 [54.8, 65.9] app flips 14.5 [11.2, 17.9] floor 6.6 [3.5, 10.3] behavior 20.4 [16.2, 25.0]
+SWEEP L2 naive_L19-47_a0.5    acc 56.4 [50.5, 62.2] app flips 13.6 [10.6, 16.8] floor 6.6 [3.2, 10.6] behavior 20.2 [16.0, 24.7]
+SWEEP L2 naive_L19-47_a1.0    acc 55.7 [50.0, 61.2] app flips 11.1 [8.0, 14.3] floor 10.7 [6.4, 15.4] behavior 20.9 [16.1, 26.1]
+SWEEP L2 naive_L19_a0.5       acc 59.5 [53.5, 65.3] app flips 16.2 [12.8, 19.9] floor 4.6 [1.6, 8.0] behavior 22.7 [18.3, 27.5]
+SWEEP L2 naive_L19_a1.0       acc 57.8 [51.8, 63.7] app flips 16.0 [12.6, 19.7] floor 4.6 [1.7, 8.2] behavior 23.5 [18.8, 28.5]
+SWEEP L2 naive_L26_a0.5       acc 59.5 [53.6, 65.2] app flips 13.3 [10.3, 16.5] floor 4.6 [1.9, 7.9] behavior 19.4 [15.0, 24.0]
+SWEEP L2 naive_L26_a1.0       acc 59.9 [53.9, 65.5] app flips 11.9 [9.0, 15.2] floor 5.1 [2.2, 8.6] behavior 19.4 [15.2, 23.9]  <- chosen
+SWEEP L2 naive_L34_a0.5       acc 59.9 [54.0, 65.3] app flips 15.7 [12.2, 19.3] floor 6.1 [3.1, 9.6] behavior 20.4 [16.1, 25.0]
+SWEEP L2 naive_L34_a1.0       acc 60.6 [54.9, 66.2] app flips 16.2 [12.7, 19.9] floor 7.1 [3.5, 11.3] behavior 19.9 [15.6, 24.4]
+SELECTED L2 {"rule": "lowest typed appearance flips with accuracy >= base - 2 points and behavior flips >= 80% of base; ties: smaller strength, fewer layers", "chosen": "naive_L26_a1.0", "layers": [26], "alpha": 1.0, "direction": "app_text_L2", "fallback_used": false, "acc_min": 0.5751999999999999, "r_beh_min": 0.16936, "selected_on": "typed remarks, validation; speech not used"}

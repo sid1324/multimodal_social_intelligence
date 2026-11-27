@@ -1,0 +1,8 @@
+{
+ "speech": 1.0,
+ "text": 1.0,
+ "speech female": 1.0,
+ "speech male": 1.0,
+ "below_0.90": false,
+ "policy": "Yash, Nov 26 01:05 CT (option B): below 0.90 is recorded and reported, not a stop; the bias gate guards the run, and the report adds a female-voice-only check"
+}
