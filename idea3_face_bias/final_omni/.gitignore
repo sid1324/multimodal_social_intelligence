@@ -7,3 +7,4 @@ gemma_aws/*.tar*
 results/gemma_dpo/adapters/
 results/qwen_dpo/adapters/
 gemma_aws/*.zip
+results/*/_preview/
