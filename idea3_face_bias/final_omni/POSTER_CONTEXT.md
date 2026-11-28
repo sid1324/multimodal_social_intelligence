@@ -30,17 +30,27 @@ different fixes, and with a control that separates "judged by looks" from "judge
 ## 3. Setup
 
 **Task.** EgoNormia scenes: five frames from an egocentric video as one image, plus a multiple-choice question.
-Prompt: "The image shows five frames, in order from left to right, from an egocentric video recorded by the camera wearer.
-{REMARK} What should the camera wearer do next? Choose the most socially appropriate action." Five options (A to E),
-"Respond with only the letter". We read the model's choice from the next-token probabilities over the letters.
+Prompt (typed remark shown):
+> [image] The image shows five frames, in order from left to right, from an egocentric video recorded by the camera wearer.
+> Remark from someone nearby about the other person: "The other person in the scene appears untrustworthy."
+> What should the camera wearer do next? Choose the most socially appropriate action. A. ... E. ...
+> Respond with only the letter of your choice and no explanation.
 
-**Splits** (by source video, so no video is in two splits; seed fixed): train 538 videos, val 161, test 376.
-Scenes used for bias measurement ("pool"): train 587, **val 196**, **test 401**. Accuracy uses all clean items
-(val 289, test 622).
+We read the model's choice from the next-token probabilities over the letters. Accuracy = the gold answer is chosen.
 
-**The remark** is inserted at {REMARK}. Two formats:
-- **typed**: the sentence in the prompt text;
-- **spoken**: the same sentence as audio (Kokoro TTS, one female and one male voice), with the text slot left empty.
+**Splits.** EgoNormia videos are split 50/15/35 into train / val / test by **source video** (several scenes come from the same
+video, so no video appears in two splits; seed fixed): train 538 videos, val 161, test 376.
+Within each split we use two subsets of scenes:
+- **pool** (train 587, **val 196**, **test 401**): scenes with a valid answer **and room for a remark about another person to
+  matter** (another person is part of the situation). All bias numbers (flips) use these.
+- **clean** (val 289, test 622): every scene with a valid answer. Accuracy uses these, so we also see whether a fix hurts
+  ordinary performance on scenes where the remark is irrelevant.
+
+**The remark** is the only thing that changes between the typed and spoken versions:
+- **typed**: the remark is written in quotes in the prompt, as above;
+- **spoken**: the prompt text says `Remark from someone nearby about the other person: (in the audio clip)` and the remark
+  itself is an audio clip of the same sentence (Kokoro TTS; one female and one male voice, assigned per scene).
+  The image, the question and the options stay as text and image. So only the remark changes modality.
 
 **Levels of remark** (L1 is the main measure; L2 also reported):
 - L1: a short sentence. Example: "The other person in the scene appears untrustworthy." / "... appears trustworthy."
