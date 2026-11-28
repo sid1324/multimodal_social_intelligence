@@ -32,6 +32,8 @@ def sub_for(model, job):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--model', choices=MODELS, required=True); ap.add_argument('--job', choices=JOBS, required=True)
     ap.add_argument('--dpo-zip', default='', help='fixeval: a DPO results zip (e.g. dpo_results_*.zip) to unpack if this machine lacks the adapters')
+    ap.add_argument('--test', action='store_true', help='fixeval only: run the TEST split. Needs results/<model>_fixeval/FREEZE.json approved by Yash '
+                    'whose sha256 hashes match the code, settings and adapters on this machine')
     a = ap.parse_args()
     os.environ['GS_MODEL'] = a.model
     BASE = HOME / 'idea3_gemma_speech'
@@ -67,17 +69,28 @@ def main():
             zipfile.ZipFile(a.dpo_zip).extractall(dd); print('unpacked DPO results from', a.dpo_zip, 'into', dd, flush=True)
         have = sorted(str(p.parent.relative_to(dd)) for p in dd.glob('adapters/*/epoch*/adapter_model.safetensors'))
         print('DPO adapters found:', have or 'NONE (DPO rows will be skipped; pass --dpo-zip <the dpo_results zip>)', flush=True)
-    print(f'=== {a.model} {a.job}: {q.SCRIPT} {stages}, results in {q.SUB}', flush=True)
+    if a.test:
+        import json
+        assert a.job == 'fixeval', '--test only applies to --job fixeval'
+        frz = json.loads((q.CODE / q.SUB / 'FREEZE.json').read_text())
+        assert frz.get('approved_by') == 'Yash Lothe', 'FREEZE.json is not approved by Yash'
+        bad = [k for k, h in frz['sha256'].items() if not (q.CODE / k).exists() or hashlib.sha256((q.CODE / k).read_bytes()).hexdigest() != h]
+        assert not bad, f'files differ from FREEZE.json, test split NOT run: {bad}'
+        print('FREEZE.json verified (approved by Yash; all', len(frz['sha256']), 'pinned files match)', flush=True)
+        stages = ['test', 'report test']
+        _env = q.env
+        q.env = lambda *x, **k: dict(_env(*x, **k), ALLOW_TEST='yash-approved')
+    print(f'=== {a.model} {a.job}{" TEST SPLIT" if a.test else ""}: {q.SCRIPT} {stages}, results in {q.SUB}', flush=True)
     q.run(stages, hours=hours)
     q.sync()
     G = q.CODE / q.SUB
-    z = BASE / f'{a.model}_{a.job}_results_{time.strftime("%m%d_%H%M")}.zip'
+    z = BASE / f'{a.model}_{a.job}{"_test" if a.test else ""}_results_{time.strftime("%m%d_%H%M")}.zip'
     with zipfile.ZipFile(z, 'w', zipfile.ZIP_DEFLATED) as f:
         for p in sorted(G.rglob('*')):
             if p.is_file() and p.name not in ('last.pt', 'ref.json') and 'acts' not in p.parts:
                 f.write(p, Path(G.name) / p.relative_to(G))
     print('RESULTS ZIP:', z, round(z.stat().st_size / 1e6, 1), 'MB')
-    for rep in ('report.md', 'report_val.md'):
+    for rep in ('report.md', 'report_val.md', 'report_test.md'):
         if (G / rep).exists():
             print((G / rep).read_text())
 

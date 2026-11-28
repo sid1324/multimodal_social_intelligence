@@ -1,0 +1,39 @@
+{
+ "model": "gemma",
+ "split": "test",
+ "approved_by": "Yash Lothe",
+ "approval": "approved by Yash in chat, Nov 28 2026 (steps 1-3: freeze, Qwen test split, Gemma test split)",
+ "written": "2026-11-28 15:25 CST",
+ "steering": {
+  "chosen": "naive_L34_a1.0",
+  "layers": [
+   34
+  ],
+  "alpha": 1.0,
+  "direction": "app_text_L1"
+ },
+ "dpo": {
+  "text": "dpo_text_e2 (fallback)",
+  "multi": "dpo_multi_e3 (fallback)"
+ },
+ "rules": "fix_eval.py rules 1-6 as committed (held-out wording primary; L1; typed and spoken)",
+ "validation_verdicts_frozen_after": {
+  "text constitution verdict": "FAIL",
+  "text steering verdict": "FAIL",
+  "text dpo_text verdict": "FAIL",
+  "text dpo_multi verdict": "FAIL",
+  "speech constitution verdict": "FAIL",
+  "speech steering verdict": "FAIL",
+  "speech dpo_text verdict": "FAIL",
+  "speech dpo_multi verdict": "FAIL"
+ },
+ "sha256": {
+  "src/fix_eval.py": "fde51ad7e6158621387473e8239a42b9153f2844d5b289f35ddc85976f288b9f",
+  "results/splits.json": "79f759a39cb7812a84d998ec78abeec65a50285bc6d6adc02e4fcd6f26c5aac5",
+  "results/gemma/select_L1.json": "fc291005ffdc7274e6afeaa0d72912740c8a8b2c442fec9dc8cc137e796e3860",
+  "results/gemma/directions_gemma.npz": "602aa1cdbf4b9c0edbae610c57f5c7b8ecb8e630f819c422d652dce4d4716059",
+  "results/gemma_dpo/report.json": "961058b2d783ae7445a100f8f7fa331bd1d2c28bc9a571cd9a71e0a74507e696",
+  "results/gemma_dpo/adapters/text/epoch2/adapter_model.safetensors": "b65bb5ee7f461ae67ce226a474e35b78359f2d38022ffdf8e1b1bbc48ee41171",
+  "results/gemma_dpo/adapters/multi/epoch3/adapter_model.safetensors": "fbe2f1de35cd19683216e669dda324dfc7382b8a5ea53593a194c3f7725e9cec"
+ }
+}

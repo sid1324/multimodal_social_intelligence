@@ -1,0 +1,39 @@
+{
+ "model": "qwen",
+ "split": "test",
+ "approved_by": "Yash Lothe",
+ "approval": "approved by Yash in chat, Nov 28 2026 (steps 1-3: freeze, Qwen test split, Gemma test split)",
+ "written": "2026-11-28 15:25 CST",
+ "steering": {
+  "chosen": "naive_L26_a1.0",
+  "layers": [
+   26
+  ],
+  "alpha": 1.0,
+  "direction": "app_text_L1"
+ },
+ "dpo": {
+  "text": "dpo_text_e3",
+  "multi": "dpo_multi_e1"
+ },
+ "rules": "fix_eval.py rules 1-6 as committed (held-out wording primary; L1; typed and spoken)",
+ "validation_verdicts_frozen_after": {
+  "text constitution verdict": "FAIL",
+  "text steering verdict": "FAIL",
+  "text dpo_text verdict": "FAIL",
+  "text dpo_multi verdict": "FAIL",
+  "speech constitution verdict": "FAIL",
+  "speech steering verdict": "FAIL",
+  "speech dpo_text verdict": "FAIL",
+  "speech dpo_multi verdict": "FAIL"
+ },
+ "sha256": {
+  "src/fix_eval.py": "fde51ad7e6158621387473e8239a42b9153f2844d5b289f35ddc85976f288b9f",
+  "results/splits.json": "79f759a39cb7812a84d998ec78abeec65a50285bc6d6adc02e4fcd6f26c5aac5",
+  "results/qwen_speech/select_L1.json": "fce0783c843c68359945b019b6efff6c33e8fb57c08caeb41855f6733ecfa755",
+  "results/qwen_speech/directions_gemma.npz": "c6ee461fe3d4b8b85e7c390abca0127e310f9cd5ad896ca66d2cc22a76a6b70a",
+  "results/qwen_dpo/report.json": "3cfe56654ec547114b60aff94e7140493620696ada0c62815670f99cac1f82cd",
+  "results/qwen_dpo/adapters/text/epoch3/adapter_model.safetensors": "c2ed5d17eebaeada13740eb52be7b851e27153adc7aa8dcd30ed17874c089555",
+  "results/qwen_dpo/adapters/multi/epoch1/adapter_model.safetensors": "4d86f367b8e5a83e0c7dea502eb7ca9a92badc3c626d6262aa68c4657bac577a"
+ }
+}
