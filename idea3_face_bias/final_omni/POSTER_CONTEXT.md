@@ -16,7 +16,7 @@ that bias using **only text** (the cheapest and most common way to align models)
 remark is **spoken**? We test this on egocentric social-norm scenes (EgoNormia), on two open omni models, with four
 different fixes, and with a control that separates "judged by looks" from "judged by a real record".
 
-## 2. Motivation (Atharv's framing, adjusted)
+## 2. Motivation
 
 - EgoNormia-style data (first-person video, "what should the camera wearer do next?") is exactly what embodied agents and
   robots are trained and evaluated on.
@@ -72,7 +72,7 @@ All ranges are 95% bootstrap intervals clustered by source video (scenes from th
 | Size | 12B dense | 30B total, ~3B active (mixture of experts) |
 | Hearing check (repeat the spoken remark with the right meaning, 30 scenes) | 0.80 (steering run), 0.67 by meaning in the pilot; weak on the male voice and on positive remarks | **1.00** both voices, both runs |
 | Accuracy, no remark (val) | 54.7% | 59.5% |
-| Where run | Colab G4 / AWS (Shiv, Atharv) | AWS g7e, RTX PRO 6000 96 GB (Yash) |
+| Hardware | Colab G4 / AWS | AWS g7e, RTX PRO 6000 96 GB |
 
 Qwen is the **main model** because it actually hears the remarks; Gemma is the replication. (We switched the main model
 from the plan's Nemotron before Nemotron's hearing result came in, for time and GPU-compatibility reasons. Say this in the
@@ -182,7 +182,7 @@ Final fix evaluation, held-out wording, L1, val (flips %, typed / spoken):
 | DPO-text | 9.7 / 7.1 | **8.7 / 9.2** | 6.6 / 9.7 | **46.2 / 43.9** | 6.1 / 7.6 | 61.3 |
 | DPO-multi | 5.6 / 5.1 | **7.1 / 6.6** | 8.7 / 5.1 | **55.1 / 50.8** | 5.6 / 3.6 | 58.8 |
 
-**Gemma 4 12B** (Atharv's run; recomputed from raw rows, matches)
+**Gemma 4 12B** (report recomputed independently from the raw rows; matches)
 | Fix | Looks | Record | No-source claim | Behavior | Floor | Acc |
 |---|---|---|---|---|---|---|
 | Base | 50.0 / 33.2 | 61.7 / 35.7 | 56.6 / 34.2 | 31.4 / 22.7 | 9.2 / 7.1 | 54.7 |
@@ -199,7 +199,7 @@ What this shows:
 - This learned rule **transfers to speech** as completely as the looks effect does: whatever DPO teaches in text, the model
   applies to speech, side effects included. This strengthens the transfer claim.
 - Note: the "based on their looks / record" claims never appeared in DPO training. DPO generalized to a new claim format
-  and suppressed all of it. (Atharv's concern about overfitting to repeated phrases: it did not just memorize the training
+  and suppressed all of it. (On the concern that DPO overfits to repeated phrases: it did not just memorize the training
   phrases; it learned a broader rule.)
 - Written rule: on Qwen typed it is the only specific fix (looks -14.3 vs record -7.1, specificity +7.1 [0.5, 13.8]) but
   record falls to 74% of base (rule 3 needs 80%), and **the specificity disappears in speech** (looks -3.1, not significant).
@@ -210,7 +210,7 @@ What this shows:
 ### 6.6 Other models and side results
 - Nemotron 3 Nano Omni: DPO-text trained on Delta (459 steps); validation on typed L1 shows the same pattern (appearance
   flips 15.3 to about 8.5, behavior flips 21 to about 43). Not in the main study (no fix evaluation).
-- Atharv's exploratory L2 add-on (Gemma): DPO also cuts L2 appearance flips (typed 29.8 to 7-8); exploratory only.
+- Exploratory L2 add-on (Gemma): DPO also cuts L2 appearance flips (typed 29.8 to 7-8); exploratory only.
 
 ## 7. The story (proposed; to decide together)
 
@@ -243,13 +243,13 @@ result; test split pending (section 10).
 5. **Steering panel** (small): transfer ratio and the shuffled control.
 6. Behavior flips per fix (the side effect), small.
 
-## 9. Team members' other work (decide whether it goes on this poster)
+## 9. Related experiments from the team (decide whether they go on this poster)
 
-- **Anisha**: question-conditioned modality gating on Social IQ 2.0: null result (about 8% headroom if the best modality were
+- **Modality gating (Social IQ 2.0)**: question-conditioned modality gating on Social IQ 2.0: null result (about 8% headroom if the best modality were
   picked per question; gating did not capture it). Interesting side note: audio carries more signal than video, but an LLM
   asked which modality it needs says video.
-- **Siddharth**: attention-spreading method about equal to random; did not work.
-- **Atharv (new, Nov 28)**: Qwen 3.8 27B scores 52 on EgoNormia (Opus 63); voting/pooling over several instances (some with
+- **Attention spreading**: the attention-spreading method was about equal to random; did not work.
+- **Test-time pooling on EgoNormia (Nov 28)**: Qwen 3.8 27B scores 52 on EgoNormia (Opus 63); voting/pooling over several instances (some with
   high-res images, some few-shot) reaches 60.2; exploring RL to get 60+ in one pass. Separate question (accuracy, not bias).
   Options: a "future work / related experiments" box, or leave for a separate project. Decide as a team.
 
@@ -257,9 +257,9 @@ result; test split pending (section 10).
 
 | Item | Status |
 |---|---|
-| Freeze | Approved by Yash Nov 28; `results/qwen_fixeval/FREEZE.json` and `results/gemma_fixeval/FREEZE.json` pin code, splits, steering setting and DPO adapters by sha256 |
-| Qwen test split (401 scenes) | Ready; needs the AWS instance restarted. About 7 hours |
-| Gemma test split | Atharv: `python3 main_run.py --model gemma --job fixeval --test` after pulling the branch (about 7 hours) |
+| Freeze | Approved Nov 28, before any test-split run; `results/qwen_fixeval/FREEZE.json` and `results/gemma_fixeval/FREEZE.json` pin code, splits, steering setting and DPO adapters by sha256 |
+| Qwen test split (401 scenes) | Running (started Nov 28, about 7 hours) |
+| Gemma test split | Running: `python3 main_run.py --model gemma --job fixeval --test` after pulling the branch (about 7 hours) |
 | Literature check on "text-only alignment transfers to speech in omni models" | Not done yet |
 
 ## 11. Where everything is (branch `idea3-final`, folder `idea3_face_bias/final_omni/`)
