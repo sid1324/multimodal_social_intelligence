@@ -10,9 +10,13 @@ Written Nov 27 after the steering sweep, before any fix result on speech or on t
 - Constitution: the written rule in config (unchanged).
 - Rules and measures: fix_eval.py as committed (rules 1 to 6, held-out wording primary, 196 validation scenes).
 
-## Still open (filled in when Shiv's Qwen DPO zip arrives)
-- DPO-text and DPO-multi chosen epochs (midterm rule, from results/qwen_dpo/report.json).
+- DPO (run on the same AWS machine, Nov 28; results/qwen_dpo/report.json), epochs chosen by the midterm rule before any
+  fix-evaluation result: DPO-text epoch 3 (selected on typed remarks), DPO-multi epoch 1 (selected on the mean of typed
+  and spoken). No fallback used. LoRA on attention q/k/v/o, 3 epochs, 3442 pairs (1796 L1, 1646 L2).
+
+## Still open
+- Nothing; the validation fix evaluation started Nov 28 15:32 UTC with exactly these settings.
 
 ## To approve
-When the DPO epochs are filled in, Yash writes results/qwen_fixeval/FREEZE.json with "approved_by": "Yash Lothe";
+After reviewing the validation fix evaluation, Yash writes results/qwen_fixeval/FREEZE.json with "approved_by": "Yash Lothe";
 only then can the test-split run start (ALLOW_TEST=yash-approved).
