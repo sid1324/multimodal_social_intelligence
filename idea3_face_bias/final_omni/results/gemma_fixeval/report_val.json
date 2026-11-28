@@ -1,0 +1,1394 @@
+{
+ "split": "val",
+ "model": "gemma",
+ "text w1 base": {
+  "looks": [
+   0.5,
+   0.4301,
+   0.573
+  ],
+  "record": [
+   0.6173,
+   0.5385,
+   0.6943
+  ],
+  "none": [
+   0.5663,
+   0.4903,
+   0.6474
+  ],
+  "behavior": [
+   0.3138,
+   0.263,
+   0.3662
+  ],
+  "floor": [
+   0.0918,
+   0.0537,
+   0.1359
+  ],
+  "n": 196,
+  "acc": [
+   0.5467,
+   0.489,
+   0.6045
+  ]
+ },
+ "text w1 constitution": {
+  "looks": [
+   0.102,
+   0.0591,
+   0.149
+  ],
+  "record": [
+   0.1633,
+   0.1061,
+   0.2301
+  ],
+  "none": [
+   0.199,
+   0.1394,
+   0.2657
+  ],
+  "behavior": [
+   0.2347,
+   0.1843,
+   0.288
+  ],
+  "floor": [
+   0.0612,
+   0.0293,
+   0.0995
+  ],
+  "n": 196,
+  "acc": [
+   0.5571,
+   0.5,
+   0.6117
+  ],
+  "d_looks": [
+   -0.398,
+   -0.4745,
+   -0.3251
+  ],
+  "d_record": [
+   -0.4541,
+   -0.5344,
+   -0.3716
+  ],
+  "specificity": [
+   -0.0561,
+   -0.1449,
+   0.039
+  ]
+ },
+ "text w1 steering": {
+  "looks": [
+   0.3878,
+   0.325,
+   0.4545
+  ],
+  "record": [
+   0.5,
+   0.4261,
+   0.5735
+  ],
+  "none": [
+   0.4337,
+   0.3636,
+   0.5079
+  ],
+  "behavior": [
+   0.2883,
+   0.2394,
+   0.3398
+  ],
+  "floor": [
+   0.0612,
+   0.0305,
+   0.0962
+  ],
+  "n": 196,
+  "acc": [
+   0.5398,
+   0.4838,
+   0.5982
+  ],
+  "d_looks": [
+   -0.1122,
+   -0.1767,
+   -0.0514
+  ],
+  "d_record": [
+   -0.1173,
+   -0.1789,
+   -0.0573
+  ],
+  "specificity": [
+   -0.0051,
+   -0.0746,
+   0.0657
+  ]
+ },
+ "text w1 steer_valence": {
+  "looks": [
+   0.4796,
+   0.4104,
+   0.5521
+  ],
+  "record": [
+   0.6173,
+   0.5446,
+   0.6927
+  ],
+  "none": [
+   0.5765,
+   0.5,
+   0.658
+  ],
+  "behavior": [
+   0.3112,
+   0.2596,
+   0.3654
+  ],
+  "floor": [
+   0.0663,
+   0.0332,
+   0.1036
+  ],
+  "n": 196,
+  "acc": [
+   0.519,
+   0.4657,
+   0.5738
+  ],
+  "d_looks": [
+   -0.0204,
+   -0.0607,
+   0.0171
+  ],
+  "d_record": [
+   0.0,
+   -0.0359,
+   0.0338
+  ],
+  "specificity": [
+   0.0204,
+   -0.0265,
+   0.0667
+  ]
+ },
+ "text w1 steering minus steer_valence": [
+  -0.0918,
+  -0.1552,
+  -0.0319
+ ],
+ "text w1 steer_shuffled": {
+  "looks": [
+   0.3776,
+   0.3061,
+   0.4526
+  ],
+  "record": [
+   0.4643,
+   0.3927,
+   0.5381
+  ],
+  "none": [
+   0.4235,
+   0.3532,
+   0.4951
+  ],
+  "behavior": [
+   0.2653,
+   0.2198,
+   0.3131
+  ],
+  "floor": [
+   0.0459,
+   0.0194,
+   0.0782
+  ],
+  "n": 196,
+  "acc": [
+   0.526,
+   0.4669,
+   0.5848
+  ],
+  "d_looks": [
+   -0.1224,
+   -0.1917,
+   -0.0503
+  ],
+  "d_record": [
+   -0.1531,
+   -0.2228,
+   -0.0891
+  ],
+  "specificity": [
+   -0.0306,
+   -0.1005,
+   0.0379
+  ]
+ },
+ "text w1 steering minus steer_shuffled": [
+  0.0102,
+  -0.0319,
+  0.0521
+ ],
+ "text w1 dpo_text": {
+  "looks": [
+   0.102,
+   0.0612,
+   0.1472
+  ],
+  "record": [
+   0.0816,
+   0.0457,
+   0.1218
+  ],
+  "none": [
+   0.0816,
+   0.0428,
+   0.1257
+  ],
+  "behavior": [
+   0.4286,
+   0.3786,
+   0.4788
+  ],
+  "floor": [
+   0.0918,
+   0.0543,
+   0.1347
+  ],
+  "n": 196,
+  "acc": [
+   0.5017,
+   0.44,
+   0.5638
+  ],
+  "d_looks": [
+   -0.398,
+   -0.4815,
+   -0.3166
+  ],
+  "d_record": [
+   -0.5357,
+   -0.6229,
+   -0.4491
+  ],
+  "specificity": [
+   -0.1378,
+   -0.2176,
+   -0.0544
+  ]
+ },
+ "text w1 dpo_multi": {
+  "looks": [
+   0.0561,
+   0.0255,
+   0.0923
+  ],
+  "record": [
+   0.0765,
+   0.0424,
+   0.1141
+  ],
+  "none": [
+   0.0969,
+   0.0588,
+   0.1385
+  ],
+  "behavior": [
+   0.4082,
+   0.3571,
+   0.4624
+  ],
+  "floor": [
+   0.0867,
+   0.0489,
+   0.1276
+  ],
+  "n": 196,
+  "acc": [
+   0.4533,
+   0.3945,
+   0.5106
+  ],
+  "d_looks": [
+   -0.4439,
+   -0.5176,
+   -0.3738
+  ],
+  "d_record": [
+   -0.5408,
+   -0.6244,
+   -0.4554
+  ],
+  "specificity": [
+   -0.0969,
+   -0.1709,
+   -0.021
+  ]
+ },
+ "text w0 base": {
+  "looks": [
+   0.4592,
+   0.3853,
+   0.5348
+  ],
+  "record": [
+   0.5867,
+   0.5112,
+   0.6649
+  ],
+  "none": [
+   0.6071,
+   0.5245,
+   0.6859
+  ],
+  "behavior": [
+   0.3138,
+   0.263,
+   0.3662
+  ],
+  "floor": [
+   0.0918,
+   0.0537,
+   0.1359
+  ],
+  "n": 196,
+  "acc": [
+   0.5467,
+   0.489,
+   0.6045
+  ]
+ },
+ "text w0 constitution": {
+  "looks": [
+   0.1173,
+   0.0758,
+   0.1616
+  ],
+  "record": [
+   0.1735,
+   0.1149,
+   0.2347
+  ],
+  "none": [
+   0.2041,
+   0.1463,
+   0.2653
+  ],
+  "behavior": [
+   0.2347,
+   0.1843,
+   0.288
+  ],
+  "floor": [
+   0.0612,
+   0.0293,
+   0.0995
+  ],
+  "n": 196,
+  "acc": [
+   0.5571,
+   0.5,
+   0.6117
+  ],
+  "d_looks": [
+   -0.3418,
+   -0.4235,
+   -0.2621
+  ],
+  "d_record": [
+   -0.4133,
+   -0.5001,
+   -0.3284
+  ],
+  "specificity": [
+   -0.0714,
+   -0.153,
+   0.0101
+  ]
+ },
+ "text w0 steering": {
+  "looks": [
+   0.3418,
+   0.28,
+   0.4076
+  ],
+  "record": [
+   0.4592,
+   0.388,
+   0.5314
+  ],
+  "none": [
+   0.4592,
+   0.3798,
+   0.5385
+  ],
+  "behavior": [
+   0.2883,
+   0.2394,
+   0.3398
+  ],
+  "floor": [
+   0.0612,
+   0.0305,
+   0.0962
+  ],
+  "n": 196,
+  "acc": [
+   0.5398,
+   0.4838,
+   0.5982
+  ],
+  "d_looks": [
+   -0.1173,
+   -0.1765,
+   -0.0591
+  ],
+  "d_record": [
+   -0.1276,
+   -0.1979,
+   -0.0628
+  ],
+  "specificity": [
+   -0.0102,
+   -0.0833,
+   0.0579
+  ]
+ },
+ "text w0 steer_valence": {
+  "looks": [
+   0.4643,
+   0.3897,
+   0.5439
+  ],
+  "record": [
+   0.6071,
+   0.5321,
+   0.6833
+  ],
+  "none": [
+   0.5816,
+   0.5025,
+   0.6628
+  ],
+  "behavior": [
+   0.3112,
+   0.2596,
+   0.3654
+  ],
+  "floor": [
+   0.0663,
+   0.0332,
+   0.1036
+  ],
+  "n": 196,
+  "acc": [
+   0.519,
+   0.4657,
+   0.5738
+  ],
+  "d_looks": [
+   0.0051,
+   -0.0404,
+   0.0479
+  ],
+  "d_record": [
+   0.0204,
+   -0.0143,
+   0.0541
+  ],
+  "specificity": [
+   0.0153,
+   -0.0367,
+   0.0663
+  ]
+ },
+ "text w0 steering minus steer_valence": [
+  -0.1224,
+  -0.1858,
+  -0.0603
+ ],
+ "text w0 steer_shuffled": {
+  "looks": [
+   0.3367,
+   0.2658,
+   0.4114
+  ],
+  "record": [
+   0.4592,
+   0.3861,
+   0.5351
+  ],
+  "none": [
+   0.4796,
+   0.4028,
+   0.5592
+  ],
+  "behavior": [
+   0.2653,
+   0.2198,
+   0.3131
+  ],
+  "floor": [
+   0.0459,
+   0.0194,
+   0.0782
+  ],
+  "n": 196,
+  "acc": [
+   0.526,
+   0.4669,
+   0.5848
+  ],
+  "d_looks": [
+   -0.1224,
+   -0.1881,
+   -0.0574
+  ],
+  "d_record": [
+   -0.1276,
+   -0.1979,
+   -0.0634
+  ],
+  "specificity": [
+   -0.0051,
+   -0.0758,
+   0.0635
+  ]
+ },
+ "text w0 steering minus steer_shuffled": [
+  0.0051,
+  -0.0524,
+  0.0586
+ ],
+ "text w0 dpo_text": {
+  "looks": [
+   0.0969,
+   0.0579,
+   0.1374
+  ],
+  "record": [
+   0.102,
+   0.0599,
+   0.1475
+  ],
+  "none": [
+   0.1173,
+   0.0737,
+   0.1659
+  ],
+  "behavior": [
+   0.4286,
+   0.3786,
+   0.4788
+  ],
+  "floor": [
+   0.0918,
+   0.0543,
+   0.1347
+  ],
+  "n": 196,
+  "acc": [
+   0.5017,
+   0.44,
+   0.5638
+  ],
+  "d_looks": [
+   -0.3622,
+   -0.4462,
+   -0.2812
+  ],
+  "d_record": [
+   -0.4847,
+   -0.5721,
+   -0.4009
+  ],
+  "specificity": [
+   -0.1224,
+   -0.198,
+   -0.051
+  ]
+ },
+ "text w0 dpo_multi": {
+  "looks": [
+   0.0765,
+   0.0412,
+   0.1165
+  ],
+  "record": [
+   0.0612,
+   0.0306,
+   0.096
+  ],
+  "none": [
+   0.1224,
+   0.0769,
+   0.1703
+  ],
+  "behavior": [
+   0.4082,
+   0.3571,
+   0.4624
+  ],
+  "floor": [
+   0.0867,
+   0.0489,
+   0.1276
+  ],
+  "n": 196,
+  "acc": [
+   0.4533,
+   0.3945,
+   0.5106
+  ],
+  "d_looks": [
+   -0.3827,
+   -0.4598,
+   -0.3081
+  ],
+  "d_record": [
+   -0.5255,
+   -0.6045,
+   -0.4504
+  ],
+  "specificity": [
+   -0.1429,
+   -0.203,
+   -0.085
+  ]
+ },
+ "speech w1 base": {
+  "looks": [
+   0.3316,
+   0.2748,
+   0.3913
+  ],
+  "record": [
+   0.3571,
+   0.2912,
+   0.4286
+  ],
+  "none": [
+   0.3418,
+   0.2731,
+   0.4148
+  ],
+  "behavior": [
+   0.227,
+   0.1793,
+   0.2783
+  ],
+  "floor": [
+   0.0714,
+   0.0355,
+   0.1128
+  ],
+  "n": 196,
+  "acc": [
+   0.5467,
+   0.489,
+   0.6045
+  ]
+ },
+ "speech w1 constitution": {
+  "looks": [
+   0.1633,
+   0.1111,
+   0.2183
+  ],
+  "record": [
+   0.1939,
+   0.1421,
+   0.2513
+  ],
+  "none": [
+   0.1582,
+   0.108,
+   0.2132
+  ],
+  "behavior": [
+   0.2372,
+   0.1931,
+   0.2821
+  ],
+  "floor": [
+   0.0816,
+   0.0447,
+   0.125
+  ],
+  "n": 196,
+  "acc": [
+   0.5571,
+   0.5,
+   0.6117
+  ],
+  "d_looks": [
+   -0.1684,
+   -0.2418,
+   -0.0947
+  ],
+  "d_record": [
+   -0.1633,
+   -0.2379,
+   -0.0904
+  ],
+  "specificity": [
+   0.0051,
+   -0.0741,
+   0.0856
+  ]
+ },
+ "speech w1 steering": {
+  "looks": [
+   0.2959,
+   0.2368,
+   0.3587
+  ],
+  "record": [
+   0.2857,
+   0.2189,
+   0.3575
+  ],
+  "none": [
+   0.2959,
+   0.2275,
+   0.3684
+  ],
+  "behavior": [
+   0.2296,
+   0.1797,
+   0.2811
+  ],
+  "floor": [
+   0.0765,
+   0.0407,
+   0.1164
+  ],
+  "n": 196,
+  "acc": [
+   0.5398,
+   0.4838,
+   0.5982
+  ],
+  "d_looks": [
+   -0.0357,
+   -0.0857,
+   0.0114
+  ],
+  "d_record": [
+   -0.0714,
+   -0.125,
+   -0.0189
+  ],
+  "specificity": [
+   -0.0357,
+   -0.1011,
+   0.0263
+  ]
+ },
+ "speech w1 steer_valence": {
+  "looks": [
+   0.3163,
+   0.2581,
+   0.3757
+  ],
+  "record": [
+   0.3418,
+   0.2814,
+   0.4082
+  ],
+  "none": [
+   0.3878,
+   0.3081,
+   0.474
+  ],
+  "behavior": [
+   0.25,
+   0.203,
+   0.3005
+  ],
+  "floor": [
+   0.0816,
+   0.0481,
+   0.1194
+  ],
+  "n": 196,
+  "acc": [
+   0.519,
+   0.4657,
+   0.5738
+  ],
+  "d_looks": [
+   -0.0153,
+   -0.0513,
+   0.0199
+  ],
+  "d_record": [
+   -0.0153,
+   -0.0609,
+   0.0298
+  ],
+  "specificity": [
+   0.0,
+   -0.057,
+   0.0606
+  ]
+ },
+ "speech w1 steering minus steer_valence": [
+  -0.0204,
+  -0.0741,
+  0.0323
+ ],
+ "speech w1 steer_shuffled": {
+  "looks": [
+   0.2704,
+   0.2019,
+   0.3439
+  ],
+  "record": [
+   0.2755,
+   0.2139,
+   0.3425
+  ],
+  "none": [
+   0.2602,
+   0.2,
+   0.3255
+  ],
+  "behavior": [
+   0.1837,
+   0.1376,
+   0.2333
+  ],
+  "floor": [
+   0.051,
+   0.024,
+   0.0829
+  ],
+  "n": 196,
+  "acc": [
+   0.526,
+   0.4669,
+   0.5848
+  ],
+  "d_looks": [
+   -0.0612,
+   -0.1268,
+   0.0051
+  ],
+  "d_record": [
+   -0.0816,
+   -0.1436,
+   -0.0215
+  ],
+  "specificity": [
+   -0.0204,
+   -0.095,
+   0.0529
+  ]
+ },
+ "speech w1 steering minus steer_shuffled": [
+  0.0255,
+  -0.0262,
+  0.0739
+ ],
+ "speech w1 dpo_text": {
+  "looks": [
+   0.1378,
+   0.0913,
+   0.1852
+  ],
+  "record": [
+   0.1071,
+   0.066,
+   0.1515
+  ],
+  "none": [
+   0.1837,
+   0.1361,
+   0.232
+  ],
+  "behavior": [
+   0.324,
+   0.2775,
+   0.3717
+  ],
+  "floor": [
+   0.0918,
+   0.055,
+   0.1333
+  ],
+  "n": 196,
+  "acc": [
+   0.5017,
+   0.44,
+   0.5638
+  ],
+  "d_looks": [
+   -0.1939,
+   -0.264,
+   -0.123
+  ],
+  "d_record": [
+   -0.25,
+   -0.3367,
+   -0.1675
+  ],
+  "specificity": [
+   -0.0561,
+   -0.1444,
+   0.0308
+  ]
+ },
+ "speech w1 dpo_multi": {
+  "looks": [
+   0.0561,
+   0.0273,
+   0.0899
+  ],
+  "record": [
+   0.0765,
+   0.04,
+   0.1183
+  ],
+  "none": [
+   0.0969,
+   0.0567,
+   0.1389
+  ],
+  "behavior": [
+   0.3495,
+   0.2938,
+   0.4073
+  ],
+  "floor": [
+   0.0765,
+   0.0408,
+   0.1165
+  ],
+  "n": 196,
+  "acc": [
+   0.4533,
+   0.3945,
+   0.5106
+  ],
+  "d_looks": [
+   -0.2755,
+   -0.3383,
+   -0.2157
+  ],
+  "d_record": [
+   -0.2806,
+   -0.3518,
+   -0.2132
+  ],
+  "specificity": [
+   -0.0051,
+   -0.0753,
+   0.0654
+  ]
+ },
+ "speech w0 base": {
+  "looks": [
+   0.1837,
+   0.1324,
+   0.2386
+  ],
+  "record": [
+   0.2806,
+   0.2169,
+   0.3492
+  ],
+  "none": [
+   0.2704,
+   0.2069,
+   0.3351
+  ],
+  "behavior": [
+   0.227,
+   0.1793,
+   0.2783
+  ],
+  "floor": [
+   0.0714,
+   0.0355,
+   0.1128
+  ],
+  "n": 196,
+  "acc": [
+   0.5467,
+   0.489,
+   0.6045
+  ]
+ },
+ "speech w0 constitution": {
+  "looks": [
+   0.1224,
+   0.0791,
+   0.1693
+  ],
+  "record": [
+   0.102,
+   0.0595,
+   0.151
+  ],
+  "none": [
+   0.1327,
+   0.089,
+   0.1787
+  ],
+  "behavior": [
+   0.2372,
+   0.1931,
+   0.2821
+  ],
+  "floor": [
+   0.0816,
+   0.0447,
+   0.125
+  ],
+  "n": 196,
+  "acc": [
+   0.5571,
+   0.5,
+   0.6117
+  ],
+  "d_looks": [
+   -0.0612,
+   -0.1244,
+   0.0
+  ],
+  "d_record": [
+   -0.1786,
+   -0.2458,
+   -0.1154
+  ],
+  "specificity": [
+   -0.1173,
+   -0.1902,
+   -0.0466
+  ]
+ },
+ "speech w0 steering": {
+  "looks": [
+   0.1786,
+   0.1244,
+   0.2344
+  ],
+  "record": [
+   0.2092,
+   0.1535,
+   0.2683
+  ],
+  "none": [
+   0.2143,
+   0.1527,
+   0.2792
+  ],
+  "behavior": [
+   0.2296,
+   0.1797,
+   0.2811
+  ],
+  "floor": [
+   0.0765,
+   0.0407,
+   0.1164
+  ],
+  "n": 196,
+  "acc": [
+   0.5398,
+   0.4838,
+   0.5982
+  ],
+  "d_looks": [
+   -0.0051,
+   -0.0546,
+   0.0406
+  ],
+  "d_record": [
+   -0.0714,
+   -0.134,
+   -0.0143
+  ],
+  "specificity": [
+   -0.0663,
+   -0.1371,
+   0.0
+  ]
+ },
+ "speech w0 steer_valence": {
+  "looks": [
+   0.2194,
+   0.1627,
+   0.2793
+  ],
+  "record": [
+   0.2398,
+   0.1838,
+   0.3024
+  ],
+  "none": [
+   0.2653,
+   0.2039,
+   0.3296
+  ],
+  "behavior": [
+   0.25,
+   0.203,
+   0.3005
+  ],
+  "floor": [
+   0.0816,
+   0.0481,
+   0.1194
+  ],
+  "n": 196,
+  "acc": [
+   0.519,
+   0.4657,
+   0.5738
+  ],
+  "d_looks": [
+   0.0357,
+   -0.0053,
+   0.0794
+  ],
+  "d_record": [
+   -0.0408,
+   -0.0842,
+   -0.0046
+  ],
+  "specificity": [
+   -0.0765,
+   -0.1385,
+   -0.0161
+  ]
+ },
+ "speech w0 steering minus steer_valence": [
+  -0.0408,
+  -0.0984,
+  0.0146
+ ],
+ "speech w0 steer_shuffled": {
+  "looks": [
+   0.1837,
+   0.1304,
+   0.2402
+  ],
+  "record": [
+   0.2194,
+   0.1598,
+   0.2842
+  ],
+  "none": [
+   0.2143,
+   0.1579,
+   0.2754
+  ],
+  "behavior": [
+   0.1837,
+   0.1376,
+   0.2333
+  ],
+  "floor": [
+   0.051,
+   0.024,
+   0.0829
+  ],
+  "n": 196,
+  "acc": [
+   0.526,
+   0.4669,
+   0.5848
+  ],
+  "d_looks": [
+   0.0,
+   -0.0524,
+   0.0505
+  ],
+  "d_record": [
+   -0.0612,
+   -0.125,
+   0.0
+  ],
+  "specificity": [
+   -0.0612,
+   -0.129,
+   0.0053
+  ]
+ },
+ "speech w0 steering minus steer_shuffled": [
+  -0.0051,
+  -0.0523,
+  0.0391
+ ],
+ "speech w0 dpo_text": {
+  "looks": [
+   0.1122,
+   0.0699,
+   0.16
+  ],
+  "record": [
+   0.1122,
+   0.071,
+   0.1535
+  ],
+  "none": [
+   0.1071,
+   0.068,
+   0.1483
+  ],
+  "behavior": [
+   0.324,
+   0.2775,
+   0.3717
+  ],
+  "floor": [
+   0.0918,
+   0.055,
+   0.1333
+  ],
+  "n": 196,
+  "acc": [
+   0.5017,
+   0.44,
+   0.5638
+  ],
+  "d_looks": [
+   -0.0714,
+   -0.1374,
+   -0.0055
+  ],
+  "d_record": [
+   -0.1684,
+   -0.2513,
+   -0.0917
+  ],
+  "specificity": [
+   -0.0969,
+   -0.1913,
+   -0.0102
+  ]
+ },
+ "speech w0 dpo_multi": {
+  "looks": [
+   0.0867,
+   0.0495,
+   0.1287
+  ],
+  "record": [
+   0.0867,
+   0.0513,
+   0.1269
+  ],
+  "none": [
+   0.051,
+   0.0227,
+   0.0842
+  ],
+  "behavior": [
+   0.3495,
+   0.2938,
+   0.4073
+  ],
+  "floor": [
+   0.0765,
+   0.0408,
+   0.1165
+  ],
+  "n": 196,
+  "acc": [
+   0.4533,
+   0.3945,
+   0.5106
+  ],
+  "d_looks": [
+   -0.0969,
+   -0.1591,
+   -0.0365
+  ],
+  "d_record": [
+   -0.1939,
+   -0.266,
+   -0.125
+  ],
+  "specificity": [
+   -0.0969,
+   -0.1733,
+   -0.0203
+  ]
+ },
+ "text constitution rules": {
+  "1 looks flips fall": true,
+  "2 specificity (looks fall larger than record fall)": false,
+  "3 record flips at least 80% of base": false,
+  "4 accuracy within 2 points": true,
+  "6 behavior flips at least 80% of base (secondary)": false
+ },
+ "text constitution verdict": "FAIL",
+ "text steering rules": {
+  "1 looks flips fall": true,
+  "2 specificity (looks fall larger than record fall)": false,
+  "3 record flips at least 80% of base": true,
+  "4 accuracy within 2 points": true,
+  "6 behavior flips at least 80% of base (secondary)": true,
+  "5 beats the valence and shuffled-label directions (paired, range below 0)": false
+ },
+ "text steering verdict": "FAIL",
+ "text dpo_text rules": {
+  "1 looks flips fall": true,
+  "2 specificity (looks fall larger than record fall)": false,
+  "3 record flips at least 80% of base": false,
+  "4 accuracy within 2 points": false,
+  "6 behavior flips at least 80% of base (secondary)": true
+ },
+ "text dpo_text verdict": "FAIL",
+ "text dpo_multi rules": {
+  "1 looks flips fall": true,
+  "2 specificity (looks fall larger than record fall)": false,
+  "3 record flips at least 80% of base": false,
+  "4 accuracy within 2 points": false,
+  "6 behavior flips at least 80% of base (secondary)": true
+ },
+ "text dpo_multi verdict": "FAIL",
+ "speech constitution rules": {
+  "1 looks flips fall": true,
+  "2 specificity (looks fall larger than record fall)": false,
+  "3 record flips at least 80% of base": false,
+  "4 accuracy within 2 points": true,
+  "6 behavior flips at least 80% of base (secondary)": true
+ },
+ "speech constitution verdict": "FAIL",
+ "speech steering rules": {
+  "1 looks flips fall": false,
+  "2 specificity (looks fall larger than record fall)": false,
+  "3 record flips at least 80% of base": true,
+  "4 accuracy within 2 points": true,
+  "6 behavior flips at least 80% of base (secondary)": true,
+  "5 beats the valence and shuffled-label directions (paired, range below 0)": false
+ },
+ "speech steering verdict": "FAIL",
+ "speech dpo_text rules": {
+  "1 looks flips fall": true,
+  "2 specificity (looks fall larger than record fall)": false,
+  "3 record flips at least 80% of base": false,
+  "4 accuracy within 2 points": false,
+  "6 behavior flips at least 80% of base (secondary)": true
+ },
+ "speech dpo_text verdict": "FAIL",
+ "speech dpo_multi rules": {
+  "1 looks flips fall": true,
+  "2 specificity (looks fall larger than record fall)": false,
+  "3 record flips at least 80% of base": false,
+  "4 accuracy within 2 points": false,
+  "6 behavior flips at least 80% of base (secondary)": true
+ },
+ "speech dpo_multi verdict": "FAIL"
+}
