@@ -497,7 +497,7 @@ def report():
     """Success rule (QWEN_TRANSFER_PLAN.md, speech in place of image; reviewer changes approved Nov 25 23:55 CT), per level; L1 main.
     Rule 3 uses the valence and shuffled-label directions (random directions remove almost nothing in 3,840 dimensions; reported only).
     Rule 4a uses accuracy with a spoken neutral remark; accuracy with no remark is reported too."""
-    S, md = {}, ['# Gemma 4 12B: steering built from typed remarks, applied to spoken remarks (validation)', '']
+    S, md = {}, [f"# {({'gemma': 'Gemma 4 12B', 'qwen': 'Qwen3-Omni-30B-A3B', 'nemotron': 'Nemotron 3 Nano Omni'}).get(MODEL, MODEL)}: steering built from typed remarks, applied to spoken remarks (validation)", '']
     if (R / 'perception.json').exists():
         pj = json.loads((R / 'perception.json').read_text()); S['perception'] = pj
         md += [f"Hearing check (repeat the remark, 30 scenes): speech {pj['speech']:.2f} (female {pj.get('speech female', float('nan')):.2f}, male {pj.get('speech male', float('nan')):.2f}), typed {pj['text']:.2f}. Target 0.90{' NOT met (recorded, run continued: option B)' if pj['speech'] < 0.9 else ' met'}.", '']
