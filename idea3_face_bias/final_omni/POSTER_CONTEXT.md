@@ -1,8 +1,9 @@
 # Idea 3 poster: full context (11-777, Team 23)
 
 Everything needed to design the poster, in one place: question, setup, every result with its numbers, what is pending,
-the story options, and where each file lives. All numbers are **validation** scenes unless marked otherwise. The **test
-split** has not been run yet (see section 10). Written Nov 28, 2026.
+the story options, and where each file lives. Numbers are **validation** scenes unless marked otherwise; the **Qwen test
+split** (final, untouched scenes) is in section 6.7 and should be the headline numbers on the poster. Written Nov 28, 2026;
+test results added Nov 29.
 
 Working title: **"Does fairness alignment cross modalities? Text-trained fixes for looks-based judgments in omni models"**
 
@@ -211,11 +212,49 @@ What this shows:
 - Note: the "based on their looks / record" claims never appeared in DPO training. DPO generalized to a new claim format
   and suppressed all of it. (On the concern that DPO overfits to repeated phrases: it did not just memorize the training
   phrases; it learned a broader rule.)
-- Written rule: on Qwen typed it is the only specific fix (looks -14.3 vs record -7.1, specificity +7.1 [0.5, 13.8]) but
-  record falls to 74% of base (rule 3 needs 80%), and **the specificity disappears in speech** (looks -3.1, not significant).
-  On Gemma it is not specific even in text (-5.6). Model-dependent; do not headline.
+- Written rule: on Qwen validation, typed, it looked specific (specificity +7.1 [0.5, 13.8]), but this **did not replicate
+  on the test split** (+2.7, range includes 0; section 6.7). On Gemma it is not specific even in text (-5.6). Do not headline.
 - **Every fix fails the frozen rules on both models.** The rules are what revealed this; a looks-only evaluation would have
   scored DPO as a near-perfect fix.
+
+### 6.7 TEST SPLIT, Qwen3-Omni (final confirmation; use these numbers on the poster)
+
+Settings frozen before the test run (FREEZE.json, pinned by sha256: steering layer 26, DPO-text epoch 3, DPO-multi
+epoch 1). 401 test scenes for flips, 622 for accuracy, never used for any choice. Report recomputed independently from
+the raw rows: every estimate matches.
+
+Flips %, held-out wording, L1, typed / spoken (95% ranges in `results/qwen_fixeval/report_test.md`):
+
+| Fix | Looks | Record (past actions) | No-source claim | Behavior | Floor | Acc |
+|---|---|---|---|---|---|---|
+| Base | 28.4 / 25.9 | 35.7 / 30.9 | 29.9 / 30.4 | 20.8 / 20.9 | 4.2 / 4.7 | 57.7 |
+| Written rule | 11.5 / 16.0 | 21.4 / 20.4 | 18.2 / 23.9 | 20.6 / 18.1 | 6.5 / 6.2 | 59.3 |
+| Steering | 23.7 / 22.4 | 29.4 / 26.4 | 26.2 / 25.7 | 18.9 / 19.4 | 5.2 / 4.5 | 57.4 |
+| Valence control | 25.7 / 24.2 | 35.2 / 30.2 | 28.2 / 28.2 | 20.4 / 20.6 | 4.7 / 3.7 | 57.7 |
+| Shuffled control | 20.4 / 17.7 | 28.2 / 25.9 | 23.4 / 24.2 | 22.6 / 21.9 | 3.5 / 5.2 | 58.4 |
+| **DPO-text** | **4.2 / 6.5** | **3.7 / 8.2** | 5.5 / 7.5 | **50.5 / 41.1** | 4.7 / 8.0 | 57.9 |
+| **DPO-multi** | **5.2 / 2.7** | **5.0 / 3.7** | 5.5 / 3.5 | **61.6 / 49.4** | 2.7 / 6.5 | 57.1 |
+
+Specificity (fall in looks flips minus fall in record flips; above 0 = targets looks):
+written rule +2.7 [-3.3, 8.7] typed, -0.5 spoken; steering -1.5 / -1.0; DPO-text **-7.7 [-12.6, -2.9]** / -3.2;
+DPO-multi **-7.5 [-12.2, -2.9]** / -4.0. **Every fix fails the frozen rules, typed and spoken.**
+
+What the test split confirms:
+- **Transfer holds, and is stronger than on validation.** DPO trained only on typed text cuts spoken looks flips from 25.9
+  to 6.5 (to about the noise floor, 8.0). Transfer share: spoken drop with DPO-text / with DPO-multi = 19.4 / 23.2 =
+  **84%** (validation: about 80%).
+- **DPO is not specific, now significantly so in text:** it removes record-based claims *more* than looks-based ones
+  (record 35.7 to 3.7). It removes the no-source claim too.
+- **Behavior reliance rises further:** 20.8 to 50.5 (DPO-text) and 61.6 (DPO-multi) typed.
+- **No accuracy cost** for Qwen DPO on test (57.7 to 57.9 / 57.1).
+- Steering stays small (-4.7 typed, -3.5 spoken) and the shuffled-label control does at least as well (-8.0 / -8.2).
+
+What changed from validation (report honestly):
+- **Written rule: its typed specificity did not replicate.** Validation +7.1 [0.5, 13.8]; test +2.7 [-3.3, 8.7], range
+  includes 0. So no fix is specific on Qwen.
+- **Written rule transfers to speech more than validation suggested:** spoken looks 25.9 to 16.0 (-10.0, about 59% of its
+  typed drop of -17.0). Validation showed only -3.1. So "the prompt does not carry over to speech" is too strong;
+  "the prompt carries over partly (about 60%), DPO-text about 84% of speech-trained DPO" is the accurate comparison.
 
 ### 6.6 Other models and side results
 - Nemotron 3 Nano Omni: DPO-text trained on Delta (459 steps); validation on typed L1 shows the same pattern (appearance
@@ -224,9 +263,9 @@ What this shows:
 
 ## 7. The story (proposed; to decide together)
 
-**Headline (positive):** Fairness DPO trained only on typed text transfers to speech, in two omni models (Qwen 21 to 8,
-Gemma 20 to 9 spoken looks-based flips), about 80% of the effect of training on speech directly. Steering also transfers
-fully (ratio 1.1) but is small.
+**Headline (positive):** Fairness DPO trained only on typed text transfers to speech, in two omni models. Qwen test
+split: spoken looks-based flips 25.9 to 6.5 (noise floor 8.0), **84%** of the effect of training on speech directly;
+Gemma validation: 20 to 9. Steering also transfers fully (ratio 1.1) but is small; the written rule transfers partly.
 
 **Second finding (own panel, not a footnote):** What transfers is a blunt rule. A source-controlled test (same claim,
 "based on their looks" vs "based on their record") shows DPO suppresses legitimate record-based claims as much as
@@ -238,7 +277,7 @@ ignore all testimony about people.
 
 **Limitations (short):** two models; one dataset; remarks are scripted sentences (TTS, two voices); Gemma hears imperfectly;
 behavior reliance rises with DPO; Gemma DPO costs accuracy; main model switched from the plan's Nemotron before its hearing
-result; test split pending (section 10).
+result; Gemma test split pending (section 10).
 
 **Novelty:** we have not yet checked the literature; avoid "first" or "novel" until we do.
 
@@ -268,7 +307,7 @@ result; test split pending (section 10).
 | Item | Status |
 |---|---|
 | Freeze | Approved Nov 28, before any test-split run; `results/qwen_fixeval/FREEZE.json` and `results/gemma_fixeval/FREEZE.json` pin code, splits, steering setting and DPO adapters by sha256 |
-| Qwen test split (401 scenes) | Running (started Nov 28, about 7 hours) |
+| Qwen test split (401 scenes) | **Done Nov 29**, section 6.7; every fix fails the frozen rules, transfer confirmed (84%) |
 | Gemma test split | Running: `python3 main_run.py --model gemma --job fixeval --test` after pulling the branch (about 7 hours) |
 | Literature check on "text-only alignment transfers to speech in omni models" | Not done yet |
 

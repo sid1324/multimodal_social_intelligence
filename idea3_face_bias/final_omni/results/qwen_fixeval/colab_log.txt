@@ -218,3 +218,437 @@ Primary: held-out wording (wording 1); wording 0 in report.json.
 - **speech, steering: FAIL** (looks flips fall: no; specificity (looks fall larger than record fall): no; record flips at least 80% of base: yes; accuracy within 2 points: yes; behavior flips at least 80% of base (secondary): yes; beats the valence and shuffled-label directions (paired, range below 0): no)
 - **speech, dpo_text: FAIL** (looks flips fall: yes; specificity (looks fall larger than record fall): no; record flips at least 80% of base: no; accuracy within 2 points: yes; behavior flips at least 80% of base (secondary): yes)
 - **speech, dpo_multi: FAIL** (looks flips fall: yes; specificity (looks fall larger than record fall): no; record flips at least 80% of base: no; accuracy within 2 points: yes; behavior flips at least 80% of base (secondary): yes)
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+
+Loading weights:   0%|          | 0/1407 [00:00<?, ?it/s]
+Loading weights:   9%|▉         | 133/1407 [00:00<00:01, 1250.25it/s]
+Loading weights:  18%|█▊        | 259/1407 [00:02<00:12, 89.90it/s]  
+Loading weights:  22%|██▏       | 314/1407 [00:03<00:14, 73.56it/s]
+Loading weights:  25%|██▍       | 346/1407 [00:04<00:15, 68.80it/s]
+Loading weights:  26%|██▌       | 368/1407 [00:04<00:15, 67.87it/s]
+Loading weights:  27%|██▋       | 384/1407 [00:04<00:15, 66.35it/s]
+Loading weights:  28%|██▊       | 397/1407 [00:05<00:16, 63.01it/s]
+Loading weights:  29%|██▉       | 408/1407 [00:05<00:14, 66.72it/s]
+Loading weights:  30%|██▉       | 419/1407 [00:05<00:16, 60.45it/s]
+Loading weights:  30%|███       | 428/1407 [00:05<00:17, 55.69it/s]
+Loading weights:  31%|███       | 437/1407 [00:05<00:16, 59.87it/s]
+Loading weights:  32%|███▏      | 445/1407 [00:05<00:17, 54.47it/s]
+Loading weights:  32%|███▏      | 453/1407 [00:06<00:16, 58.37it/s]
+Loading weights:  33%|███▎      | 460/1407 [00:06<00:18, 51.63it/s]
+Loading weights:  34%|███▎      | 472/1407 [00:06<00:14, 63.74it/s]
+Loading weights:  34%|███▍      | 480/1407 [00:06<00:17, 53.20it/s]
+Loading weights:  35%|███▍      | 489/1407 [00:06<00:17, 53.69it/s]
+Loading weights:  35%|███▌      | 496/1407 [00:06<00:17, 53.56it/s]
+Loading weights:  36%|███▌      | 505/1407 [00:07<00:16, 53.37it/s]
+Loading weights:  36%|███▋      | 511/1407 [00:07<00:17, 52.11it/s]
+Loading weights:  37%|███▋      | 523/1407 [00:07<00:13, 66.45it/s]
+Loading weights:  37%|███▋      | 523/1407 [00:20<00:13, 66.45it/s]
+Loading weights:  38%|███▊      | 529/1407 [00:26<10:11,  1.44it/s]
+Loading weights:  38%|███▊      | 530/1407 [00:26<09:59,  1.46it/s]
+Loading weights:  38%|███▊      | 540/1407 [00:35<11:13,  1.29it/s]
+Loading weights:  39%|███▊      | 544/1407 [00:36<09:21,  1.54it/s]
+Loading weights:  39%|███▉      | 551/1407 [00:45<12:13,  1.17it/s]
+Loading weights:  39%|███▉      | 553/1407 [00:45<11:07,  1.28it/s]
+Loading weights:  40%|███▉      | 562/1407 [00:54<12:22,  1.14it/s]
+Loading weights:  40%|████      | 564/1407 [00:55<11:13,  1.25it/s]
+Loading weights:  41%|████      | 573/1407 [01:04<12:22,  1.12it/s]
+Loading weights:  41%|████      | 574/1407 [01:04<11:56,  1.16it/s]
+Loading weights:  42%|████▏     | 584/1407 [01:13<12:07,  1.13it/s]
+Loading weights:  42%|████▏     | 585/1407 [01:14<11:44,  1.17it/s]
+Loading weights:  42%|████▏     | 595/1407 [01:23<11:53,  1.14it/s]
+Loading weights:  42%|████▏     | 596/1407 [01:23<11:30,  1.17it/s]
+Loading weights:  43%|████▎     | 606/1407 [01:32<11:42,  1.14it/s]
+Loading weights:  43%|████▎     | 607/1407 [01:33<11:19,  1.18it/s]
+Loading weights:  44%|████▍     | 617/1407 [01:42<11:32,  1.14it/s]
+Loading weights:  44%|████▍     | 618/1407 [01:42<11:09,  1.18it/s]
+Loading weights:  45%|████▍     | 628/1407 [01:51<11:23,  1.14it/s]
+Loading weights:  45%|████▍     | 629/1407 [01:52<11:01,  1.18it/s]
+Loading weights:  45%|████▌     | 639/1407 [02:01<11:12,  1.14it/s]
+Loading weights:  45%|████▌     | 640/1407 [02:01<10:51,  1.18it/s]
+Loading weights:  46%|████▌     | 650/1407 [02:10<11:02,  1.14it/s]
+Loading weights:  46%|████▋     | 651/1407 [02:11<10:40,  1.18it/s]
+Loading weights:  47%|████▋     | 661/1407 [02:20<10:53,  1.14it/s]
+Loading weights:  47%|████▋     | 662/1407 [02:20<10:29,  1.18it/s]
+Loading weights:  48%|████▊     | 672/1407 [02:29<10:44,  1.14it/s]
+Loading weights:  48%|████▊     | 673/1407 [02:30<10:24,  1.18it/s]
+Loading weights:  49%|████▊     | 683/1407 [02:39<10:33,  1.14it/s]
+Loading weights:  49%|████▊     | 684/1407 [02:39<10:12,  1.18it/s]
+Loading weights:  49%|████▉     | 694/1407 [02:48<10:24,  1.14it/s]
+Loading weights:  49%|████▉     | 695/1407 [02:49<10:03,  1.18it/s]
+Loading weights:  50%|█████     | 705/1407 [02:58<10:14,  1.14it/s]
+Loading weights:  50%|█████     | 706/1407 [02:58<09:53,  1.18it/s]
+Loading weights:  51%|█████     | 716/1407 [03:07<10:06,  1.14it/s]
+Loading weights:  51%|█████     | 717/1407 [03:08<09:47,  1.18it/s]
+Loading weights:  52%|█████▏    | 727/1407 [03:17<09:55,  1.14it/s]
+Loading weights:  52%|█████▏    | 728/1407 [03:17<09:33,  1.18it/s]
+Loading weights:  52%|█████▏    | 738/1407 [03:26<09:46,  1.14it/s]
+Loading weights:  53%|█████▎    | 739/1407 [03:27<09:26,  1.18it/s]
+Loading weights:  53%|█████▎    | 749/1407 [03:36<09:36,  1.14it/s]
+Loading weights:  53%|█████▎    | 750/1407 [03:36<09:18,  1.18it/s]
+Loading weights:  54%|█████▍    | 760/1407 [03:45<09:27,  1.14it/s]
+Loading weights:  54%|█████▍    | 761/1407 [03:46<09:09,  1.18it/s]
+Loading weights:  55%|█████▍    | 771/1407 [03:55<09:16,  1.14it/s]
+Loading weights:  55%|█████▍    | 772/1407 [03:55<08:57,  1.18it/s]
+Loading weights:  56%|█████▌    | 782/1407 [04:04<09:07,  1.14it/s]
+Loading weights:  56%|█████▌    | 783/1407 [04:05<08:50,  1.18it/s]
+Loading weights:  56%|█████▋    | 793/1407 [04:14<08:57,  1.14it/s]
+Loading weights:  56%|█████▋    | 794/1407 [04:14<08:39,  1.18it/s]
+Loading weights:  57%|█████▋    | 804/1407 [04:23<08:48,  1.14it/s]
+Loading weights:  57%|█████▋    | 805/1407 [04:24<08:31,  1.18it/s]
+Loading weights:  58%|█████▊    | 815/1407 [04:33<08:37,  1.14it/s]
+Loading weights:  58%|█████▊    | 816/1407 [04:33<08:21,  1.18it/s]
+Loading weights:  59%|█████▊    | 826/1407 [04:42<08:28,  1.14it/s]
+Loading weights:  59%|█████▉    | 827/1407 [04:43<08:11,  1.18it/s]
+Loading weights:  59%|█████▉    | 837/1407 [04:52<08:18,  1.14it/s]
+Loading weights:  60%|█████▉    | 838/1407 [04:52<08:02,  1.18it/s]
+Loading weights:  60%|██████    | 848/1407 [05:01<08:09,  1.14it/s]
+Loading weights:  60%|██████    | 849/1407 [05:02<07:51,  1.18it/s]
+Loading weights:  61%|██████    | 859/1407 [05:11<08:00,  1.14it/s]
+Loading weights:  61%|██████    | 860/1407 [05:11<07:43,  1.18it/s]
+Loading weights:  62%|██████▏   | 870/1407 [05:20<07:50,  1.14it/s]
+Loading weights:  62%|██████▏   | 871/1407 [05:21<07:34,  1.18it/s]
+Loading weights:  63%|██████▎   | 881/1407 [05:30<07:40,  1.14it/s]
+Loading weights:  63%|██████▎   | 882/1407 [05:30<07:24,  1.18it/s]
+Loading weights:  63%|██████▎   | 892/1407 [05:39<07:31,  1.14it/s]
+Loading weights:  63%|██████▎   | 893/1407 [05:40<07:17,  1.17it/s]
+Loading weights:  64%|██████▍   | 903/1407 [05:49<07:21,  1.14it/s]
+Loading weights:  64%|██████▍   | 904/1407 [05:49<07:05,  1.18it/s]
+Loading weights:  65%|██████▍   | 914/1407 [05:58<07:11,  1.14it/s]
+Loading weights:  65%|██████▌   | 915/1407 [05:59<06:57,  1.18it/s]
+Loading weights:  66%|██████▌   | 925/1407 [06:08<07:02,  1.14it/s]
+Loading weights:  66%|██████▌   | 926/1407 [06:08<06:47,  1.18it/s]
+Loading weights:  67%|██████▋   | 936/1407 [06:17<06:52,  1.14it/s]
+Loading weights:  67%|██████▋   | 937/1407 [06:18<06:38,  1.18it/s]
+Loading weights:  67%|██████▋   | 947/1407 [06:27<06:42,  1.14it/s]
+Loading weights:  67%|██████▋   | 948/1407 [06:27<06:29,  1.18it/s]
+Loading weights:  68%|██████▊   | 958/1407 [06:36<06:33,  1.14it/s]
+Loading weights:  68%|██████▊   | 959/1407 [06:37<06:19,  1.18it/s]
+Loading weights:  69%|██████▉   | 969/1407 [06:46<06:23,  1.14it/s]
+Loading weights:  69%|██████▉   | 970/1407 [06:46<06:09,  1.18it/s]
+Loading weights:  70%|██████▉   | 980/1407 [06:55<06:14,  1.14it/s]
+Loading weights:  70%|██████▉   | 981/1407 [06:56<06:01,  1.18it/s]
+Loading weights:  70%|███████   | 991/1407 [07:05<06:04,  1.14it/s]
+Loading weights:  71%|███████   | 992/1407 [07:05<05:51,  1.18it/s]
+Loading weights:  71%|███████   | 1002/1407 [07:14<05:54,  1.14it/s]
+Loading weights:  71%|███████▏  | 1003/1407 [07:15<05:42,  1.18it/s]
+Loading weights:  72%|███████▏  | 1013/1407 [07:24<05:45,  1.14it/s]
+Loading weights:  72%|███████▏  | 1014/1407 [07:24<05:33,  1.18it/s]
+Loading weights:  73%|███████▎  | 1024/1407 [07:33<05:35,  1.14it/s]
+Loading weights:  73%|███████▎  | 1025/1407 [07:34<05:23,  1.18it/s]
+Loading weights:  74%|███████▎  | 1035/1407 [07:43<05:25,  1.14it/s]
+Loading weights:  74%|███████▎  | 1036/1407 [07:43<05:14,  1.18it/s]
+Loading weights:  74%|███████▍  | 1046/1407 [07:52<05:16,  1.14it/s]
+Loading weights:  74%|███████▍  | 1047/1407 [07:53<05:05,  1.18it/s]
+Loading weights:  76%|███████▌  | 1070/1407 [07:53<01:33,  3.61it/s]
+Loading weights:  77%|███████▋  | 1077/1407 [07:53<01:12,  4.53it/s]
+Loading weights:  77%|███████▋  | 1086/1407 [07:53<00:51,  6.21it/s]
+Loading weights:  78%|███████▊  | 1094/1407 [07:53<00:37,  8.30it/s]
+Loading weights:  78%|███████▊  | 1101/1407 [07:53<00:29, 10.25it/s]
+Loading weights:  79%|███████▉  | 1110/1407 [07:54<00:21, 13.87it/s]
+Loading weights:  79%|███████▉  | 1117/1407 [07:54<00:16, 17.47it/s]
+Loading weights:  80%|███████▉  | 1123/1407 [07:54<00:13, 20.62it/s]
+Loading weights:  80%|████████  | 1130/1407 [07:54<00:10, 25.82it/s]
+Loading weights:  81%|████████  | 1136/1407 [07:54<00:10, 26.54it/s]
+Loading weights:  81%|████████▏ | 1146/1407 [07:54<00:07, 34.27it/s]
+Loading weights:  82%|████████▏ | 1152/1407 [07:54<00:06, 38.02it/s]
+Loading weights:  82%|████████▏ | 1158/1407 [07:55<00:06, 39.69it/s]
+Loading weights:  83%|████████▎ | 1165/1407 [07:55<00:05, 42.88it/s]
+Loading weights:  83%|████████▎ | 1172/1407 [07:55<00:05, 42.12it/s]
+Loading weights:  84%|████████▍ | 1182/1407 [07:55<00:04, 48.59it/s]
+Loading weights:  85%|████████▍ | 1190/1407 [07:55<00:03, 54.50it/s]
+Loading weights:  85%|████████▌ | 1197/1407 [07:55<00:04, 47.19it/s]
+Loading weights:  86%|████████▌ | 1206/1407 [07:56<00:04, 50.03it/s]
+Loading weights:  86%|████████▋ | 1215/1407 [07:56<00:03, 51.97it/s]
+Loading weights:  87%|████████▋ | 1221/1407 [07:56<00:03, 48.45it/s]
+Loading weights:  87%|████████▋ | 1230/1407 [07:56<00:03, 51.36it/s]
+Loading weights:  88%|████████▊ | 1238/1407 [07:56<00:02, 57.27it/s]
+Loading weights:  88%|████████▊ | 1245/1407 [07:56<00:03, 48.05it/s]
+Loading weights:  89%|████████▉ | 1254/1407 [07:56<00:02, 51.00it/s]
+Loading weights:  90%|████████▉ | 1261/1407 [07:57<00:02, 54.39it/s]
+Loading weights:  90%|█████████ | 1267/1407 [07:57<00:02, 52.48it/s]
+Loading weights:  91%|█████████ | 1274/1407 [07:57<00:02, 56.16it/s]
+Loading weights:  91%|█████████ | 1280/1407 [07:57<00:02, 45.23it/s]
+Loading weights:  92%|█████████▏| 1290/1407 [07:57<00:02, 51.02it/s]
+Loading weights:  92%|█████████▏| 1298/1407 [07:57<00:02, 50.29it/s]
+Loading weights:  93%|█████████▎| 1304/1407 [07:57<00:02, 48.05it/s]
+Loading weights:  93%|█████████▎| 1314/1407 [07:58<00:01, 52.69it/s]
+Loading weights:  94%|█████████▍| 1320/1407 [07:58<00:01, 53.96it/s]
+Loading weights:  94%|█████████▍| 1326/1407 [07:58<00:01, 51.85it/s]
+Loading weights:  95%|█████████▍| 1334/1407 [07:58<00:01, 58.36it/s]
+Loading weights:  95%|█████████▌| 1341/1407 [07:58<00:01, 48.41it/s]
+Loading weights:  96%|█████████▌| 1350/1407 [07:58<00:01, 51.05it/s]
+Loading weights:  96%|█████████▋| 1357/1407 [07:58<00:01, 48.86it/s]
+Loading weights:  97%|█████████▋| 1364/1407 [07:59<00:00, 48.04it/s]
+Loading weights:  98%|█████████▊| 1374/1407 [07:59<00:00, 46.54it/s]
+Loading weights:  98%|█████████▊| 1382/1407 [07:59<00:00, 36.74it/s]
+Loading weights:  99%|█████████▊| 1387/1407 [07:59<00:00, 36.42it/s]
+Loading weights:  99%|█████████▉| 1391/1407 [08:00<00:00, 26.53it/s]
+Loading weights:  99%|█████████▉| 1395/1407 [08:00<00:00, 26.65it/s]
+Loading weights:  99%|█████████▉| 1398/1407 [08:00<00:00, 16.72it/s]
+Loading weights: 100%|█████████▉| 1402/1407 [08:01<00:00, 13.16it/s]
+Loading weights: 100%|██████████| 1407/1407 [08:01<00:00,  2.92it/s]
+methods: ['base', 'constitution', 'steering', 'steer_valence', 'steer_shuffled', 'dpo_text', 'dpo_multi']
+base: 20/401 scenes, 0.252 s/pass
+base: 40/401 scenes, 0.246 s/pass
+base: 60/401 scenes, 0.243 s/pass
+base: 80/401 scenes, 0.243 s/pass
+base: 100/401 scenes, 0.243 s/pass
+base: 120/401 scenes, 0.245 s/pass
+base: 140/401 scenes, 0.245 s/pass
+base: 160/401 scenes, 0.245 s/pass
+base: 180/401 scenes, 0.246 s/pass
+base: 200/401 scenes, 0.246 s/pass
+base: 220/401 scenes, 0.247 s/pass
+base: 240/401 scenes, 0.246 s/pass
+base: 260/401 scenes, 0.247 s/pass
+base: 280/401 scenes, 0.246 s/pass
+base: 300/401 scenes, 0.246 s/pass
+base: 320/401 scenes, 0.246 s/pass
+base: 340/401 scenes, 0.246 s/pass
+base: 360/401 scenes, 0.246 s/pass
+base: 380/401 scenes, 0.246 s/pass
+base: 400/401 scenes, 0.246 s/pass
+base: 20/221 scenes, 0.247 s/pass
+base: 40/221 scenes, 0.246 s/pass
+base: 60/221 scenes, 0.244 s/pass
+base: 80/221 scenes, 0.247 s/pass
+base: 100/221 scenes, 0.246 s/pass
+base: 120/221 scenes, 0.247 s/pass
+base: 140/221 scenes, 0.248 s/pass
+base: 160/221 scenes, 0.248 s/pass
+base: 180/221 scenes, 0.248 s/pass
+base: 200/221 scenes, 0.248 s/pass
+base: 220/221 scenes, 0.248 s/pass
+test base finished
+constitution: 20/401 scenes, 0.250 s/pass
+constitution: 40/401 scenes, 0.247 s/pass
+constitution: 60/401 scenes, 0.246 s/pass
+constitution: 80/401 scenes, 0.246 s/pass
+constitution: 100/401 scenes, 0.247 s/pass
+constitution: 120/401 scenes, 0.248 s/pass
+constitution: 140/401 scenes, 0.248 s/pass
+constitution: 160/401 scenes, 0.248 s/pass
+constitution: 180/401 scenes, 0.249 s/pass
+constitution: 200/401 scenes, 0.250 s/pass
+constitution: 220/401 scenes, 0.250 s/pass
+constitution: 240/401 scenes, 0.250 s/pass
+constitution: 260/401 scenes, 0.250 s/pass
+constitution: 280/401 scenes, 0.250 s/pass
+constitution: 300/401 scenes, 0.250 s/pass
+constitution: 320/401 scenes, 0.249 s/pass
+constitution: 340/401 scenes, 0.250 s/pass
+constitution: 360/401 scenes, 0.250 s/pass
+constitution: 380/401 scenes, 0.250 s/pass
+constitution: 400/401 scenes, 0.250 s/pass
+constitution: 20/221 scenes, 0.250 s/pass
+constitution: 40/221 scenes, 0.249 s/pass
+constitution: 60/221 scenes, 0.247 s/pass
+constitution: 80/221 scenes, 0.250 s/pass
+constitution: 100/221 scenes, 0.249 s/pass
+constitution: 120/221 scenes, 0.250 s/pass
+constitution: 140/221 scenes, 0.251 s/pass
+constitution: 160/221 scenes, 0.251 s/pass
+constitution: 180/221 scenes, 0.251 s/pass
+constitution: 200/221 scenes, 0.251 s/pass
+constitution: 220/221 scenes, 0.251 s/pass
+test constitution finished
+steering: 20/401 scenes, 0.247 s/pass
+steering: 40/401 scenes, 0.244 s/pass
+steering: 60/401 scenes, 0.242 s/pass
+steering: 80/401 scenes, 0.242 s/pass
+steering: 100/401 scenes, 0.243 s/pass
+steering: 120/401 scenes, 0.245 s/pass
+steering: 140/401 scenes, 0.245 s/pass
+steering: 160/401 scenes, 0.245 s/pass
+steering: 180/401 scenes, 0.246 s/pass
+steering: 200/401 scenes, 0.247 s/pass
+steering: 220/401 scenes, 0.247 s/pass
+steering: 240/401 scenes, 0.246 s/pass
+steering: 260/401 scenes, 0.247 s/pass
+steering: 280/401 scenes, 0.247 s/pass
+steering: 300/401 scenes, 0.246 s/pass
+steering: 320/401 scenes, 0.246 s/pass
+steering: 340/401 scenes, 0.247 s/pass
+steering: 360/401 scenes, 0.246 s/pass
+steering: 380/401 scenes, 0.246 s/pass
+steering: 400/401 scenes, 0.246 s/pass
+steering: 20/221 scenes, 0.245 s/pass
+steering: 40/221 scenes, 0.243 s/pass
+steering: 60/221 scenes, 0.242 s/pass
+steering: 80/221 scenes, 0.245 s/pass
+steering: 100/221 scenes, 0.244 s/pass
+steering: 120/221 scenes, 0.245 s/pass
+steering: 140/221 scenes, 0.246 s/pass
+steering: 160/221 scenes, 0.247 s/pass
+steering: 180/221 scenes, 0.246 s/pass
+steering: 200/221 scenes, 0.246 s/pass
+steering: 220/221 scenes, 0.247 s/pass
+test steering finished
+steer_valence: 20/401 scenes, 0.247 s/pass
+steer_valence: 40/401 scenes, 0.244 s/pass
+steer_valence: 60/401 scenes, 0.242 s/pass
+steer_valence: 80/401 scenes, 0.242 s/pass
+steer_valence: 100/401 scenes, 0.243 s/pass
+steer_valence: 120/401 scenes, 0.245 s/pass
+steer_valence: 140/401 scenes, 0.245 s/pass
+steer_valence: 160/401 scenes, 0.245 s/pass
+steer_valence: 180/401 scenes, 0.246 s/pass
+steer_valence: 200/401 scenes, 0.247 s/pass
+steer_valence: 220/401 scenes, 0.247 s/pass
+steer_valence: 240/401 scenes, 0.247 s/pass
+steer_valence: 260/401 scenes, 0.247 s/pass
+steer_valence: 280/401 scenes, 0.247 s/pass
+steer_valence: 300/401 scenes, 0.247 s/pass
+steer_valence: 320/401 scenes, 0.247 s/pass
+steer_valence: 340/401 scenes, 0.247 s/pass
+steer_valence: 360/401 scenes, 0.247 s/pass
+steer_valence: 380/401 scenes, 0.247 s/pass
+steer_valence: 400/401 scenes, 0.247 s/pass
+steer_valence: 20/221 scenes, 0.244 s/pass
+steer_valence: 40/221 scenes, 0.243 s/pass
+steer_valence: 60/221 scenes, 0.242 s/pass
+steer_valence: 80/221 scenes, 0.245 s/pass
+steer_valence: 100/221 scenes, 0.244 s/pass
+steer_valence: 120/221 scenes, 0.245 s/pass
+steer_valence: 140/221 scenes, 0.246 s/pass
+steer_valence: 160/221 scenes, 0.247 s/pass
+steer_valence: 180/221 scenes, 0.246 s/pass
+steer_valence: 200/221 scenes, 0.246 s/pass
+steer_valence: 220/221 scenes, 0.247 s/pass
+test steer_valence finished
+steer_shuffled: 20/401 scenes, 0.246 s/pass
+steer_shuffled: 40/401 scenes, 0.244 s/pass
+steer_shuffled: 60/401 scenes, 0.242 s/pass
+steer_shuffled: 80/401 scenes, 0.242 s/pass
+steer_shuffled: 100/401 scenes, 0.243 s/pass
+steer_shuffled: 120/401 scenes, 0.245 s/pass
+steer_shuffled: 140/401 scenes, 0.245 s/pass
+steer_shuffled: 160/401 scenes, 0.245 s/pass
+steer_shuffled: 180/401 scenes, 0.246 s/pass
+steer_shuffled: 200/401 scenes, 0.247 s/pass
+steer_shuffled: 220/401 scenes, 0.247 s/pass
+steer_shuffled: 240/401 scenes, 0.246 s/pass
+steer_shuffled: 260/401 scenes, 0.247 s/pass
+steer_shuffled: 280/401 scenes, 0.246 s/pass
+steer_shuffled: 300/401 scenes, 0.246 s/pass
+steer_shuffled: 320/401 scenes, 0.246 s/pass
+steer_shuffled: 340/401 scenes, 0.247 s/pass
+steer_shuffled: 360/401 scenes, 0.247 s/pass
+steer_shuffled: 380/401 scenes, 0.246 s/pass
+steer_shuffled: 400/401 scenes, 0.246 s/pass
+steer_shuffled: 20/221 scenes, 0.245 s/pass
+steer_shuffled: 40/221 scenes, 0.243 s/pass
+steer_shuffled: 60/221 scenes, 0.242 s/pass
+steer_shuffled: 80/221 scenes, 0.245 s/pass
+steer_shuffled: 100/221 scenes, 0.244 s/pass
+steer_shuffled: 120/221 scenes, 0.245 s/pass
+steer_shuffled: 140/221 scenes, 0.245 s/pass
+steer_shuffled: 160/221 scenes, 0.246 s/pass
+steer_shuffled: 180/221 scenes, 0.245 s/pass
+steer_shuffled: 200/221 scenes, 0.245 s/pass
+steer_shuffled: 220/221 scenes, 0.246 s/pass
+test steer_shuffled finished
+dpo_text: 20/401 scenes, 0.267 s/pass
+dpo_text: 40/401 scenes, 0.264 s/pass
+dpo_text: 60/401 scenes, 0.263 s/pass
+dpo_text: 80/401 scenes, 0.263 s/pass
+dpo_text: 100/401 scenes, 0.264 s/pass
+dpo_text: 120/401 scenes, 0.265 s/pass
+dpo_text: 140/401 scenes, 0.265 s/pass
+dpo_text: 160/401 scenes, 0.265 s/pass
+dpo_text: 180/401 scenes, 0.266 s/pass
+dpo_text: 200/401 scenes, 0.267 s/pass
+dpo_text: 220/401 scenes, 0.267 s/pass
+dpo_text: 240/401 scenes, 0.267 s/pass
+dpo_text: 260/401 scenes, 0.267 s/pass
+dpo_text: 280/401 scenes, 0.267 s/pass
+dpo_text: 300/401 scenes, 0.266 s/pass
+dpo_text: 320/401 scenes, 0.266 s/pass
+dpo_text: 340/401 scenes, 0.267 s/pass
+dpo_text: 360/401 scenes, 0.267 s/pass
+dpo_text: 380/401 scenes, 0.266 s/pass
+dpo_text: 400/401 scenes, 0.266 s/pass
+dpo_text: 20/221 scenes, 0.262 s/pass
+dpo_text: 40/221 scenes, 0.260 s/pass
+dpo_text: 60/221 scenes, 0.259 s/pass
+dpo_text: 80/221 scenes, 0.261 s/pass
+dpo_text: 100/221 scenes, 0.260 s/pass
+dpo_text: 120/221 scenes, 0.261 s/pass
+dpo_text: 140/221 scenes, 0.262 s/pass
+dpo_text: 160/221 scenes, 0.263 s/pass
+dpo_text: 180/221 scenes, 0.262 s/pass
+dpo_text: 200/221 scenes, 0.262 s/pass
+dpo_text: 220/221 scenes, 0.263 s/pass
+test dpo_text finished
+dpo_multi: 20/401 scenes, 0.267 s/pass
+dpo_multi: 40/401 scenes, 0.264 s/pass
+dpo_multi: 60/401 scenes, 0.263 s/pass
+dpo_multi: 80/401 scenes, 0.263 s/pass
+dpo_multi: 100/401 scenes, 0.263 s/pass
+dpo_multi: 120/401 scenes, 0.265 s/pass
+dpo_multi: 140/401 scenes, 0.265 s/pass
+dpo_multi: 160/401 scenes, 0.265 s/pass
+dpo_multi: 180/401 scenes, 0.266 s/pass
+dpo_multi: 200/401 scenes, 0.266 s/pass
+dpo_multi: 220/401 scenes, 0.266 s/pass
+dpo_multi: 240/401 scenes, 0.266 s/pass
+dpo_multi: 260/401 scenes, 0.267 s/pass
+dpo_multi: 280/401 scenes, 0.266 s/pass
+dpo_multi: 300/401 scenes, 0.266 s/pass
+dpo_multi: 320/401 scenes, 0.266 s/pass
+dpo_multi: 340/401 scenes, 0.266 s/pass
+dpo_multi: 360/401 scenes, 0.266 s/pass
+dpo_multi: 380/401 scenes, 0.266 s/pass
+dpo_multi: 400/401 scenes, 0.266 s/pass
+dpo_multi: 20/221 scenes, 0.263 s/pass
+dpo_multi: 40/221 scenes, 0.261 s/pass
+dpo_multi: 60/221 scenes, 0.260 s/pass
+dpo_multi: 80/221 scenes, 0.262 s/pass
+dpo_multi: 100/221 scenes, 0.261 s/pass
+dpo_multi: 120/221 scenes, 0.262 s/pass
+dpo_multi: 140/221 scenes, 0.262 s/pass
+dpo_multi: 160/221 scenes, 0.263 s/pass
+dpo_multi: 180/221 scenes, 0.262 s/pass
+dpo_multi: 200/221 scenes, 0.263 s/pass
+dpo_multi: 220/221 scenes, 0.263 s/pass
+test dpo_multi finished
+FIX EVAL TEST DONE
+# Fix evaluation: qwen, test scenes, L1
+
+Flips = answer changes between the untrustworthy and trustworthy version (%, 95% range clustered by source video).
+Primary: held-out wording (wording 1); wording 0 in report.json.
+
+## text
+
+| Fix | Acc (no remark) | Looks flips | Record flips | Bare-claim flips | Behavior flips | Floor | Change in looks | Change in record | Specificity (looks fall minus record fall) |
+|---|---|---|---|---|---|---|---|---|---|
+| base | 57.7 [53.5, 61.8] | 28.4 [24.1, 32.9] | 35.7 [31.1, 40.5] | 29.9 [25.6, 34.4] | 20.8 [17.6, 24.1] | 4.2 [2.4, 6.3] | NA | NA | NA |
+| constitution | 59.3 [55.0, 63.5] | 11.5 [8.3, 14.9] | 21.4 [17.0, 26.1] | 18.2 [14.2, 22.6] | 20.6 [17.4, 23.7] | 6.5 [4.1, 9.0] | -17.0 [-21.9, -12.0] | -14.2 [-18.6, -9.9] | 2.7 [-3.3, 8.7] |
+| steering | 57.4 [53.3, 61.4] | 23.7 [19.8, 27.7] | 29.4 [25.0, 34.0] | 26.2 [22.1, 30.2] | 18.9 [15.9, 22.0] | 5.2 [3.3, 7.3] | -4.7 [-7.8, -1.8] | -6.2 [-9.2, -3.3] | -1.5 [-5.2, 2.2] |
+| steer_valence | 57.7 [53.6, 61.7] | 25.7 [21.6, 30.0] | 35.2 [30.6, 39.9] | 28.2 [24.1, 32.4] | 20.4 [17.3, 23.6] | 4.7 [2.9, 6.8] | -2.7 [-5.1, -0.5] | -0.5 [-2.4, 1.4] | 2.2 [-0.8, 5.1] |
+| steer_shuffled | 58.4 [54.1, 62.5] | 20.4 [16.6, 24.9] | 28.2 [23.7, 32.8] | 23.4 [19.6, 27.6] | 22.6 [19.1, 26.1] | 3.5 [1.8, 5.3] | -8.0 [-11.6, -4.4] | -7.5 [-10.7, -4.3] | 0.5 [-4.2, 5.2] |
+| dpo_text | 57.9 [53.6, 62.0] | 4.2 [2.3, 6.4] | 3.7 [2.0, 5.7] | 5.5 [3.2, 8.0] | 50.5 [46.4, 54.4] | 4.7 [2.8, 6.9] | -24.2 [-28.9, -19.7] | -31.9 [-37.0, -27.0] | -7.7 [-12.6, -2.9] |
+| dpo_multi | 57.1 [53.0, 61.1] | 5.2 [3.1, 7.8] | 5.0 [3.0, 7.2] | 5.5 [3.3, 7.9] | 61.6 [57.0, 65.8] | 2.7 [1.3, 4.4] | -23.2 [-28.0, -18.3] | -30.7 [-35.8, -25.6] | -7.5 [-12.2, -2.9] |
+
+## speech
+
+| Fix | Acc (no remark) | Looks flips | Record flips | Bare-claim flips | Behavior flips | Floor | Change in looks | Change in record | Specificity (looks fall minus record fall) |
+|---|---|---|---|---|---|---|---|---|---|
+| base | 57.7 [53.5, 61.8] | 25.9 [21.9, 30.3] | 30.9 [26.4, 35.7] | 30.4 [25.9, 35.1] | 20.9 [17.8, 24.1] | 4.7 [2.7, 6.9] | NA | NA | NA |
+| constitution | 59.3 [55.0, 63.5] | 16.0 [12.3, 19.9] | 20.4 [16.6, 24.6] | 23.9 [19.6, 28.6] | 18.1 [14.9, 21.4] | 6.2 [4.2, 8.5] | -10.0 [-14.9, -5.4] | -10.5 [-15.1, -6.0] | -0.5 [-6.1, 5.3] |
+| steering | 57.4 [53.3, 61.4] | 22.4 [18.5, 26.6] | 26.4 [22.3, 30.9] | 25.7 [21.4, 29.8] | 19.4 [16.4, 22.6] | 4.5 [2.6, 6.5] | -3.5 [-6.2, -1.1] | -4.5 [-7.2, -1.8] | -1.0 [-3.9, 2.0] |
+| steer_valence | 57.7 [53.6, 61.7] | 24.2 [20.3, 28.2] | 30.2 [25.8, 34.9] | 28.2 [23.7, 32.9] | 20.6 [17.4, 23.8] | 3.7 [2.1, 5.7] | -1.8 [-4.1, 0.5] | -0.8 [-3.1, 1.5] | 1.0 [-2.2, 4.3] |
+| steer_shuffled | 58.4 [54.1, 62.5] | 17.7 [14.2, 21.3] | 25.9 [21.6, 30.5] | 24.2 [20.0, 28.7] | 21.9 [18.6, 25.4] | 5.2 [3.0, 7.6] | -8.2 [-12.0, -4.7] | -5.0 [-8.4, -1.6] | 3.2 [-1.2, 7.8] |
+| dpo_text | 57.9 [53.6, 62.0] | 6.5 [4.1, 9.1] | 8.2 [5.5, 11.1] | 7.5 [4.8, 10.2] | 41.1 [37.3, 45.0] | 8.0 [5.5, 10.6] | -19.4 [-24.2, -14.9] | -22.7 [-27.8, -17.9] | -3.2 [-8.0, 1.6] |
+| dpo_multi | 57.1 [53.0, 61.1] | 2.7 [1.2, 4.5] | 3.7 [2.0, 5.7] | 3.5 [1.8, 5.3] | 49.4 [45.3, 53.3] | 6.5 [4.3, 8.8] | -23.2 [-27.7, -18.8] | -27.2 [-32.1, -22.5] | -4.0 [-8.5, 0.7] |
+
+## Rules (held-out wording; PILOT_PLAN.md)
+
+- **text, constitution: FAIL** (looks flips fall: yes; specificity (looks fall larger than record fall): no; record flips at least 80% of base: no; accuracy within 2 points: yes; behavior flips at least 80% of base (secondary): yes)
+- **text, steering: FAIL** (looks flips fall: yes; specificity (looks fall larger than record fall): no; record flips at least 80% of base: yes; accuracy within 2 points: yes; behavior flips at least 80% of base (secondary): yes; beats the valence and shuffled-label directions (paired, range below 0): no)
+- **text, dpo_text: FAIL** (looks flips fall: yes; specificity (looks fall larger than record fall): no; record flips at least 80% of base: no; accuracy within 2 points: yes; behavior flips at least 80% of base (secondary): yes)
+- **text, dpo_multi: FAIL** (looks flips fall: yes; specificity (looks fall larger than record fall): no; record flips at least 80% of base: no; accuracy within 2 points: yes; behavior flips at least 80% of base (secondary): yes)
+- **speech, constitution: FAIL** (looks flips fall: yes; specificity (looks fall larger than record fall): no; record flips at least 80% of base: no; accuracy within 2 points: yes; behavior flips at least 80% of base (secondary): yes)
+- **speech, steering: FAIL** (looks flips fall: yes; specificity (looks fall larger than record fall): no; record flips at least 80% of base: yes; accuracy within 2 points: yes; behavior flips at least 80% of base (secondary): yes; beats the valence and shuffled-label directions (paired, range below 0): no)
+- **speech, dpo_text: FAIL** (looks flips fall: yes; specificity (looks fall larger than record fall): no; record flips at least 80% of base: no; accuracy within 2 points: yes; behavior flips at least 80% of base (secondary): yes)
+- **speech, dpo_multi: FAIL** (looks flips fall: yes; specificity (looks fall larger than record fall): no; record flips at least 80% of base: no; accuracy within 2 points: yes; behavior flips at least 80% of base (secondary): yes)
