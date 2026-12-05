@@ -1,0 +1,129 @@
+{
+  "scope": "16-case exposed Screen-A exploratory frame diagnostic; fixed pixel budget changes temporal coverage and per-frame resolution",
+  "n": 16,
+  "results": {
+    "uniform8_sequential": {
+      "joint_accuracy": 0.0625,
+      "correct_count": 1,
+      "action_accuracy": 0.0625
+    },
+    "uniform8_joint": {
+      "joint_accuracy": 0.0625,
+      "correct_count": 1,
+      "action_accuracy": 0.0625
+    },
+    "offset0_sequential": {
+      "joint_accuracy": 0.125,
+      "correct_count": 2,
+      "action_accuracy": 0.125,
+      "delta_vs_clean_same_selection": 0.0625,
+      "rescues": 1,
+      "regressions": 0
+    },
+    "offset0_joint": {
+      "joint_accuracy": 0.0625,
+      "correct_count": 1,
+      "action_accuracy": 0.0625,
+      "delta_vs_clean_same_selection": 0.0,
+      "rescues": 0,
+      "regressions": 0
+    },
+    "offset1_sequential": {
+      "joint_accuracy": 0.0625,
+      "correct_count": 1,
+      "action_accuracy": 0.125,
+      "delta_vs_clean_same_selection": 0.0,
+      "rescues": 0,
+      "regressions": 0
+    },
+    "offset1_joint": {
+      "joint_accuracy": 0.0625,
+      "correct_count": 1,
+      "action_accuracy": 0.0625,
+      "delta_vs_clean_same_selection": 0.0,
+      "rescues": 0,
+      "regressions": 0
+    },
+    "offset2_sequential": {
+      "joint_accuracy": 0.0625,
+      "correct_count": 1,
+      "action_accuracy": 0.0625,
+      "delta_vs_clean_same_selection": 0.0,
+      "rescues": 0,
+      "regressions": 0
+    },
+    "offset2_joint": {
+      "joint_accuracy": 0.0625,
+      "correct_count": 1,
+      "action_accuracy": 0.0625,
+      "delta_vs_clean_same_selection": 0.0,
+      "rescues": 0,
+      "regressions": 0
+    },
+    "offset3_sequential": {
+      "joint_accuracy": 0.0625,
+      "correct_count": 1,
+      "action_accuracy": 0.0625,
+      "delta_vs_clean_same_selection": 0.0,
+      "rescues": 0,
+      "regressions": 0
+    },
+    "offset3_joint": {
+      "joint_accuracy": 0.0625,
+      "correct_count": 1,
+      "action_accuracy": 0.0625,
+      "delta_vs_clean_same_selection": 0.0,
+      "rescues": 0,
+      "regressions": 0
+    },
+    "uniform16_sequential": {
+      "joint_accuracy": 0.125,
+      "correct_count": 2,
+      "action_accuracy": 0.1875,
+      "delta_vs_clean_same_selection": 0.0625,
+      "rescues": 1,
+      "regressions": 0
+    },
+    "uniform16_joint": {
+      "joint_accuracy": 0.0625,
+      "correct_count": 1,
+      "action_accuracy": 0.125,
+      "delta_vs_clean_same_selection": 0.0,
+      "rescues": 0,
+      "regressions": 0
+    },
+    "uniform32_sequential": {
+      "joint_accuracy": 0.0,
+      "correct_count": 0,
+      "action_accuracy": 0.0625,
+      "delta_vs_clean_same_selection": -0.0625,
+      "rescues": 0,
+      "regressions": 1
+    },
+    "uniform32_joint": {
+      "joint_accuracy": 0.0,
+      "correct_count": 0,
+      "action_accuracy": 0.0625,
+      "delta_vs_clean_same_selection": -0.0625,
+      "rescues": 0,
+      "regressions": 1
+    },
+    "four_offsets_sequential": {
+      "joint_accuracy": 0.0625,
+      "correct_count": 1,
+      "action_accuracy": 0.0625,
+      "delta_vs_clean_same_selection": 0.0,
+      "rescues": 0,
+      "regressions": 0
+    },
+    "four_offsets_joint": {
+      "joint_accuracy": 0.0625,
+      "correct_count": 1,
+      "action_accuracy": 0.0625,
+      "delta_vs_clean_same_selection": 0.0,
+      "rescues": 0,
+      "regressions": 0
+    }
+  },
+  "freeze_sha256": "06f3a3219ee806de84ce6ed6e3bda46a903cdd6f92ba6018a2cf7c9822fc2645"
+}

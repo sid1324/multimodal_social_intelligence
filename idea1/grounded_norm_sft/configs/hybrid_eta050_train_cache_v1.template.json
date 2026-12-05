@@ -1,0 +1,63 @@
+{
+  "_template": "Unreserved train frozen-base cache acquisition for prospective eta=0.5 experiment. Cache acquisition mathematics are unchanged and eta is not applicable. Root sole submitter; render/check/reserve separately under aggregate100GPUh lifetime authority including history and open reservations. This config grants no SealB or training authority. Train action1395 + generic1236 =2631 forwards. Development549 forwards took587 scheduler seconds; linear2813s plus25%=3516s (~59min);90min/3SU hard cap includes load/IO margin. Estimates are not measurements; native cache resumable, no automatic retries assumed. Preserve source5145 identity for future consumers even if their execution release differs.",
+  "schema": "gn_hybrid_launch_v1",
+  "phase": "hybrid_cache",
+  "authorization": {
+    "approval_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/approvals/compute_approval_aggregate_100gpuh_20261023.json",
+    "approval_sha256": "092ff07d0348d1e30c2d467f4e187be766ce5e77c498ea3f9cba1481568b9994",
+    "reservation_id": null,
+    "source_snapshot_sha256": "5145a2aa212a04670a3f74fd6b8ab28b60ac3e848b09698fb2b2eccd19251e4c",
+    "source_manifest_sha256": "77f81e9a3454cb5605bb6c1fec1c6cbe6d638f9b2506135f208189ae3db2fdf8"
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 90,
+    "stop_margin_minutes": 5,
+    "item_reserve_seconds": 60
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_cache/train_eta050_v1",
+    "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/5145a2aa212a04670a3f74fd6b8ab28b60ac3e848b09698fb2b2eccd19251e4c",
+    "processor_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "rights_attestation": {
+    "attested_by": "Siddharth Singh",
+    "attested_at": "2026-10-22T20:05:03+00:00",
+    "datasets": [
+      "normlens",
+      "normbank",
+      "egonormia"
+    ],
+    "statement": "User attests all data-use permissions are complete; recorded from existing authorization, not independently certified; see provenance/DATA_USE_ATTESTATION.md. Timestamp records the persistent prior attestation now, not the precise original utterance time."
+  },
+  "seal_a": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_BASELINE_PROTOCOL_20261022.txt",
+    "sha256": "facddd4dec4e608bd4b81ff11a7fbcc754a914b58a224ffa411a5aee7c599456"
+  },
+  "data": {
+    "normlens_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/normlens_post_ego_overlap_v1/normlens_examples_post_ego_overlap.jsonl",
+    "normlens_manifest_sha256": "2be762f619bd39d1bbf634c9946035511f0b1f1cf0f5f03df157f53ef970063f",
+    "normlens_image_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/data/raw/normlens/image"
+  },
+  "split": "train",
+  "operator_plan": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/hybrid_norm_sft_plan_FINAL_v1.2.md",
+    "sha256": "73018242c9a0d9b4cb1e5295209b6072d2ba674d99f1c3c070051a5dc3a48a26"
+  },
+  "prospective_experiment_provenance": {
+    "user_authorization": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/USER_ETA050_AMENDMENT_APPROVAL_20261023.txt",
+      "sha256": "53cedd4cbc4f61e3f299d76473108c5d1203196ba54e26d96bfa61782da6e645"
+    },
+    "diagnostic": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_potency/prospective_eta050_active_parity_v1/diagnostic-prospective-potency-eta050-active-parity-v1.json",
+      "sha256": "f73b0eb924302cef9e8d9964dbe6bde7508e612fb43c9d0ad69864b2bb3d7079"
+    },
+    "scope": "Provenance only; cache acquisition has no eta parameter. Diagnostic PASS does not authorize training or SealB. Original eta=0.25 failure is preserved."
+  }
+}

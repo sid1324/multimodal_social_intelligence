@@ -1,0 +1,37 @@
+{
+  "scope": "Exposed-development image dependence, not evidence faithfulness or new-method efficacy",
+  "n": 32,
+  "original_groups": 7,
+  "no_independence_or_significance_claim": "Donors reused across sources; no naive example confidence intervals",
+  "hardware": {
+    "name": "NVIDIA L40S",
+    "driver": "620.70.06",
+    "tier": "Modal separate from AWS and NCSA"
+  },
+  "arms": {
+    "B1": {
+      "mean_nll": {
+        "correct": 0.5724823251948692,
+        "mismatched": 0.6067146031418815
+      },
+      "mean_mismatch_minus_correct": 0.034232277947012335,
+      "mean_absolute_probability_change": 0.10160616029659139
+    },
+    "H-T": {
+      "mean_nll": {
+        "correct": 0.5711315770555908,
+        "mismatched": 0.6014219698457358
+      },
+      "mean_mismatch_minus_correct": 0.03029039279014493,
+      "mean_absolute_probability_change": 0.09395095619538558
+    },
+    "H-R": {
+      "mean_nll": {
+        "correct": 0.5311956613635024,
+        "mismatched": 0.5765085814831158
+      },
+      "mean_mismatch_minus_correct": 0.04531292011961341,
+      "mean_absolute_probability_change": 0.0939625797915753
+    }
+  }
+}

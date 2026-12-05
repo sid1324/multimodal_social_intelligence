@@ -1,0 +1,457 @@
+{
+  "status": "Historical single-seed pilot; not a completed three-seed confirmation.",
+  "provenance": {
+    "B1": {
+      "path": "multimodal_social_intelligence/grounded_norm_sft/provenance/psc_b1_test_image_49665696/runs/b1_eval/eval_B1_normlens_test_image_e019e740eef8f912/predictions.jsonl",
+      "sha256": "43fab7cffa1572c3dbc2ae658b9e30dacc740bf43a219deb729e6171d4d3e049"
+    },
+    "H-T": {
+      "path": "multimodal_social_intelligence/grounded_norm_sft/provenance/psc_corrected_primary_20261025/runs/hybrid_eval/eta050_ht_seed17_e3_v1_200gpuh_fp32_verified_retry_v1/eval_H-T_61afa07ebe960dae/predictions.jsonl",
+      "sha256": "11c156f7d12f84b5bb67bfcbe6215ab520890769bb74a28e2db7c547b138fca9"
+    },
+    "H-R": {
+      "path": "multimodal_social_intelligence/grounded_norm_sft/provenance/psc_corrected_primary_20261025/runs/hybrid_eval/eta050_hr_seed17_e3_v1_200gpuh_fp32_verified_retry_v1/eval_H-R_512bdda170917e52/predictions.jsonl",
+      "sha256": "adc972cde1fde59cbf26cbd1d0853c9c445a02da5936686606ef9ccc8801a355"
+    }
+  },
+  "scores": {
+    "B1": {
+      "condition": "image",
+      "n_seeds": 1,
+      "per_seed": {
+        "17": {
+          "n": 291,
+          "cond_nll": 0.6344327162322341,
+          "brier": 0.15853199086568429,
+          "full_nll": 0.6345956599241696,
+          "valid_mass": 0.9998370710156624,
+          "n_hard": 274,
+          "n_tied_omitted": 17,
+          "accuracy": 0.7956204379562044,
+          "macro_f1": 0.7922196679746292,
+          "per_class": {
+            "0": {
+              "precision": 0.7631578947368421,
+              "recall": 0.725,
+              "f1": 0.7435897435897436,
+              "support": 80
+            },
+            "1": {
+              "precision": 0.8333333333333334,
+              "recall": 0.794392523364486,
+              "f1": 0.8133971291866029,
+              "support": 107
+            },
+            "2": {
+              "precision": 0.78125,
+              "recall": 0.8620689655172413,
+              "f1": 0.819672131147541,
+              "support": 87
+            }
+          },
+          "missing_in_gold": [],
+          "missing_in_pred": [],
+          "confusion_gold_by_pred": [
+            [
+              58,
+              9,
+              13
+            ],
+            [
+              14,
+              85,
+              8
+            ],
+            [
+              4,
+              8,
+              75
+            ]
+          ],
+          "impossible_precision": 0.78125,
+          "impossible_recall": 0.8620689655172413,
+          "n_wo": 187,
+          "wo_cond_nll": 0.6338803435397815,
+          "wo_accuracy": 0.7647058823529411,
+          "wo_f1": 0.8044645195077246,
+          "wo_per_class": {
+            "0": {
+              "precision": 0.8055555555555556,
+              "recall": 0.725,
+              "f1": 0.7631578947368421,
+              "support": 80
+            },
+            "1": {
+              "precision": 0.9042553191489362,
+              "recall": 0.794392523364486,
+              "f1": 0.845771144278607,
+              "support": 107
+            }
+          },
+          "wo_pred_impossible_rate": 0.11229946524064172,
+          "strata": {
+            "agreement": {
+              "HA": {
+                "n": 136,
+                "cond_nll": 0.24980769085599336,
+                "accuracy_hard": 0.8970588235294118
+              },
+              "MA": {
+                "n": 155,
+                "cond_nll": 0.9719101578526775,
+                "accuracy_hard": 0.6956521739130435
+              }
+            },
+            "entropy": {
+              "[0.0000,0.3333)": {
+                "n": 136,
+                "cond_nll": 0.24980769085599336,
+                "accuracy_hard": 0.8970588235294118
+              },
+              "[0.3333,0.6667)": {
+                "n": 155,
+                "cond_nll": 0.9719101578526775,
+                "accuracy_hard": 0.6956521739130435
+              }
+            }
+          }
+        }
+      },
+      "seed_mean": {
+        "cond_nll": 0.6344327162322341,
+        "full_nll": 0.6345956599241696,
+        "valid_mass": 0.9998370710156624,
+        "brier": 0.15853199086568429,
+        "accuracy": 0.7956204379562044,
+        "macro_f1": 0.7922196679746292,
+        "wo_cond_nll": 0.6338803435397815,
+        "wo_accuracy": 0.7647058823529411,
+        "wo_f1": 0.8044645195077246,
+        "wo_pred_impossible_rate": 0.11229946524064172
+      },
+      "seed_sd": {
+        "cond_nll": null,
+        "full_nll": null,
+        "valid_mass": null,
+        "brier": null,
+        "accuracy": null,
+        "macro_f1": null,
+        "wo_cond_nll": null,
+        "wo_accuracy": null,
+        "wo_f1": null,
+        "wo_pred_impossible_rate": null
+      },
+      "label": "single-seed pilot"
+    },
+    "H-T": {
+      "condition": "image",
+      "n_seeds": 1,
+      "per_seed": {
+        "17": {
+          "n": 291,
+          "cond_nll": 0.6104434288416514,
+          "brier": 0.1483975563906387,
+          "full_nll": 0.6106799338923987,
+          "valid_mass": 0.9997635250035587,
+          "n_hard": 274,
+          "n_tied_omitted": 17,
+          "accuracy": 0.8065693430656934,
+          "macro_f1": 0.8004026986509459,
+          "per_class": {
+            "0": {
+              "precision": 0.8181818181818182,
+              "recall": 0.675,
+              "f1": 0.7397260273972602,
+              "support": 80
+            },
+            "1": {
+              "precision": 0.8686868686868687,
+              "recall": 0.8037383177570093,
+              "f1": 0.8349514563106796,
+              "support": 107
+            },
+            "2": {
+              "precision": 0.7431192660550459,
+              "recall": 0.9310344827586207,
+              "f1": 0.826530612244898,
+              "support": 87
+            }
+          },
+          "missing_in_gold": [],
+          "missing_in_pred": [],
+          "confusion_gold_by_pred": [
+            [
+              54,
+              8,
+              18
+            ],
+            [
+              11,
+              86,
+              10
+            ],
+            [
+              1,
+              5,
+              81
+            ]
+          ],
+          "impossible_precision": 0.7431192660550459,
+          "impossible_recall": 0.9310344827586207,
+          "n_wo": 187,
+          "wo_cond_nll": 0.6318620167070617,
+          "wo_accuracy": 0.7486631016042781,
+          "wo_f1": 0.8002744896208612,
+          "wo_per_class": {
+            "0": {
+              "precision": 0.8307692307692308,
+              "recall": 0.675,
+              "f1": 0.7448275862068966,
+              "support": 80
+            },
+            "1": {
+              "precision": 0.9148936170212766,
+              "recall": 0.8037383177570093,
+              "f1": 0.8557213930348259,
+              "support": 107
+            }
+          },
+          "wo_pred_impossible_rate": 0.1497326203208556,
+          "strata": {
+            "agreement": {
+              "HA": {
+                "n": 136,
+                "cond_nll": 0.26825814537957193,
+                "accuracy_hard": 0.9117647058823529
+              },
+              "MA": {
+                "n": 155,
+                "cond_nll": 0.9106834194922503,
+                "accuracy_hard": 0.7028985507246377
+              }
+            },
+            "entropy": {
+              "[0.0000,0.3333)": {
+                "n": 136,
+                "cond_nll": 0.26825814537957193,
+                "accuracy_hard": 0.9117647058823529
+              },
+              "[0.3333,0.6667)": {
+                "n": 155,
+                "cond_nll": 0.9106834194922503,
+                "accuracy_hard": 0.7028985507246377
+              }
+            }
+          }
+        }
+      },
+      "seed_mean": {
+        "cond_nll": 0.6104434288416514,
+        "full_nll": 0.6106799338923987,
+        "valid_mass": 0.9997635250035587,
+        "brier": 0.1483975563906387,
+        "accuracy": 0.8065693430656934,
+        "macro_f1": 0.8004026986509459,
+        "wo_cond_nll": 0.6318620167070617,
+        "wo_accuracy": 0.7486631016042781,
+        "wo_f1": 0.8002744896208612,
+        "wo_pred_impossible_rate": 0.1497326203208556
+      },
+      "seed_sd": {
+        "cond_nll": null,
+        "full_nll": null,
+        "valid_mass": null,
+        "brier": null,
+        "accuracy": null,
+        "macro_f1": null,
+        "wo_cond_nll": null,
+        "wo_accuracy": null,
+        "wo_f1": null,
+        "wo_pred_impossible_rate": null
+      },
+      "label": "single-seed pilot"
+    },
+    "H-R": {
+      "condition": "image",
+      "n_seeds": 1,
+      "per_seed": {
+        "17": {
+          "n": 291,
+          "cond_nll": 0.6328820913303306,
+          "brier": 0.15677248272195396,
+          "full_nll": 0.6330841824857205,
+          "valid_mass": 0.9997979313841903,
+          "n_hard": 274,
+          "n_tied_omitted": 17,
+          "accuracy": 0.7992700729927007,
+          "macro_f1": 0.7946124325506273,
+          "per_class": {
+            "0": {
+              "precision": 0.7887323943661971,
+              "recall": 0.7,
+              "f1": 0.7417218543046358,
+              "support": 80
+            },
+            "1": {
+              "precision": 0.8431372549019608,
+              "recall": 0.8037383177570093,
+              "f1": 0.8229665071770335,
+              "support": 107
+            },
+            "2": {
+              "precision": 0.7623762376237624,
+              "recall": 0.8850574712643678,
+              "f1": 0.8191489361702128,
+              "support": 87
+            }
+          },
+          "missing_in_gold": [],
+          "missing_in_pred": [],
+          "confusion_gold_by_pred": [
+            [
+              56,
+              9,
+              15
+            ],
+            [
+              12,
+              86,
+              9
+            ],
+            [
+              3,
+              7,
+              77
+            ]
+          ],
+          "impossible_precision": 0.7623762376237624,
+          "impossible_recall": 0.8850574712643678,
+          "n_wo": 187,
+          "wo_cond_nll": 0.6391668301733268,
+          "wo_accuracy": 0.7593582887700535,
+          "wo_f1": 0.8041209526358042,
+          "wo_per_class": {
+            "0": {
+              "precision": 0.8235294117647058,
+              "recall": 0.7,
+              "f1": 0.7567567567567568,
+              "support": 80
+            },
+            "1": {
+              "precision": 0.9052631578947369,
+              "recall": 0.8037383177570093,
+              "f1": 0.8514851485148515,
+              "support": 107
+            }
+          },
+          "wo_pred_impossible_rate": 0.12834224598930483,
+          "strata": {
+            "agreement": {
+              "HA": {
+                "n": 136,
+                "cond_nll": 0.24107473807531388,
+                "accuracy_hard": 0.9117647058823529
+              },
+              "MA": {
+                "n": 155,
+                "cond_nll": 0.9766614464444096,
+                "accuracy_hard": 0.6884057971014492
+              }
+            },
+            "entropy": {
+              "[0.0000,0.3333)": {
+                "n": 136,
+                "cond_nll": 0.24107473807531388,
+                "accuracy_hard": 0.9117647058823529
+              },
+              "[0.3333,0.6667)": {
+                "n": 155,
+                "cond_nll": 0.9766614464444096,
+                "accuracy_hard": 0.6884057971014492
+              }
+            }
+          }
+        }
+      },
+      "seed_mean": {
+        "cond_nll": 0.6328820913303306,
+        "full_nll": 0.6330841824857205,
+        "valid_mass": 0.9997979313841903,
+        "brier": 0.15677248272195396,
+        "accuracy": 0.7992700729927007,
+        "macro_f1": 0.7946124325506273,
+        "wo_cond_nll": 0.6391668301733268,
+        "wo_accuracy": 0.7593582887700535,
+        "wo_f1": 0.8041209526358042,
+        "wo_pred_impossible_rate": 0.12834224598930483
+      },
+      "seed_sd": {
+        "cond_nll": null,
+        "full_nll": null,
+        "valid_mass": null,
+        "brier": null,
+        "accuracy": null,
+        "macro_f1": null,
+        "wo_cond_nll": null,
+        "wo_accuracy": null,
+        "wo_f1": null,
+        "wo_pred_impossible_rate": null
+      },
+      "label": "single-seed pilot"
+    }
+  },
+  "contrasts": {
+    "H-T minus B1": {
+      "metric": "cond_nll",
+      "n": 291,
+      "point": -0.023989287390582557,
+      "bootstrap": {
+        "status": "ok",
+        "point": -0.023989287390582557,
+        "ci_low": -0.04291916888626591,
+        "ci_high": -0.005879291135638841,
+        "percentiles": [
+          2.5,
+          97.5
+        ],
+        "reps": 2000,
+        "seed": 20261021,
+        "n_examples": 291,
+        "n_clusters": 253
+      },
+      "per_seed_differences": {
+        "17-17": -0.023989287390582557
+      },
+      "seed_diff_mean": -0.023989287390582557,
+      "seed_diff_sd": null,
+      "favorable_direction": "negative",
+      "label": "single-seed pilot"
+    },
+    "H-T minus H-R": {
+      "metric": "cond_nll",
+      "n": 291,
+      "point": -0.022438662488679068,
+      "bootstrap": {
+        "status": "ok",
+        "point": -0.022438662488679068,
+        "ci_low": -0.03757776739122498,
+        "ci_high": -0.006145516426973083,
+        "percentiles": [
+          2.5,
+          97.5
+        ],
+        "reps": 2000,
+        "seed": 20261021,
+        "n_examples": 291,
+        "n_clusters": 253
+      },
+      "per_seed_differences": {
+        "17-17": -0.022438662488679068
+      },
+      "seed_diff_mean": -0.022438662488679068,
+      "seed_diff_sd": null,
+      "favorable_direction": "negative",
+      "label": "single-seed pilot"
+    }
+  }
+}

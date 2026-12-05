@@ -1,0 +1,10 @@
+{
+  "completion_control": "Live app verified, generation active: PROGRESS B1 36 1026 short_length 256 long_length 273",
+  "completion_path": "../completion_control_v1",
+  "evidence_preservation": "Not launched: reviewed region annotations still absent",
+  "question_specificity": "Not launched: reviewed paired-question evidence needed",
+  "training_pilot": "Not launched: contingent on development evidence and native training acceptance",
+  "no_new_method_results": true,
+  "review_page": "evidence_review.html; self-contained32case annotation UI; JavaScript syntax checked, independent human review not complete",
+  "review_validator": "5 unit tests passed; exact frozen packet identities and review provenance enforced"
+}

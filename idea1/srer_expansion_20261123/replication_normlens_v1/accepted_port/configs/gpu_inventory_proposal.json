@@ -1,0 +1,39 @@
+{
+  "_proposal": {
+    "status": "PROPOSAL - UNAPPROVED. No user budget approval, approval envelope or ledger reservation exists; psc.approved_su_budget is null. Gates refuse this file as-is.",
+    "doc": "docs/BASELINE_PROFILE_PROPOSAL.md",
+    "stage": "1 of 2 (inventory-only). Stage 2 (configs/baseline_profile_proposal.json) may be launched only after the parent reviews this receipt and the pins are updated in a separate, reviewed edit.",
+    "purpose": "Record the allocated node's nvidia-smi driver/device and the installed torch build (torch.__version__, torch.version.cuda, CUDA availability, device properties, basic CUDA context probe). No model weights, Transformers/PEFT import, data, inference or training. Never writes pins.",
+    "budget_proposed": {"su_per_gpu_hour": 2, "gpus": 1, "time_limit_minutes": 5, "max_su": 0.16666666666666666,
+                        "arithmetic": "5 min / 60 x 2 SU/GPU-h x 1 GPU = 1/6 SU (hard Slurm limit); su_per_gpu_hour to be confirmed by the user/PSC"},
+    "approval_envelope_proposed": "shared with stage 2; see configs/baseline_profile_proposal.json _proposal.approval_envelope_proposed (ONE envelope, total 1.0 SU for both jobs and any retries)",
+    "open_prerequisites": [
+      "explicit user approval of the single 1.0 SU envelope, recorded by the executor (approval_id/approved_by/approved_at) - none exists",
+      "configs/runtime_pins.json psc.approved_su_budget (null; user-granted budget, not a hardware pin)",
+      "ledger reservation created by render-job for this exact attempt"
+    ],
+    "resolved": "inventory.expected_torch_version = 2.14.1+cu130: the torch.__version__ of the installed Linux .venv-runtime build (root receipt 2026-10-22, torch.version.cuda 13.0; see provenance/psc_verified_assets_20261022.md). Driver/device compatibility remains UNKNOWN; this job exists to record it."
+  },
+  "schema": "gn_baseline_launch_v1",
+  "phase": "gpu_inventory",
+  "authorization": {
+    "approval_path": null,
+    "approval_sha256": null,
+    "reservation_id": null
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 5,
+    "stop_margin_minutes": 1
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/gpu_inventory"
+  },
+  "inventory": {
+    "expected_torch_version": "2.14.1+cu130"
+  }
+}

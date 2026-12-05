@@ -1,0 +1,36 @@
+{
+  "scope": "post-screen exploratory matched free generation vs option scoring; original rendering lacks additional scoring-only instruction",
+  "n": 518,
+  "accuracy": {
+    "B1_generation1024": 0.3745173745173745,
+    "B1_scored_sequential": 0.24517374517374518,
+    "HR_scored_sequential": 0.38803088803088803,
+    "HR_scored_joint": 0.4189189189189189
+  },
+  "invalid_items": 13,
+  "cap_hit_calls": 13,
+  "contrasts": {
+    "generation_minus_B1_scored": {
+      "difference": 0.1293436293436293,
+      "ci98_33_three_contrast_family_only": [
+        0.06326530612244896,
+        0.1931069800318942
+      ]
+    },
+    "HR_sequential_minus_B1_generation": {
+      "difference": 0.013513513513513542,
+      "ci98_33_three_contrast_family_only": [
+        -0.04468988075000313,
+        0.0712896674282813
+      ]
+    },
+    "HR_joint_minus_B1_generation": {
+      "difference": 0.044401544401544424,
+      "ci98_33_three_contrast_family_only": [
+        -0.011458550406726966,
+        0.09981847522425553
+      ]
+    }
+  },
+  "not_independent_confirmation": true
+}

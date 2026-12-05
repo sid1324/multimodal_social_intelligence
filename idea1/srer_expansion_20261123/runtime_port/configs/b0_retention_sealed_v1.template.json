@@ -1,0 +1,49 @@
+{
+  "_template": "Sealed B0 evaluation template. Renderer must bind the existing immutable 60 SU approval SHA and a single-use reservation ID; no new approval or budget. Each attempt reserves 1 SU at a 30-minute cap under the existing B0 phase 5 SU cap. Ledger actual and reserved usage remain authoritative. Runtime Seal A identity remains fixed; final calibration scoring seal is separate.",
+  "schema": "gn_baseline_launch_v1",
+  "phase": "b0_eval",
+  "arm": "B0",
+  "seed": null,
+  "authorization": {
+    "approval_path": "approvals/compute_approval_60su_v1.json",
+    "approval_sha256": null,
+    "reservation_id": null
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 30,
+    "stop_margin_minutes": 5
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/b0_eval"
+  },
+  "rights_attestation": {
+    "attested_by": "Siddharth Singh",
+    "attested_at": "2026-10-22T20:05:03+00:00",
+    "datasets": [
+      "normlens",
+      "normbank",
+      "egonormia"
+    ],
+    "statement": "User attests all data-use permissions are complete; recorded from existing authorization, not independently certified; see provenance/DATA_USE_ATTESTATION.md. Timestamp records the persistent prior attestation now, not the precise original utterance time."
+  },
+  "seal_a": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_BASELINE_PROTOCOL_20261022.txt",
+    "sha256": "facddd4dec4e608bd4b81ff11a7fbcc754a914b58a224ffa411a5aee7c599456"
+  },
+  "data": {
+    "normbank_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/prepare_normbank_v1/normbank_examples.jsonl",
+    "normbank_manifest_sha256": "378e740a578988359f964e65233b4de86f5d45bd523523982a058a265bd1b1e0"
+  },
+  "eval": {
+    "split": "test",
+    "task": "normbank_retention",
+    "condition": "normbank_retention",
+    "first_forward_reserve_minutes": 2
+  }
+}

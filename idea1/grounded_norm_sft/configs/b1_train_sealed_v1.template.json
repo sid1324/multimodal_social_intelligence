@@ -1,0 +1,53 @@
+{
+  "_template": "Sealed baseline protocol template. Renderer must bind existing immutable 60 SU approval SHA and single-use reservation ID; no new approval or budget. Wall time is a per-attempt cap; ledger actual/reserved usage and existing phase/global caps remain authoritative. Main B1 seed17 only; paper seeds17/29/43 are not promised.",
+  "schema": "gn_baseline_launch_v1",
+  "phase": "b1_train",
+  "arm": "B1",
+  "seed": 17,
+  "authorization": {
+    "approval_path": "approvals/compute_approval_60su_v1.json",
+    "approval_sha256": null,
+    "reservation_id": null
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 360,
+    "stop_margin_minutes": 5,
+    "dev_reserve_minutes": 30
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/b1_train"
+  },
+  "rights_attestation": {
+    "attested_by": "Siddharth Singh",
+    "attested_at": "2026-10-22T20:05:03+00:00",
+    "datasets": [
+      "normlens",
+      "normbank",
+      "egonormia"
+    ],
+    "statement": "User attests all data-use permissions are complete; recorded from existing authorization, not independently certified; see provenance/DATA_USE_ATTESTATION.md. Timestamp records the persistent prior attestation now, not the precise original utterance time."
+  },
+  "seal_a": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_BASELINE_PROTOCOL_20261022.txt",
+    "sha256": "facddd4dec4e608bd4b81ff11a7fbcc754a914b58a224ffa411a5aee7c599456"
+  },
+  "data": {
+    "normlens_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/normlens_post_ego_overlap_v1/normlens_examples_post_ego_overlap.jsonl",
+    "normlens_manifest_sha256": "2be762f619bd39d1bbf634c9946035511f0b1f1cf0f5f03df157f53ef970063f",
+    "normlens_image_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/data/raw/normlens/image",
+    "normbank_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/prepare_normbank_v1/normbank_examples.jsonl",
+    "normbank_manifest_sha256": "378e740a578988359f964e65233b4de86f5d45bd523523982a058a265bd1b1e0"
+  },
+  "horizon": {
+    "epochs": 3,
+    "committed_at": "2026-10-22T21:32:00Z",
+    "basis": "Immutable Seal A commits B1 seed17 to three epochs (261 updates), selected schedule artifact SHA fd5bb97713eb9e49d6e81d4a5315fed406b49864a92056a414e8628dcd23b7e9 and semantic schedule SHA e02db7d6ebf0733ab5ed53f2ca89655fa7b4662d2e5b74b00884cf01dfe8110f. Actual train profile49604014: cold38.0617262963s/warm7.6819134820s. Conservative cold training bound9955.520s +90min dev +30min load/sourcehash/checkpoint/frozenhash/IO, then25% contingency =21444.400s/11.91356SU, within first-attempt6h/12SU cap. Budget-aware checkpoint/resume allowed within existing32SU train phase and immutable60SU approval; training planning allowance at most16SU including bounded retry. Main seed17 only; seeds17/29/43 are registered paper seeds, not promised."
+  },
+  "checkpoint_policy": "epoch_boundary_dev_cond_nll_ties_earlier"
+}

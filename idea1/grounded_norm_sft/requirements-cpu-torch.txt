@@ -1,0 +1,6 @@
+# Adds torch for tests/test_objective_torch.py (toy CPU tensors only). NOT the model runtime lock,
+# which is owned separately (requirements-runtime.in / configs/runtime_pins.json).
+# torch 2.1.2 is installed directly into the isolated validated .venv (no system site-packages).
+#   pip install -r requirements-cpu-torch.txt -c provenance/cpu_environment.freeze.txt
+-r requirements-cpu.txt
+torch==2.1.2

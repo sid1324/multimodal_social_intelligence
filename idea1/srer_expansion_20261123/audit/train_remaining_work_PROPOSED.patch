@@ -1,0 +1,70 @@
+--- a/srer_expansion_20261123/scripts/train_contract.py
++++ b/srer_expansion_20261123/scripts/train_contract.py
+@@ -157,11 +157,15 @@
+             raise ValueError('Priority order must retain matched B1/H-T pair')
+         if arm not in selected:
+             raise ValueError('Arm has no complete-run budget reservation')
++        from train_remaining_work import verified_completed
++        completed = verified_completed(config, root, arm, pins)
+         projected = 0.0
+         for name in selected:
+             m = measurements.get(name)
+             if m is None:
+                 raise ValueError('No measured profile for a planned arm')
++            if name in completed:
++                continue
+             projected += budget['safety_factor'] * (261*m['max_update_seconds'] +
+                 (3 if name == 'B1' else 4)*m['full_dev_seconds'] + m['load_seconds'])
+         reserve = budget.get('evaluation_and_report_reserve_seconds', 0)
+--- a/srer_expansion_20261123/scripts/train_bind_config.py
++++ b/srer_expansion_20261123/scripts/train_bind_config.py
+@@ -26,6 +26,7 @@
+     ap.add_argument('--native-summary',required=True,type=Path)
+     ap.add_argument('--input-acceptance',required=True,type=Path)
+     ap.add_argument('--profile',type=Path)
++    ap.add_argument('--completed-exports',type=Path)
+     ap.add_argument('--port-root',required=True,type=Path)
+     ap.add_argument('--output-root',required=True,type=Path)
+     ap.add_argument('--config',required=True,type=Path)
+@@ -51,6 +52,8 @@
+         output_root=str(args.output_root.resolve()))
+     config.pop('port_review',None)
+     config['budget'].update(wall_seconds=args.wall_seconds,planned_arms=args.planned_arms)
++    if args.completed_exports is not None:
++        config['budget']['completed_exports_receipt']={'path':str(args.completed_exports.resolve()),'sha256':sha(args.completed_exports)}
+     validate(config,ROOT,args.arm,require_profile=args.mode!='profile',require_training_budget=args.mode=='train')
+     args.config.parent.mkdir(parents=True,exist_ok=True)
+     args.config.write_text(json.dumps(config,indent=2)+'\n')
+--- a/srer_expansion_20261123/scripts/train_aws_continue.py
++++ b/srer_expansion_20261123/scripts/train_aws_continue.py
+@@ -74,6 +74,7 @@
+         '--config',str(bound),'--arm',arm,'--mode',mode,'--wall-seconds',str(wall),
+         '--planned-arms',*ARMS]
+     if profile:command += ['--profile',str(profile)]
++    if getattr(args,'completed_exports',None):command += ['--completed-exports',str(args.completed_exports)]
+     run_command(command,'bind_'+label,folder,600)
+     config=json.loads(bound.read_text())
+     # Tighten the original unchanged validator to actual purchased compute life.
+@@ -141,6 +142,7 @@
+         put(folder/'compute_budget.json',budget)
+         if projected+10800>remaining()-180:
+             raise RuntimeError('Measured three-arm training plus evaluation reserve exceeds AWS lifetime')
++        args.completed_exports=None
+         for arm in ARMS:
+             config,wall=make_config(args,folder,args.native_summary,inputs,arm,'train',profile)
+             run_command([sys.executable,'-u',str(ROOT/'scripts/train_matched.py'),
+@@ -150,6 +152,14 @@
+             config,wall=make_config(args,folder,args.native_summary,inputs,arm,'export',profile)
+             run_command([sys.executable,'-u',str(ROOT/'scripts/train_matched.py'),
+                 '--config',str(config),'--arm',arm,'--mode','export'],'export_'+arm,folder,wall+60)
++            index=ARMS.index(arm)
++            if index+1<len(ARMS):
++                completion=folder/('completed_through_'+arm+'.json')
++                run_command([sys.executable,str(ROOT/'scripts/train_remaining_work.py'),
++                    '--config',str(config),'--completed-arms',*ARMS[:index+1],
++                    '--next-arm',ARMS[index+1],'--output',str(completion)],
++                    'verify_completed_'+arm,folder,600)
++                args.completed_exports=completion
+         put(folder/'COMPLETE.json',{'status':'three_arms_trained_and_exported',
+             'matched_profile_sha256':sha(profile),'transfer_evaluation_complete':False,
+             'remaining_compute_seconds':remaining()})

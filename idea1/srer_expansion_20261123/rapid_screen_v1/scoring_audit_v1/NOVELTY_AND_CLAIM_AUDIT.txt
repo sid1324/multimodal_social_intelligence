@@ -1,0 +1,27 @@
+Preliminary novelty and claim audit — 2026-11-27
+
+Do not claim random visual dropout is new. Closest established families include:
+1. DropKey, CVPR2023: key dropout before softmax and a depth-dependent drop schedule. Primary source https://arxiv.org/abs/2208.02646 . It explicitly studies regularization and broader information capture. This is relevant prior art, not an identical implementation.
+2. VATT, NeurIPS2021: DropToken randomly removes input video/audio tokens to reduce computation; the paper tests pretraining and downstream finetuning rates. Primary source https://proceedings.neurips.cc/paper_files/paper/2021/file/cb3213ada48302953cb0f166464ab356-Paper.pdf . Token removal and visual regularization substantially predate this study.
+
+Actual implemented SRER (verified local accepted source):
+- Support is a deterministic per-example random25% of image positions for H-R; it is not freshly resampled independent dropout on every forward pass.
+- Selected native full-attention or Delta sites are scheduled. Only selected target rows are interpolated with eta=.5 between clean output and a source-excluded output.
+- Full-attention branch zeroes selected source values while retaining original coefficients, gate, projection; no softmax recomputation or renormalization. Thus it attenuates selected visual contributions. It does NOT directly redistribute attention probability to other regions. Learned redistribution after training remains an untested mechanism hypothesis.
+- Delta branch recomputes native recurrence with selected source values zeroed and applies native gated normalization/projection before endpoint mixing. This is not simply input-token deletion.
+- These implementation differences may support a precise contribution description, but do not establish novelty, benefit, or social-reasoning specificity. Need same-budget attention/value/token-dropout comparisons and independent evidence before a method novelty claim.
+
+Current claim boundaries:
+Full-B gain is an exposed-screening result. 94.2% B1 option1 preference, versus66.6% HR, is a serious unresolved evaluation-format confound. All scored answers are a digit plus terminator, equal2-token length. Sum-vs-mean sequential predictions identical; joint selection is temperature-sensitive. Action/justification lists have aligned gold positions; joint gains may reflect consistency. Never equate sensible-set IoU with joint action/justification accuracy.
+
+Independent benchmark candidates investigated, NOT admitted or run:
+- SIV-Bench (https://arxiv.org/abs/2506.05425; https://kfq20.github.io/sivbench/): social scene/state/dynamics QA, not a direct replication of norm-choice task. Source says audio/subtitles affect reasoning; visual-only adaptation must be disclosed.
+- Social-IQ2.0 (https://multicomp.cs.cmu.edu/social-iq-2.0/): video social interaction QA. Availability, source overlap, license, scoring/adaptation and source-disjoint frozen cohort must be verified first.
+Neither is yet evidence for our method. VideoNorms and EgoNormia already used cannot be relabeled fresh confirmation. Freeze any new benchmark and parser before model outcomes. Do not pick the benchmark based on gains.
+
+Additional close prior art: DropAttention (2019), https://arxiv.org/abs/1907.11065 , explicitly regularizes attention weights to reduce contextual-feature co-adaptation; Scheduled DropHead (2020), https://arxiv.org/abs/2004.13342 , drops heads with a schedule. These further rule out a generic claim that perturbing attention for regularization is new. Exact hybrid native-Delta endpoint differences require comparison, not a novelty assertion.
+
+November27 additional primary-source review:
+- Attention-guided Fine-tuning of Multimodal Large Language Models Improves Chain-of-Thought Reasoning, Sinha et al., June2026, https://arxiv.org/abs/2606.01558 . Abstract reports premature answer commitment and weak direct visual-token access during rationale generation; Attentive-CoT adds a training objective encouraging delayed commitment and sustained visual access. This is closer conceptual prior art for the user's visual-evidence hypothesis, not an SRER-equivalent operator or evidence for our own mechanism. Full method/control comparison remains needed.
+- From Uncertainty to Trust: Enhancing Reliability in Vision-Language Models with Uncertainty-Guided Dropout Decoding, Fang et al., Dec2024, https://ziranyang0.github.io/pdfs/dropout_decoding.pdf (arXiv2412.06474). Inference-time uncertainty-selected visual-token masking and ensemble aggregation; differs from our training-time endpoint attenuation. Generic selected-token masking and ensemble improvement are not novel claims.
+- CVF ICCV2025 Beyond Text-Visual Attention paper search result identified relevant token-pruning evidence, but direct PDF retrieval403; not relied upon for a detailed method claim.

@@ -1,0 +1,80 @@
+{
+  "scope": "Post-hoc matched Modal decoding sensitivity, one fixed seed; no historical score substitution or new-method efficacy",
+  "means": {
+    "B1_256": {
+      "iou": 0.49204028589993476,
+      "invalid": 60
+    },
+    "B1_1024": {
+      "iou": 0.5269655620532812,
+      "invalid": 5
+    },
+    "H-T_256": {
+      "iou": 0.5353313840155944,
+      "invalid": 7
+    },
+    "H-T_1024": {
+      "iou": 0.5405295646523715,
+      "invalid": 0
+    },
+    "H-R_256": {
+      "iou": 0.533869395711501,
+      "invalid": 15
+    },
+    "H-R_1024": {
+      "iou": 0.545240415854451,
+      "invalid": 0
+    }
+  },
+  "contrasts": {
+    "HT_minus_B1_256": {
+      "point": 0.043291098115659524,
+      "ci99_1667_six_tests": [
+        0.02455157265015167,
+        0.06300500906876838
+      ]
+    },
+    "HT_minus_B1_1024": {
+      "point": 0.013564002599090316,
+      "ci99_1667_six_tests": [
+        -0.001872537971929067,
+        0.029287523993074993
+      ]
+    },
+    "gain_change_HT_minus_B1": {
+      "point": -0.029727095516569196,
+      "ci99_1667_six_tests": [
+        -0.04427351299027051,
+        -0.01701792995549148
+      ]
+    },
+    "HT_minus_H-R_256": {
+      "point": 0.001461988304093566,
+      "ci99_1667_six_tests": [
+        -0.013893021669326685,
+        0.016563651571073926
+      ]
+    },
+    "HT_minus_H-R_1024": {
+      "point": -0.0047108512020792755,
+      "ci99_1667_six_tests": [
+        -0.018768449030644146,
+        0.008822764188639847
+      ]
+    },
+    "gain_change_HT_minus_H-R": {
+      "point": -0.006172839506172839,
+      "ci99_1667_six_tests": [
+        -0.01502654452962773,
+        0.0023241651088185787
+      ]
+    }
+  },
+  "hardware": {
+    "name": "NVIDIA L40S",
+    "driver": "620.70.06",
+    "tier": "Modal separate from AWS and NCSA"
+  },
+  "n": 1026,
+  "groups": 727
+}

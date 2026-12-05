@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "counts": {
+    "files": 1366,
+    "python_syntax": 742,
+    "json": 471,
+    "index_links": 37
+  },
+  "errors": [],
+  "scope": "Published hashes, JSON, Python syntax, index links, common credential patterns and final aggregate arithmetic; not GPU or raw-data reproduction."
+}

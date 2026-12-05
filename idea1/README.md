@@ -1,3 +1,13 @@
+# Idea 1: multimodal norm reasoning and SRER
+
+Updated December 5, 2026. **[Complete results and experiment index](RESULTS_INDEX.md)** covers the curriculum comparison, SRER replications, diagnostics, rapid screens and final matched918-item evaluation. **[Source snapshot and reproduction notes](research_sync/README.md)** explain the code, evidence and omitted private artifacts.
+
+Latest matched result: mixed SFT49.02% vs mixed+randomSRER50.44% (+1.42pp;95%CI[-0.65,3.42]). One seed, previously explored cohorts, primary complete and secondaries incomplete; no established general efficacy or novelty claim.
+
+The midterm materials below remain available as historical evidence. Their statements about training not yet performed and VideoNorms access pending describe the midterm date, not current progress.
+
+---
+
 # Idea 1 / Analysis 1: Progressive perceptual grounding
 
 Milestone 2 contribution for Team 23. This folder contains the rechecked analysis, code, results, editable report sections, and the completed 20-item human exercise.

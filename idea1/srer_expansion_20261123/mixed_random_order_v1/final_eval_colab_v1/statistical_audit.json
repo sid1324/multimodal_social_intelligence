@@ -1,0 +1,37 @@
+{
+  "scope": "Post-result sensitivity checks, primary remains two-sided95% source-cluster bootstrap",
+  "records_sha256": "2cc0f3a5150efc9e4d1d5236a9d50a154ad515af7e90cfae3c8aeb9d477a1e5c",
+  "items": 918,
+  "groups": 711,
+  "group_size_max": 6,
+  "nonzero_difference_groups": 87,
+  "estimate": 0.014161220043572984,
+  "wins": 53,
+  "losses": 40,
+  "exact_McNemar_item_independence_sensitivity": {
+    "p_two_sided": 0.21315300096890794,
+    "p_one_sided_posthoc_not_confirmatory": 0.10657650048445397,
+    "limitation": "Ignores dependence across items sharing a source; diagnostic only"
+  },
+  "exact_source_cluster_label_swap": {
+    "p_two_sided": 0.21331114759747105,
+    "p_one_sided_posthoc_not_confirmatory": 0.10665557379873553,
+    "assumption": "Independent source groups and exchangeability of whole-model labels within source under the null; sensitivity, not a randomized treatment assignment"
+  },
+  "cluster_robust_mean_difference": {
+    "SE": 0.0104846505865374,
+    "ci95": [
+      -0.0064234078744266065,
+      0.034745847961572575
+    ],
+    "p_two_sided": 0.17723401383178478
+  },
+  "source_cluster_bootstrap_100000": {
+    "ci95": [
+      -0.006472491909385114,
+      0.034594594594594595
+    ],
+    "rng_seed": 20261128
+  },
+  "interpretation": "All tests condition on the one trained seed. No independent-seed robustness; explored cohorts and posthoc tests cannot become pristine confirmation."
+}

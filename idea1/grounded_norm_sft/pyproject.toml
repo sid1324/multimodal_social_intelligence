@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grounded_norm_sft"
+version = "0.1.0"
+description = "Grounded social norm reasoning: NormLens+NormBank SFT of Qwen3.5-9B with source-readout endpoint regularization (plan FINAL v1.2)."
+requires-python = ">=3.10"
+# Core (CPU unit tests): numpy only. Heavy runtime packages are optional and must be
+# pinned to exact versions/wheel hashes in the launch manifest before any execution.
+# Exact CPU pins live in requirements-cpu.txt; the model runtime lock is an open gate
+# (configs/runtime_pins.json). Install with `pip install -e . --no-deps` after the requirements.
+dependencies = ["numpy==1.26.4"]
+
+[project.optional-dependencies]
+data = ["Pillow==13.0.0", "ImageHash==4.3.2", "PyWavelets==1.9.0", "scipy==1.14.1"]
+test = ["pytest==8.3.2"]
+
+[project.scripts]
+gnsft = "grounded_norm_sft.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

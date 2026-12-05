@@ -1,0 +1,30 @@
+{
+  "_template": "Synthetic B1 profile under the existing immutable 60 SU approval. Bind with render-job --approval approvals/compute_approval_60su_v1.json; never re-instantiate the approval or reset its ledger. Reserves 25/60*2 = 5/6 SU, including retries in the existing phase/cumulative caps. Inventory receipt 49600003 confirms only context/BF16 compatibility; this run measures complete updates. No real data or Seal A required. Rendering never submits.",
+  "schema": "gn_baseline_launch_v1",
+  "phase": "gpu_profile_preseal",
+  "arm": "B1",
+  "seed": 17,
+  "authorization": {
+    "approval_path": "approvals/compute_approval_60su_v1.json",
+    "approval_sha256": null,
+    "reservation_id": null
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 25,
+    "stop_margin_minutes": 5
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/profile_preseal"
+  },
+  "profile": {
+    "scope": "synthetic",
+    "max_updates": 2,
+    "first_update_reserve_minutes": 15
+  }
+}

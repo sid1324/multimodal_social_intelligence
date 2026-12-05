@@ -1,0 +1,16 @@
+{
+  "status": "completed and admitted exploratory diagnostic",
+  "matched_pairs": 32,
+  "finding": "Preservation and random are practically indistinguishable at this dose; descriptive paired interval includes zero. No evidence of useful targeting advantage in this small test.",
+  "precision": "All three conditions FP32, no pooling with BF16",
+  "training_decision": "Do not launch larger training based on this negligible/inconclusive inference screen",
+  "limitations": [
+    "32 previously exposed development examples and 7 source groups",
+    "Attention rank is a relevance surrogate, not independent evidence annotations",
+    "Final-row layer19 perturbation only; not full SRER training",
+    "Norm matching does not equate semantic direction; direction preservation verified separately",
+    "Very small perturbation dose; result does not exclude benefits at other prospectively specified doses"
+  ],
+  "modal_state": "stopped",
+  "modal_tasks": 0
+}

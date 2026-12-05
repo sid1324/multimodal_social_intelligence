@@ -1,0 +1,76 @@
+--- h1_training.py
++++ h1_reverse_training.py
+@@ -27,8 +27,8 @@
+         self.forward = forward
+         self.schedule = deepcopy(schedule)
+         self.inputs, self.targets = inputs, deepcopy(targets)
+-        if schedule['arm'] not in ('curriculum', 'mixture'):
+-            raise ValueError('Only clean paired H1 arms supported')
++        if schedule['arm'] not in ('reverse',):
++            raise ValueError('Only the isolated reverse-order control is supported')
+         if (schedule['learning_rate'] != 1e-4 or
+                 schedule['lr_policy'] != 'constant_from_first_step_no_warmup' or
+                 schedule['gradient_clip'] != 1 or schedule['optimizer_reset_at_source_boundary']):
+--- h1_inputs.py
++++ h1_reverse_inputs.py
+@@ -20,7 +20,7 @@
+ 
+ class H1Inputs:
+     def __init__(self, pins, schedule_path):
+-        identity = json.loads((ROOT / 'audit/schedule_identity.json').read_text())
++        identity = json.loads((ROOT / 'audit/reverse_schedule_identity.json').read_text())
+         matches = [r for r in identity['schedules'] if ROOT / r['path'] == Path(schedule_path)]
+         if len(matches) != 1 or sha(schedule_path) != matches[0]['sha256']:
+             raise ValueError('Schedule differs from paired preparation receipt')
+--- run_h1.py
++++ run_h1_reverse.py
+@@ -22,8 +22,8 @@
+ import torch
+ from grounded_norm_sft.runtime.model import load_model, NativeForward, set_train_mode, set_determinism
+ from grounded_norm_sft.runtime.lora import apply_lora
+-from h1_training import H1Trainer
+-from h1_inputs import H1Inputs, sha
++from h1_reverse_training import H1Trainer
++from h1_reverse_inputs import H1Inputs, sha
+ 
+ 
+ def write(path, data):
+@@ -36,7 +36,7 @@
+ def main():
+     ap = argparse.ArgumentParser()
+     ap.add_argument('--mode', choices=['accept', 'train'], required=True)
+-    ap.add_argument('--arm', choices=['curriculum', 'mixture'], required=True)
++    ap.add_argument('--arm', choices=['reverse'], required=True)
+     ap.add_argument('--seed', type=int, choices=[17, 29, 43], required=True)
+     ap.add_argument('--profile', type=Path, required=True)
+     ap.add_argument('--acceptance', type=Path)
+@@ -45,6 +45,9 @@
+     ap.add_argument('--max-seconds', type=int, required=True)
+     ap.add_argument('--resume', action='store_true')
+     args = ap.parse_args()
++    from datetime import datetime, timezone
++    if args.mode == "train" and datetime.now(timezone.utc) >= datetime(2026,11,22,9,34,tzinfo=timezone.utc):
++        raise ValueError("New training cutoff reached")
+     if args.max_seconds < 600 or args.max_seconds > 12 * 3600:
+         raise ValueError('Explicit 10 minute to 12 hour execution bound required')
+     profile = json.loads(args.profile.read_text())
+@@ -61,8 +64,8 @@
+     environment = sorted(f'{d.metadata["Name"]}=={d.version}' for d in importlib.metadata.distributions())
+     if environment != profile['environment']:
+         raise ValueError('Installed environment differs from accepted profile')
+-    code = {p.name: sha(p) for p in (Path(__file__), ROOT/'scripts/h1_inputs.py',
+-                                    ROOT/'scripts/h1_training.py', ROOT/'scripts/videonorms_runtime.py')}
++    code = {p.name: sha(p) for p in (Path(__file__), ROOT/'scripts/h1_reverse_inputs.py',
++                                    ROOT/'scripts/h1_reverse_training.py', ROOT/'scripts/videonorms_runtime.py')}
+     if args.mode == 'train':
+         if args.acceptance is None:
+             raise ValueError('Full-update and checkpoint acceptance required')
+@@ -80,7 +83,7 @@
+     start = time.monotonic()
+     set_determinism()
+     pins = profile['prospective_pins']
+-    data = H1Inputs(pins, ROOT/f'data/schedules/{args.arm}_seed{args.seed}.json')
++    data = H1Inputs(pins, ROOT/f'data/control_schedules/{args.arm}_seed{args.seed}.json')
+     contract = {'data': data.contract, 'code': code, 'hardware': actual,
+                 'profile_sha256': sha(args.profile), 'seed': args.seed, 'arm': args.arm}
+     digest = hashlib.sha256(json.dumps(contract, sort_keys=True).encode()).hexdigest()

@@ -1,0 +1,75 @@
+{
+  "_template": "PLANNING ONLY, NOT QUEUE READY: UNBOUND train-only feasibility measurement, no scientific trained artifact, no Seal B. Render held behind validated train-cache completion; bind actual frozen-base potency PASS and all sidecar/hash evidence. Fresh base per arm, seed17 common initialized adapters; selected comparisons H-T/H-R/F-T/D-T. 3 complete updates per arm plus full dev/C2 and checkpoint IO measurements; no heldout outcomes. Aggregate 200SU lifetime cap, <=6h/job. Six-hour ceiling is not a justified reservation; select a smaller measured time cap after predecessor timing review before rendering.",
+  "schema": "gn_hybrid_launch_v1",
+  "phase": "hybrid_profile_preseal",
+  "authorization": {
+    "approval_path": null,
+    "approval_sha256": null,
+    "reservation_id": null,
+    "source_snapshot_sha256": null,
+    "source_manifest_sha256": null
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 360,
+    "stop_margin_minutes": 5,
+    "item_reserve_seconds": 60
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_profile/preseal_seed17_v1",
+    "code_root": null,
+    "processor_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "rights_attestation": {
+    "attested_by": "Siddharth Singh",
+    "attested_at": "2026-10-22T20:05:03+00:00",
+    "datasets": [
+      "normlens",
+      "normbank",
+      "egonormia"
+    ],
+    "statement": "User attests all data-use permissions are complete; recorded from existing authorization, not independently certified; see provenance/DATA_USE_ATTESTATION.md. Timestamp records the persistent prior attestation now, not the precise original utterance time."
+  },
+  "seal_a": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_BASELINE_PROTOCOL_20261022.txt",
+    "sha256": "facddd4dec4e608bd4b81ff11a7fbcc754a914b58a224ffa411a5aee7c599456"
+  },
+  "data": {
+    "normlens_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/normlens_post_ego_overlap_v1/normlens_examples_post_ego_overlap.jsonl",
+    "normlens_manifest_sha256": "2be762f619bd39d1bbf634c9946035511f0b1f1cf0f5f03df157f53ef970063f",
+    "normlens_image_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/data/raw/normlens/image",
+    "normbank_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/prepare_normbank_v1/normbank_examples.jsonl",
+    "normbank_manifest_sha256": "378e740a578988359f964e65233b4de86f5d45bd523523982a058a265bd1b1e0"
+  },
+  "split": "train",
+  "operator_plan": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/hybrid_norm_sft_plan_FINAL_v1.2.md",
+    "sha256": "73018242c9a0d9b4cb1e5295209b6072d2ba674d99f1c3c070051a5dc3a48a26"
+  },
+  "seed": 17,
+  "horizon": {
+    "epochs": 3,
+    "basis": "Completed B1 seed17 three-epoch common horizon; profile measures affordability, does not authorize a mismatched horizon."
+  },
+  "profile": {
+    "selected_core_arms": [
+      "H-T",
+      "H-R",
+      "F-T",
+      "D-T"
+    ],
+    "complete_updates_per_arm": 3,
+    "measure_overheads": true
+  },
+  "train_cache_index": null,
+  "train_cache_index_sha256": null,
+  "dev_cache_index": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_cache/dev_v1/index-4f0e5573a2acc0f67abfc12b6f2b2372fa205df4d13e9e81e247d068dfecb6e5.json",
+  "dev_cache_index_sha256": "4f1c3a518295161d3d7cce7e30fd2f02bbb8ea9194ca0cd91906734ed5d477a2",
+  "potency": null,
+  "potency_sha256": null
+}

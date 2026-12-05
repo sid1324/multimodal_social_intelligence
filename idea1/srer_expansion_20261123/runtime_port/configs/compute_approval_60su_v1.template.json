@@ -1,0 +1,30 @@
+{
+  "_template": "Authored by Claude (claude-opus-5-5, medium). Instantiate ONCE on PSC with `python -m grounded_norm_sft.runtime approval-instantiate --template configs/compute_approval_60su_v1.template.json --out approvals/compute_approval_60su_v1.json`; that records the SHA256 of the source approval receipt and writes the immutable envelope (write-once). Every launch then references approvals/compute_approval_60su_v1.json by path + SHA256. Never edit or re-instantiate under the same approval_id. '_' keys are dropped on instantiation.",
+  "_phase_allocation_rationale": "Sub-caps inside the single 60 SU global cap; their sum is exactly 60, so no phase can push the total past the user ceiling and no further approval is needed for runs inside these bounds. Each phase's max_wall_minutes = min(360, 30 x max_su), so one job always fits its phase. Retries and profiling count. B0-cal calibration and NormLens/Ego scoring run on CPU (login-safe, no SU). Excluded by the approval: intervention arms and any larger hybrid/control sweep (not enumerable phases here).",
+  "schema": "gn_compute_approval_v2",
+  "approval_id": "gn-midterm-60su-20261022",
+  "approved_by": "user (explicit approval recorded by the parent manager in provenance/USER_COMPUTE_APPROVAL_20261022.txt)",
+  "approved_at": "2026-10-22T09:58:00-04:00",
+  "source_approval": {"path": "provenance/USER_COMPUTE_APPROVAL_20261022.txt", "sha256": null},
+  "rate_source": "provenance/PRIMARY_SOURCE_CHECK_20261022_1415.txt (PSC Bridges-2 user guide: 2 SU per H100 GPU-hour)",
+  "account": "cis260338p",
+  "partition": "GPU-shared",
+  "gres": "gpu:h100-80:1",
+  "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+  "ledger_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/ledger/su_ledger_gn-midterm-60su-20261022.jsonl",
+  "total_su": 60,
+  "su_per_gpu_hour": 2.0,
+  "max_job_minutes": 360,
+  "max_concurrent_gpus": 1,
+  "phases": {
+    "gpu_inventory":       {"max_su": 1,  "max_wall_minutes": 30},
+    "media_decode":        {"max_su": 4,  "max_wall_minutes": 120},
+    "gpu_profile_preseal": {"max_su": 3,  "max_wall_minutes": 90},
+    "ego_profile_preseal": {"max_su": 1,  "max_wall_minutes": 30},
+    "b0_eval":             {"max_su": 5,  "max_wall_minutes": 150},
+    "b1_train":            {"max_su": 32, "max_wall_minutes": 360},
+    "export_verify":       {"max_su": 4,  "max_wall_minutes": 120},
+    "b1_eval":             {"max_su": 3,  "max_wall_minutes": 90},
+    "ego_eval":            {"max_su": 7,  "max_wall_minutes": 210}
+  }
+}

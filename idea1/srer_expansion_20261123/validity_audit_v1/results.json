@@ -1,0 +1,144 @@
+{
+  "scope": "Descriptive post-hoc audit; original scores unchanged; no causal attribution",
+  "archives": {
+    "batch00_results.tar.gz": "90b9eb215d0189f079af8eb45af6c7de3b6eaf688c1258cd059ca5f451137540",
+    "batch01_results.tar.gz": "f8a1880bff851036470927ef53893c66cd7fc0d9e130bb646edf3d2b57f05452",
+    "batch02_results.tar.gz": "00a5074c970a0d7864eb154e75005ea3a4ec0c934ff7296da514157bdc2cafcd",
+    "batch03_results.tar.gz": "8054efa263823d2a022bdba947b3c32bd8127bf24a6851ef805ec0768675d87e",
+    "batch04_results.tar.gz": "9619e349ff1d84b6c8235b81e04464fedc26d1ad45120e12e8f452c544e78d87",
+    "batch05_results.tar.gz": "fcdfaa0fed612beb74e20a2141bbacac7832bef919b06e61a6a3ffaf9d3af639",
+    "batch06_results.tar.gz": "8506184f36ec1e03d4df7887a6761ec8a013b4bb95fc0d6150245df9b9c34391",
+    "batch07_results.tar.gz": "bfc00a97e93c17adc7da0b80167d23d381978645e470796b5520603ffb21fc55",
+    "batch08_results.tar.gz": "2fc5990f21a4b8302bcb2c615e1f326f19416763ecef7f420bb68ad3b3d9cdc2"
+  },
+  "arms": {
+    "B1": {
+      "n": 1026,
+      "valid": 970,
+      "invalid": 56,
+      "invalid_cap_hit": 56,
+      "invalid_eos": 0,
+      "all_cap_hit": 60,
+      "invalid_reasons": {
+        "no_terminal_list": 56
+      },
+      "all_lengths": {
+        "mean": 38.55555555555556,
+        "median": 9.0,
+        "min": 6,
+        "max": 256
+      },
+      "invalid_lengths": {
+        "mean": 256,
+        "median": 256.0,
+        "min": 256,
+        "max": 256
+      }
+    },
+    "H-T": {
+      "n": 1026,
+      "valid": 1016,
+      "invalid": 10,
+      "invalid_cap_hit": 10,
+      "invalid_eos": 0,
+      "all_cap_hit": 11,
+      "invalid_reasons": {
+        "no_terminal_list": 10
+      },
+      "all_lengths": {
+        "mean": 15.571150097465887,
+        "median": 9.0,
+        "min": 6,
+        "max": 256
+      },
+      "invalid_lengths": {
+        "mean": 256,
+        "median": 256.0,
+        "min": 256,
+        "max": 256
+      }
+    },
+    "H-R": {
+      "n": 1026,
+      "valid": 1019,
+      "invalid": 7,
+      "invalid_cap_hit": 7,
+      "invalid_eos": 0,
+      "all_cap_hit": 9,
+      "invalid_reasons": {
+        "no_terminal_list": 7
+      },
+      "all_lengths": {
+        "mean": 16.502923976608187,
+        "median": 9.0,
+        "min": 6,
+        "max": 256
+      },
+      "invalid_lengths": {
+        "mean": 256,
+        "median": 256,
+        "min": 256,
+        "max": 256
+      }
+    }
+  },
+  "contrasts": {
+    "H-T minus B1": {
+      "HT_valid=True,control_valid=True": {
+        "n": 964,
+        "sum_difference": 11.0,
+        "cohort_contribution": 0.010721247563352826,
+        "within_stratum_mean_difference": 0.011410788381742738
+      },
+      "HT_valid=True,control_valid=False": {
+        "n": 52,
+        "sum_difference": 33.08333333333333,
+        "cohort_contribution": 0.03224496426250812,
+        "within_stratum_mean_difference": 0.6362179487179487
+      },
+      "HT_valid=False,control_valid=False": {
+        "n": 4,
+        "sum_difference": 0.0,
+        "cohort_contribution": 0.0,
+        "within_stratum_mean_difference": 0.0
+      },
+      "HT_valid=False,control_valid=True": {
+        "n": 6,
+        "sum_difference": -3.0,
+        "cohort_contribution": -0.0029239766081871343,
+        "within_stratum_mean_difference": -0.5
+      }
+    },
+    "H-T minus H-R": {
+      "HT_valid=True,control_valid=True": {
+        "n": 1012,
+        "sum_difference": -3.416666666666668,
+        "cohort_contribution": -0.0033300844704353487,
+        "within_stratum_mean_difference": -0.003376152832674573
+      },
+      "HT_valid=False,control_valid=False": {
+        "n": 3,
+        "sum_difference": 0.0,
+        "cohort_contribution": 0.0,
+        "within_stratum_mean_difference": 0.0
+      },
+      "HT_valid=False,control_valid=True": {
+        "n": 7,
+        "sum_difference": -4.5,
+        "cohort_contribution": -0.0043859649122807015,
+        "within_stratum_mean_difference": -0.6428571428571429
+      },
+      "HT_valid=True,control_valid=False": {
+        "n": 4,
+        "sum_difference": 2.6666666666666665,
+        "cohort_contribution": 0.002599090318388564,
+        "within_stratum_mean_difference": 0.6666666666666666
+      }
+    }
+  },
+  "interpretation_limits": [
+    "Cap-hit is an observed termination condition, not proof of a correct latent answer.",
+    "Both-valid strata condition on model outcomes and are descriptive, not an unbiased new primary test.",
+    "A length/prompt intervention requires the same prospectively fixed policy for all arms; original frozen scores remain unchanged."
+  ]
+}

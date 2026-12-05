@@ -1,0 +1,37 @@
+{
+  "_template": "Profile decode of exactly the 5 frozen profiling IDs (sizing artifact, never production). render-job --approval PATH mechanically binds approval_sha256. 30 min x 2 SU/h = 1 SU reserved. Resume under a NEW reservation with the same out_dir and immutable decode identity; mismatched receipts, decoder versions/provenance or geometry are refused.",
+  "schema": "gn_baseline_launch_v1",
+  "phase": "media_decode",
+  "authorization": {
+    "approval_path": "approvals/compute_approval_60su_v1.json",
+    "approval_sha256": null,
+    "reservation_id": null
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 30,
+    "stop_margin_minutes": 3
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv/bin/python",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/media_decode"
+  },
+  "media": {
+    "cohort": "profile5",
+    "frozen_path": "provenance/egonormia_eval_ids_v1.json",
+    "frozen_sha256": "51d2b3b34712b5e04f423b3bf01373c4b2b4bf7b8add3776db7a693792c9a079",
+    "receipt_path": "data/raw/egonormia/receipts/download-02e9ea1a12d302a1-e3600b4e870e4e23.json",
+    "receipt_sha256": "e3600b4e870e4e23f5b965499786da956c0adc9b14d50e000670d2fa704b6893",
+    "plan_path": "private/egonormia_media_plan_v1.json",
+    "plan_sha256": "02e9ea1a12d302a14753441bcc7274c5394fa5bc2f63b003ddf82ce16b391aad",
+    "decoder_receipt_path": "provenance/decoder_provenance_linux_v1.json",
+    "decoder_receipt_sha256": "c7a21536350b7a78376b5baa7f83dfa55cdb215bc5b6b12f872eaea1ec1f0711",
+    "media_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/data/raw/egonormia",
+    "out_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/media_decode/profile5_v1",
+    "workers": 1,
+    "item_reserve_seconds": 180
+  }
+}

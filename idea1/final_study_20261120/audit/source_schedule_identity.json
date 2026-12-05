@@ -1,0 +1,101 @@
+{
+  "status": "prepared_not_accepted_or_submitted",
+  "scope": "Same per-source exposures; fewer total updates than the combined arms",
+  "input_hashes": {
+    "final_study_20261120/data/prepared/full_train.jsonl": "20ec80d3224069ff4e328009f735728ece604053346e73e76ad0f61d0adecf66",
+    "multimodal_social_intelligence/grounded_norm_sft/private/prepare_normbank_v1/normbank_examples.jsonl": "378e740a578988359f964e65233b4de86f5d45bd523523982a058a265bd1b1e0",
+    "multimodal_social_intelligence/grounded_norm_sft/private/prepare_normlens_v1/normlens_examples.jsonl": "2be762f619bd39d1bbf634c9946035511f0b1f1cf0f5f03df157f53ef970063f"
+  },
+  "schedules": [
+    {
+      "path": "data/control_schedules/normbank_only_seed17.json",
+      "sha256": "59a7f23dedc3520ea2ca40d9d3c0f7fb99fa055c6601be2f830abbead88256a9",
+      "parent_sha256": "b3412be9af4178e6581a65068045b376853eb3b7d5f45cd19c37071bdec9610a",
+      "source": "normbank",
+      "seed": 17,
+      "steps": 264,
+      "examples": 4185,
+      "unique_examples": 1395
+    },
+    {
+      "path": "data/control_schedules/normlens_only_seed17.json",
+      "sha256": "5e2696e431c0f995effd9a4d599cb9511d58294db0191b97b9291630cd3c0948",
+      "parent_sha256": "b3412be9af4178e6581a65068045b376853eb3b7d5f45cd19c37071bdec9610a",
+      "source": "normlens",
+      "seed": 17,
+      "steps": 264,
+      "examples": 4185,
+      "unique_examples": 1395
+    },
+    {
+      "path": "data/control_schedules/videonorms_only_seed17.json",
+      "sha256": "16097bc894eb7ac210c41cc2a20febc113d20314995230a95c3a9f55576debb5",
+      "parent_sha256": "b3412be9af4178e6581a65068045b376853eb3b7d5f45cd19c37071bdec9610a",
+      "source": "videonorms",
+      "seed": 17,
+      "steps": 222,
+      "examples": 3540,
+      "unique_examples": 1180
+    },
+    {
+      "path": "data/control_schedules/normbank_only_seed29.json",
+      "sha256": "7c029dcf2e25d09e58b34cef7e93abb6b0011fe74af94601d99b77d2f6ce34dc",
+      "parent_sha256": "4efdb1016ebf3280a7b9443bf0769aa50a67f0bd7916fd35b310261772d116ba",
+      "source": "normbank",
+      "seed": 29,
+      "steps": 264,
+      "examples": 4185,
+      "unique_examples": 1395
+    },
+    {
+      "path": "data/control_schedules/normlens_only_seed29.json",
+      "sha256": "f9f5c595ab88a58cd2ee25d9973a9a27ed6c5e0cc279ed1e34500d6ab5070900",
+      "parent_sha256": "4efdb1016ebf3280a7b9443bf0769aa50a67f0bd7916fd35b310261772d116ba",
+      "source": "normlens",
+      "seed": 29,
+      "steps": 264,
+      "examples": 4185,
+      "unique_examples": 1395
+    },
+    {
+      "path": "data/control_schedules/videonorms_only_seed29.json",
+      "sha256": "9e911a2b1e7f740415812bc271927c3bcc84be6f79de3560dc84ff4b4984044e",
+      "parent_sha256": "4efdb1016ebf3280a7b9443bf0769aa50a67f0bd7916fd35b310261772d116ba",
+      "source": "videonorms",
+      "seed": 29,
+      "steps": 222,
+      "examples": 3540,
+      "unique_examples": 1180
+    },
+    {
+      "path": "data/control_schedules/normbank_only_seed43.json",
+      "sha256": "f4b7c5b65dfc8aa74649b589db39873cd7140c25a04e82bf1228304640ad3723",
+      "parent_sha256": "8fd353052df93e695edbd0ebfdf30cd2defe6425743d16fa4ce39343faf7c9a7",
+      "source": "normbank",
+      "seed": 43,
+      "steps": 264,
+      "examples": 4185,
+      "unique_examples": 1395
+    },
+    {
+      "path": "data/control_schedules/normlens_only_seed43.json",
+      "sha256": "c906dd4e47ea102487532ac89a5e61cfbae7f7d5c0289b7eb13ff7a7c2f27da0",
+      "parent_sha256": "8fd353052df93e695edbd0ebfdf30cd2defe6425743d16fa4ce39343faf7c9a7",
+      "source": "normlens",
+      "seed": 43,
+      "steps": 264,
+      "examples": 4185,
+      "unique_examples": 1395
+    },
+    {
+      "path": "data/control_schedules/videonorms_only_seed43.json",
+      "sha256": "b8fc655d4cd5dd3d84d8b8dd4dd6aa98b86a3afe6c60920af520d44e58484cd7",
+      "parent_sha256": "8fd353052df93e695edbd0ebfdf30cd2defe6425743d16fa4ce39343faf7c9a7",
+      "source": "videonorms",
+      "seed": 43,
+      "steps": 222,
+      "examples": 3540,
+      "unique_examples": 1180
+    }
+  ]
+}

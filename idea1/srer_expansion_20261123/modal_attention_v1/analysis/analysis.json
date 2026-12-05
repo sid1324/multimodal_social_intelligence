@@ -1,0 +1,135 @@
+{
+  "status": "complete descriptive exposed-cohort analysis; attention is not causal grounding",
+  "n": 32,
+  "fields": [
+    "normalized_entropy",
+    "visual_mass",
+    "effective_patches",
+    "top_quarter_mass"
+  ],
+  "means": {
+    "B1": {
+      "normalized_entropy": 0.7052955575442518,
+      "visual_mass": 0.06209828520093663,
+      "effective_patches": 99.05348972161256,
+      "top_quarter_mass": 0.8836259244102574
+    },
+    "H-T": {
+      "normalized_entropy": 0.7054170993714663,
+      "visual_mass": 0.05610349153995764,
+      "effective_patches": 99.86675007156786,
+      "top_quarter_mass": 0.8829504377683377
+    },
+    "H-R": {
+      "normalized_entropy": 0.7126561353237195,
+      "visual_mass": 0.050689662711306926,
+      "effective_patches": 103.64982679751537,
+      "top_quarter_mass": 0.8781955798577502
+    }
+  },
+  "contrasts": {
+    "H-T minus B1": {
+      "normalized_entropy": {
+        "mean": 0.00012154182721465026,
+        "interval_98_3333": [
+          -0.001839307715348547,
+          0.001970642224864354
+        ],
+        "primary": true
+      },
+      "visual_mass": {
+        "mean": -0.005994793660978992,
+        "interval_98_3333": [
+          -0.007562152074850304,
+          -0.004412846353137095
+        ],
+        "primary": false
+      },
+      "effective_patches": {
+        "mean": 0.8132603499552657,
+        "interval_98_3333": [
+          -0.14504116787735094,
+          1.7158281541058427
+        ],
+        "primary": false
+      },
+      "top_quarter_mass": {
+        "mean": -0.0006754866419198292,
+        "interval_98_3333": [
+          -0.0018846649702935433,
+          0.0005684509199360985
+        ],
+        "primary": false
+      }
+    },
+    "H-R minus B1": {
+      "normalized_entropy": {
+        "mean": 0.007360577779467695,
+        "interval_98_3333": [
+          0.005316952962122523,
+          0.009245339035423333
+        ],
+        "primary": true
+      },
+      "visual_mass": {
+        "mean": -0.011408622489629705,
+        "interval_98_3333": [
+          -0.01289138514219238,
+          -0.009949394025234683
+        ],
+        "primary": false
+      },
+      "effective_patches": {
+        "mean": 4.5963370759027455,
+        "interval_98_3333": [
+          3.3786991956329153,
+          5.705169189357833
+        ],
+        "primary": false
+      },
+      "top_quarter_mass": {
+        "mean": -0.005430344552507516,
+        "interval_98_3333": [
+          -0.006993035858542523,
+          -0.003789353658047308
+        ],
+        "primary": false
+      }
+    },
+    "H-T minus H-R": {
+      "normalized_entropy": {
+        "mean": -0.007239035952253045,
+        "interval_98_3333": [
+          -0.008196048326807728,
+          -0.006241144466548986
+        ],
+        "primary": true
+      },
+      "visual_mass": {
+        "mean": 0.005413828828650713,
+        "interval_98_3333": [
+          0.004106268066003294,
+          0.00673835116855558
+        ],
+        "primary": false
+      },
+      "effective_patches": {
+        "mean": -3.78307672594748,
+        "interval_98_3333": [
+          -4.344255890318395,
+          -3.230385656217054
+        ],
+        "primary": false
+      },
+      "top_quarter_mass": {
+        "mean": 0.004754857910587686,
+        "interval_98_3333": [
+          0.0038312961983770133,
+          0.005687395697132513
+        ],
+        "primary": false
+      }
+    }
+  },
+  "multiplicity": "Three primary entropy contrasts; secondary intervals descriptive, not correction across all12 comparisons"
+}

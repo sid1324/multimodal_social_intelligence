@@ -1,0 +1,52 @@
+--- evaluate_h1_ego.py
++++ evaluate_h1_source_ego.py
+@@ -1,4 +1,4 @@
+-"""Frozen Ego evaluation on the prospective H1 sheet cache, with original parser.
++"""Source-only control Ego evaluation on the unchanged prospective H1 sheet cache.
+ 
+ Profiles use the fixed first five IDs only and cannot produce a full400 score.
+ Per-ID write-once generation artifacts permit safe resumption without selection.
+@@ -26,6 +26,7 @@
+ from grounded_norm_sft.data.egonormia import load_final_data_1853
+ from grounded_norm_sft.metrics.ego import score_arm
+ from h1_inputs import sha
++from source_eval_contract import validate_source_run
+ from score_h1 import COHORT_PATH, COHORT_SHA256
+ 
+ 
+@@ -33,7 +34,7 @@
+     ap = argparse.ArgumentParser()
+     ap.add_argument('--model-dir', required=True)
+     ap.add_argument('--profile', type=Path, required=True)
+-    ap.add_argument('--adapter-run', type=Path)
++    ap.add_argument('--adapter-run', type=Path, required=True)
+     ap.add_argument('--cohort', choices=['profile5', 'full400'], required=True)
+     ap.add_argument('--output', type=Path, required=True)
+     ap.add_argument('--max-seconds', type=int, required=True)
+@@ -67,21 +68,21 @@
+     for row in media['entries']:
+         assert row['status'] == 'verified' and row['protocol'] == 'ego_h1_local_decode_v1'
+         sheets[row['id']] = dict(row, sheet_path=str(ROOT/row['sheet_path']))
+-    identity = {'protocol': 'h1_ego_local_v1', 'cohort': args.cohort,
++    identity = {'protocol': 'h1_source_ego_local_v1', 'cohort': args.cohort,
+                 'cohort_sha256': COHORT_SHA256, 'media_sha256': sha(media_path),
+-                'profile_sha256': sha(args.profile), 'script_sha256': sha(__file__)}
++                'profile_sha256': sha(args.profile), 'script_sha256': sha(__file__),
++                'source_contract_sha256': sha(ROOT/'scripts/source_eval_contract.py')}
+     set_determinism()
+     model, model_receipt = load_model(args.model_dir, pins)
+     arm, seed = 'base', None
+     if args.adapter_run:
+         run = json.loads((args.adapter_run/'run.json').read_text())
+-        if run['mode'] != 'train' or run['status'] != 'complete' or run['next_update'] != 750:
+-            raise ValueError('Only the complete prespecified final checkpoint is evaluable')
++        final_steps = validate_source_run(run, ROOT)
+         arm, seed = run['arm'], run['seed']
+         model, _ = apply_lora(model, seed)
+         checkpoint_path = args.adapter_run/'checkpoint.pt'
+         checkpoint = torch.load(checkpoint_path, map_location='cpu', weights_only=True)
+-        assert checkpoint['next_update'] == 750
++        assert checkpoint['next_update'] == final_steps
+         contract = {k: run[k] for k in ('data', 'code', 'hardware', 'profile_sha256', 'seed', 'arm')}
+         expected = hashlib.sha256(json.dumps(contract, sort_keys=True).encode()).hexdigest()
+         if checkpoint['input_digest'] != expected:

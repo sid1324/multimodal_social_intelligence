@@ -1,0 +1,59 @@
+{
+  "scope": "post-screen exploratory targeted checkpoint audit",
+  "n": 518,
+  "accuracy": {
+    "B1_seq": 0.24517374517374518,
+    "B1_joint": 0.27606177606177607,
+    "H-T_seq": 0.2953667953667954,
+    "H-T_joint": 0.3204633204633205,
+    "H-R_seq": 0.38803088803088803,
+    "H-R_joint": 0.4189189189189189
+  },
+  "contrasts": {
+    "HT-B1_seq": {
+      "difference": 0.050193050193050204,
+      "ci95_descriptive": [
+        0.02941176470588233,
+        0.07212475633528265
+      ],
+      "ci98_75_four_contrast_family_only": [
+        0.023762127809496245,
+        0.07884646203155829
+      ]
+    },
+    "HT-HR_seq": {
+      "difference": -0.09266409266409265,
+      "ci95_descriptive": [
+        -0.1243144424131627,
+        -0.062030075187969935
+      ],
+      "ci98_75_four_contrast_family_only": [
+        -0.13320465584185093,
+        -0.0542165033441307
+      ]
+    },
+    "HT-B1_joint": {
+      "difference": 0.044401544401544424,
+      "ci95_descriptive": [
+        0.02165354330708663,
+        0.06831119544592029
+      ],
+      "ci98_75_four_contrast_family_only": [
+        0.01568627450980392,
+        0.0750002931519701
+      ]
+    },
+    "HT-HR_joint": {
+      "difference": -0.09845559845559843,
+      "ci95_descriptive": [
+        -0.13250936608625313,
+        -0.06504065040650409
+      ],
+      "ci98_75_four_contrast_family_only": [
+        -0.14232367337857382,
+        -0.05641954875146365
+      ]
+    }
+  },
+  "not_independent_confirmation": true
+}

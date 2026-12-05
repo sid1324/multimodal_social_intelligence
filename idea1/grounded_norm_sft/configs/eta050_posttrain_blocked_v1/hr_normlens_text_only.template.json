@@ -1,0 +1,158 @@
+{
+  "_template": "ACCEPTED EVALUATION SOURCE; BLOCKED UNTIL ACTUAL TRAINING SELECTION/EXPORT REPORT/ADAPTER CONFIG HASHES AND ROOT RESOURCE RESERVATION. Preserve trained0ad25 authorization/code_root/SealB and actualHarm/seed17/eta.5. Bind eval.export_consumer to actualreport196a flattenedfields and top eval_consumer to ba12 executionrelease. Run render/check/eval fromba12 without rebinding trained code_root. Fixed291NormLens testimage/textonly/shuffle or2000NormBankretention, existingfixedscoringseal unchanged. Actualtraining_run_dir/adapter_dir/reporthash/confighash/timecap/reservation remainnull; root chooses evalresourcecap from actualnative receipts. NoEgo; no claim9Bexport/eval completed.",
+  "arm": "H-R",
+  "authorization": {
+    "approval_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/approvals/compute_approval_aggregate_100gpuh_20261023.json",
+    "approval_sha256": "092ff07d0348d1e30c2d467f4e187be766ce5e77c498ea3f9cba1481568b9994",
+    "reservation_id": null,
+    "source_manifest_sha256": "ba2db78fe6653e480b2c7e32b84af53bef7731ff52455f22bb4fbadd12bac2e8",
+    "source_snapshot_sha256": "0ad25cc3011ca6e759c5a1febd5c6d58932dba090dba27868d07c51464c5cbef"
+  },
+  "cache_acquisition_sources": {
+    "dev": {
+      "cache_index_sha256": "4f1c3a518295161d3d7cce7e30fd2f02bbb8ea9194ca0cd91906734ed5d477a2",
+      "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/a46e93fe49755401efeae520dacdcc2ece0361f14608e4d71b3067c95384de82",
+      "source_manifest_sha256": "e594af2f3fd552489b6ff7992fac2c67d1ebd1ee9d058ddcc9b77c61084a5ab8",
+      "source_snapshot_sha256": "a46e93fe49755401efeae520dacdcc2ece0361f14608e4d71b3067c95384de82"
+    },
+    "train": {
+      "cache_index_sha256": "ed3717900bf6a9daa3e8b8d8929840bc396d1d8855d3fa25ce590bb250b7951b",
+      "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/5145a2aa212a04670a3f74fd6b8ab28b60ac3e848b09698fb2b2eccd19251e4c",
+      "source_manifest_sha256": "77f81e9a3454cb5605bb6c1fec1c6cbe6d638f9b2506135f208189ae3db2fdf8",
+      "source_snapshot_sha256": "5145a2aa212a04670a3f74fd6b8ab28b60ac3e848b09698fb2b2eccd19251e4c"
+    }
+  },
+  "data": {
+    "normbank_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/prepare_normbank_v1/normbank_examples.jsonl",
+    "normbank_manifest_sha256": "378e740a578988359f964e65233b4de86f5d45bd523523982a058a265bd1b1e0",
+    "normlens_image_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/data/raw/normlens/image",
+    "normlens_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/normlens_post_ego_overlap_v1/normlens_examples_post_ego_overlap.jsonl",
+    "normlens_manifest_sha256": "2be762f619bd39d1bbf634c9946035511f0b1f1cf0f5f03df157f53ef970063f"
+  },
+  "dev_cache_index": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_cache/dev_v1/index-4f0e5573a2acc0f67abfc12b6f2b2372fa205df4d13e9e81e247d068dfecb6e5.json",
+  "dev_cache_index_sha256": "4f1c3a518295161d3d7cce7e30fd2f02bbb8ea9194ca0cd91906734ed5d477a2",
+  "eval": {
+    "adapter_config_sha256": null,
+    "adapter_dir": null,
+    "condition": "text_only",
+    "export_consumer": {
+      "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/196a7648a1079392e595a7d3ccd7d84aa48441aa9d0af90f9d455764c46622c1",
+      "source_manifest_sha256": "6b4b67bcb4d3640d8a355c89f40bc5ab0d9c3e3ab2f215a8d1bae282d3faca6e",
+      "source_snapshot_sha256": "196a7648a1079392e595a7d3ccd7d84aa48441aa9d0af90f9d455764c46622c1"
+    },
+    "export_report_sha256": null,
+    "first_forward_reserve_minutes": 2,
+    "split": "test",
+    "task": "normlens"
+  },
+  "eval_consumer": {
+    "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/ba12ecf527de6d2c0ca0ff0454e5000d7abe5bd93debd8bb150345c1820ac79b",
+    "source_manifest_sha256": "37adb2ec496d86327436959336b4ae6ba277a9c0260d90823391eca07e489004",
+    "source_snapshot_sha256": "ba12ecf527de6d2c0ca0ff0454e5000d7abe5bd93debd8bb150345c1820ac79b"
+  },
+  "horizon": {
+    "basis": "Completed B1 seed17 three-epoch common horizon; profile measures affordability, does not authorize a mismatched horizon.",
+    "epochs": 3
+  },
+  "job": {
+    "account": "cis260338p",
+    "dev_reserve_seconds": 57.1312893172726,
+    "gres": "gpu:h100-80:1",
+    "item_reserve_seconds": 60,
+    "partition": "GPU-shared",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "stop_margin_minutes": 5,
+    "time_limit_minutes": null,
+    "update_reserve_seconds": 13.224124108441174
+  },
+  "operator_plan": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/hybrid_norm_sft_plan_FINAL_v1.2.md",
+    "sha256": "73018242c9a0d9b4cb1e5295209b6072d2ba674d99f1c3c070051a5dc3a48a26"
+  },
+  "paths": {
+    "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/0ad25cc3011ca6e759c5a1febd5c6d58932dba090dba27868d07c51464c5cbef",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_eval/eta050_hr_seed17_e3_v1",
+    "processor_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "training_run_dir": null
+  },
+  "phase": "hybrid_eval",
+  "potency": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_potency/prospective_eta050_active_parity_v1/diagnostic-prospective-potency-eta050-active-parity-v1.json",
+  "potency_sha256": "f73b0eb924302cef9e8d9964dbe6bde7508e612fb43c9d0ad69864b2bb3d7079",
+  "required_before_launch": {
+    "actual_export_receipt": null,
+    "actual_training_complete_receipt": null,
+    "fixed_scoring_seal_validation": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_BASELINE_SCORING_20261023.txt",
+      "sha256": "61f71b05ba9b46193dde8a7ab1b48e76c1c53e3f5365004652882980d754f1c6"
+    },
+    "implemented_hybrid_eval_consumer_and_trained_source_compatibility": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/ASTRA_ETA050_EVAL_CONSUMER_ACCEPTANCE_20261023.txt",
+      "sha256": "ac4815bd7b60337c21b1d0e8efd60fd3ee769c05f257a06269f1fe1e7878d398"
+    },
+    "reservation_id": null,
+    "root_time_cap_and_lifetime_ledger_check": null,
+    "selected_checkpoint_manifest_sha256": null,
+    "selection_path": null,
+    "selection_sha256": null,
+    "source_compatibility_resolution": {
+      "eval_consumer": {
+        "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/ba12ecf527de6d2c0ca0ff0454e5000d7abe5bd93debd8bb150345c1820ac79b",
+        "source_manifest_sha256": "37adb2ec496d86327436959336b4ae6ba277a9c0260d90823391eca07e489004",
+        "source_snapshot_sha256": "ba12ecf527de6d2c0ca0ff0454e5000d7abe5bd93debd8bb150345c1820ac79b"
+      },
+      "export_consumer": {
+        "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/196a7648a1079392e595a7d3ccd7d84aa48441aa9d0af90f9d455764c46622c1",
+        "source_manifest_sha256": "6b4b67bcb4d3640d8a355c89f40bc5ab0d9c3e3ab2f215a8d1bae282d3faca6e",
+        "source_snapshot_sha256": "196a7648a1079392e595a7d3ccd7d84aa48441aa9d0af90f9d455764c46622c1"
+      },
+      "status": "ACCEPTED_TRAINED_TO_EXPORT_TO_EVALUATION_CHAIN"
+    },
+    "verified_native_export_report_sha256": null
+  },
+  "rights_attestation": {
+    "attested_at": "2026-10-22T20:05:03+00:00",
+    "attested_by": "Siddharth Singh",
+    "datasets": [
+      "normlens",
+      "normbank",
+      "egonormia"
+    ],
+    "statement": "User attests all data-use permissions are complete; recorded from existing authorization, not independently certified; see provenance/DATA_USE_ATTESTATION.md. Timestamp records the persistent prior attestation now, not the precise original utterance time."
+  },
+  "schema": "gn_hybrid_launch_v1",
+  "scoring_seal": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_BASELINE_SCORING_20261023.txt",
+    "sha256": "61f71b05ba9b46193dde8a7ab1b48e76c1c53e3f5365004652882980d754f1c6"
+  },
+  "seal_a": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_BASELINE_PROTOCOL_20261022.txt",
+    "sha256": "facddd4dec4e608bd4b81ff11a7fbcc754a914b58a224ffa411a5aee7c599456"
+  },
+  "seal_b": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/eta050_sealb_assembly_v1/seal_b_hr.json",
+    "sha256": "abcb1f9e32bc02b902b4cfd286cd9f63493931d8f1070a88e6d4c80d55d0be7e"
+  },
+  "seed": 17,
+  "split": "train",
+  "train_cache_index": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_cache/train_eta050_v1/index-e206dcd08f0564f9017c30657c193182b418b15de7124e248bdde7c88d9b762c.json",
+  "train_cache_index_sha256": "ed3717900bf6a9daa3e8b8d8929840bc396d1d8855d3fa25ce590bb250b7951b",
+  "training_amendment": {
+    "diagnostic": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_potency/prospective_eta050_active_parity_v1/diagnostic-prospective-potency-eta050-active-parity-v1.json",
+      "sha256": "f73b0eb924302cef9e8d9964dbe6bde7508e612fb43c9d0ad69864b2bb3d7079"
+    },
+    "eta": 0.5,
+    "original_potency": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_potency/dev_fixed128_v1/potency-726fde9660d99235869dacc8cefaf3ca9e619619329d29d71e9ed39b491170d9.json",
+      "sha256": "89fa0ded30b37a7263b52532116e369444aa6346b93f117372d90cb1376a7b6e"
+    },
+    "protocol": "prospective-srer-training-eta050-v1",
+    "user_approval": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/USER_ETA050_AMENDMENT_APPROVAL_20261023.txt",
+      "sha256": "53cedd4cbc4f61e3f299d76473108c5d1203196ba54e26d96bfa61782da6e645"
+    }
+  },
+  "upstream_training_job_id": "49736084"
+}

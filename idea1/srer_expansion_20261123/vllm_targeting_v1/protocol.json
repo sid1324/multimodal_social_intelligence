@@ -1,0 +1,52 @@
+{
+  "status": "CPU preparation; GPU compatibility and mechanism runner integration pending",
+  "model": "Existing pinned Qwen3.5-9B with original B1/H-T/H-R exports; no 27B substitution",
+  "question": "Does selected support carry more action-relevant evidence than random support after controlling intervention strength? This is distinct from whether training on that perturbation improves generalization.",
+  "engine_stage": {
+    "cohort": "engine_inputs32.jsonl, exposed diagnostic examples, selected independently of outcomes",
+    "runtime": "Isolated vLLM environment; pin resolved version and packages before inference. Preserve original native environment. Same L40S for both engines.",
+    "gates": [
+      "Verify all adapter tensors including Delta projections, FP32 LoRA and BF16 base; fail on dropped or unsupported targets",
+      "Exact native rendered prompt, tokenizer IDs, image SHA and processed visual-token/grid parity",
+      "Original greedy generation, native EOS configuration, 256 token cap; no added grammar or changed thinking mode",
+      "Run native then vLLM batches1,4,8 for each original arm; retain raw tokens, logprobs, parse decisions and timings",
+      "Any prompt/input mismatch blocks comparison. Output differences disqualify engine interchangeability, remain reported as separate engine diagnostic",
+      "No intervention hooks or training in vLLM; native operator only for mechanism diagnostic"
+    ],
+    "no_gpu_success_claim_until": "real GPU receipts for all gates"
+  },
+  "mechanism_stage": {
+    "checkpoint": "Frozen B1, chosen before new outcomes; no training",
+    "cohort": "Same fixed32 diagnostic items; evaluate all five candidate actions, never choose action by gold or observed success",
+    "conditions": [
+      "clean",
+      "original targeted support",
+      "eight deterministic equal-cardinality random supports",
+      "targeted and each random support at matched endpoint displacement"
+    ],
+    "controls": "Original eta.5 and source operator for unnormalized arms. For matched conditions reduce to the smaller endpoint norm; verify actual post-BF16 norm within10percent, preserve unmatched results and never claim full matching if any fail.",
+    "selector": "Original frozen-base action-conditioned support rule on a separately registered per-action prompt. Ego sensible-set prompt does not define a unique completed-action row; must not reuse NormLens action indices or choose one arbitrarily.",
+    "integration_gate": "Bind exact per-action prompt/span, visual token positions, FA/Delta sites and all support hashes; prove clean repeat, zero-effect identity and native parity before the32-item run. If integration fails, stop and report it; no fallback selector silently substituted.",
+    "readouts": [
+      "Change in candidate-action prediction/log probabilities from clean, target versus mean random, separated by FA and Delta",
+      "Actual endpoint norm and matched coverage",
+      "Overlap and action-specificity of supports across five actions"
+    ],
+    "interpretation": "Removing selected evidence causing more disruption suggests selector sensitivity, not proof of beneficial training or correct causal grounding. Original gold is not valid counterfactual truth after evidence removal. All observations exploratory. No favorable subgroup selection or extra examples until significant.",
+    "training_decision": "Only consider a new matched targeted/random training comparison if the diagnostic supports a specific mechanism and development-only evidence justifies it; do not automatically train. Fresh independent evaluation required for confirmation."
+  },
+  "compute": {
+    "restart_ready": false,
+    "remaining_preparation": [
+      "Native reference packet and exact vLLM package/adapter mapping audit",
+      "Ego action-span integration and operator acceptance harness"
+    ],
+    "existing_instance_only": "i-0ef350d738ace82ac g6e.2xlarge L40S48GB",
+    "first_gpu_phase_wall_limit_hours": 2,
+    "planning_compute_allowance_usd": 6,
+    "total_aws_cap_usd": 100,
+    "budget_note": "Prior40USD compute allowance +20USD storage reserve +6USD new phase=66USD conservative planning reservation, not billing verification; reconcile live access and any intervening spending before launch.",
+    "stop": "Fresh shutdown timer relative to actual restart, archive before stop; stop promptly when finished or blocked, do not reuse expired timers. No new training admission in this phase.",
+    "estimate": "Initial compatibility validation provisionally1–2hours after restart; mechanism timing must be profiled and separately bounded, not promised from a different model/GPU40-minute anecdote."
+  }
+}

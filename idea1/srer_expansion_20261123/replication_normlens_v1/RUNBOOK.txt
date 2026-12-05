@@ -1,0 +1,14 @@
+Prepared follow-up: original NormLens291 test, three EXISTING selected AWS exports.
+No retraining; no vLLM/backend change; no old queues or automations restarted.
+
+Before execution:
+1. User starts ONLY existing instance i-0ef350d738ace82ac (g6e.2xlarge). Preserve disk; do not launch a replacement.
+2. Obtain current public IP (may change). SSH with existing local key. Verify no other study process is running and inventory/data/checkpoints still present.
+3. Confirm current hourly price and prior charges fit the existing total $100 cap; never reset the budget. Install a fresh 60-minute shutdown backstop BEFORE work; old November24 stop timestamp is expired. Verify instance-initiated shutdown behavior is Stop, not Terminate, before relying on in-guest shutdown. If control-plane access remains denied, obtain console evidence.
+4. Upload only the two replication scripts, frozen replication directory/configs and any missing hash-verified study images. Existing accepted runtime and validators must match pinned hashes. Unset LD_LIBRARY_PATH.
+5. Native source/runtime/GPU/driver and all export checks run before scoring. Different GPU/runtime fails closed. Verify a small development fixture replay against archived selected-checkpoint output before test evaluation; this live preflight remains pending.
+6. Run all three configs sequentially with the existing runtime/bin/python and evaluate_normlens_replication.py --config <arm>_aws.json. Each cell has a900second bound; preserve partial per-item results. Verify exit code AND progress complete291, not just process exit. On incomplete/error, inspect and stop queue; do not silently advance or retry.
+7. Score locally with original vote-NLL scorer and frozen protocol; use paired whole image-group analysis. Keep prior transfer results unchanged.
+8. Copy and hash-verify all results/receipts, then stop instance immediately. No idle wait until the backstop. If there is a blocker with no useful work, preserve partial outputs and stop. Stop, never terminate.
+
+Local preparation passed:291unique IDs,253groups; all historical three-arm prompt/token references agree; image file hashes match original manifest. Evaluator syntax and CLI checked. GPU and development-replay validation NOT yet done. No GPU result or completion ETA is claimed.

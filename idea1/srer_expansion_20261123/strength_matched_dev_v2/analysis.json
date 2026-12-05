@@ -1,0 +1,33 @@
+{
+  "scope": "Exploratory strength-matched attention-surrogate inference perturbation; not causal evidence labels, training efficacy or novelty",
+  "n": 32,
+  "source_groups": 7,
+  "means": {
+    "clean": 0.5735296576361483,
+    "preserve_matched": 0.57352962300259,
+    "random_matched": 0.5735349219370013
+  },
+  "contrasts": {
+    "preserve_matched_minus_random_matched": {
+      "mean": -5.298934411257505e-06,
+      "descriptive_ci95": [
+        -2.112187212333083e-05,
+        7.356691639870405e-06
+      ]
+    },
+    "preserve_matched_minus_clean": {
+      "mean": -3.463355824351311e-08,
+      "descriptive_ci95": [
+        -1.9672450919946036e-05,
+        2.244125832529629e-05
+      ]
+    }
+  },
+  "fixed_development_gate_passed": true,
+  "gate_limit": "Passing is necessary not sufficient for training; Actual final-row layer displacement matched per example; directions remain different. Seven clusters and prior development exposure limit inference.",
+  "hardware": {
+    "name": "NVIDIA L40S",
+    "driver": "620.70.06",
+    "tier": "Modal separate from AWS and NCSA"
+  }
+}

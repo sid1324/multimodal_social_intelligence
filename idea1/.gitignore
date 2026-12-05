@@ -23,3 +23,21 @@
 /legacy/rerun_*/
 .venv/
 *.zip
+
+# Research snapshot: keep private runtime artifacts local
+**/.venv*/
+**/__pycache__/
+**/.pytest_cache/
+**/.cache/
+*.pem
+*.key
+*.safetensors
+*.pt
+*.pth
+*.tar
+*.tar.gz
+*.env
+.env*
+**/private/
+**/adapters/
+**/checkpoints/

@@ -1,0 +1,33 @@
+{
+  "_template": "NormLens exact RGB reaudit only; existing 60 SU approval/media_decode phase. 10 minutes x 2 SU/hour = 1/3 SU. CPU only, no model or Seal A. Root alone stages the pinned legacy file and submits via the existing queue.",
+  "schema": "gn_baseline_launch_v1",
+  "phase": "media_decode",
+  "authorization": {
+    "approval_path": "approvals/compute_approval_60su_v1.json",
+    "approval_sha256": null,
+    "reservation_id": null
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 10,
+    "stop_margin_minutes": 2
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv/bin/python",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/media_decode"
+  },
+  "media": {
+    "operation": "normlens_rgb_reaudit",
+    "dataset_dir": "data/raw/normlens",
+    "legacy_path": "private/legacy_exact_rgb_v1.jsonl",
+    "legacy_sha256": "1785d045f34d9ca719188492dc3f3388e2467c68cb9b230fbacfb36ed6327705",
+    "expected_images": 1742,
+    "decoder_receipt_path": "provenance/decoder_provenance_linux_v1.json",
+    "decoder_receipt_sha256": "c7a21536350b7a78376b5baa7f83dfa55cdb215bc5b6b12f872eaea1ec1f0711",
+    "workers": 1,
+    "out_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/media_decode/normlens_rgb_reaudit_v1"
+  }
+}

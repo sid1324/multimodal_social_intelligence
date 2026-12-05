@@ -1,0 +1,45 @@
+{
+  "purpose": "Development-only full replay and calibration control; no training or checkpoint reselection",
+  "n": 296,
+  "arms": [
+    "B1",
+    "H-T",
+    "H-R"
+  ],
+  "selection": "Existing selected epoch3 exports, unchanged",
+  "baseline_outputs": "Archived selected L40S development outputs",
+  "same_runtime_repeat_tolerance": "unchanged sealed per-export tolerance",
+  "cross_hardware_equivalence_claim": false,
+  "analyses": [
+    "per-arm A100-minus-L40S conditional vote NLL",
+    "change in HT-B1 and HT-HR contrast across hardware",
+    "argmax flips and native answer-logprob differences",
+    "fixed temperature plus two biases calibration: SHA256(group_id)mod5 development crossfitting, then full development fit applied to already exposed saved A100 test outputs"
+  ],
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 20261125,
+  "intervals": "descriptive95% source-cluster intervals; no confirmatory family",
+  "calibration_bounds": {
+    "log_temperature": [
+      -2,
+      2
+    ],
+    "bias_Wrong": [
+      -3,
+      3
+    ],
+    "bias_Okay": [
+      -3,
+      3
+    ],
+    "bias_Impossible": 0
+  },
+  "calibration_optimizer": "L-BFGS-B from [0,0,0], fixed bounds; no hyperparameter search",
+  "limitations": [
+    "Development previously selected checkpoints",
+    "Test already exposed; calibrated test comparison exploratory only",
+    "No claim of method novelty from calibration",
+    "Full replay cannot retroactively satisfy earlier pretest equivalence gate"
+  ],
+  "script_sha256": "a0f0b7c09982d9df8f45f6afb3fc0b627d919c8878702bf1586c0c7608ec6be4"
+}

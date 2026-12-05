@@ -1,0 +1,66 @@
+{
+  "baseline": {
+    "sha256": "a75b3360f6d6d0404c59844e1919c5c42e20fcd8297715a2b2577d3442d193ba",
+    "tensors": 304,
+    "receipt": {
+      "status": "complete",
+      "updates": 750,
+      "identity": {
+        "seed": 17,
+        "arm": "baseline",
+        "data": {
+          "input_hashes": {
+            "final_study_20261120/data/prepared/full_train.jsonl": "20ec80d3224069ff4e328009f735728ece604053346e73e76ad0f61d0adecf66",
+            "multimodal_social_intelligence/grounded_norm_sft/private/prepare_normbank_v1/normbank_examples.jsonl": "378e740a578988359f964e65233b4de86f5d45bd523523982a058a265bd1b1e0",
+            "multimodal_social_intelligence/grounded_norm_sft/private/prepare_normlens_v1/normlens_examples.jsonl": "2be762f619bd39d1bbf634c9946035511f0b1f1cf0f5f03df157f53ef970063f"
+          },
+          "frame_manifest": "59a8a735c7aa4943e99779f7a23be9c6c051aa3321c5bbcca0a750a1e5d7670d",
+          "schedule": "c6d6f5dee63aeb6732219d9fbdf4716073b22ed4ece980e39aad40bc57b0c9d3"
+        },
+        "hardware": {
+          "gpu": "NVIDIA L40S",
+          "driver": "620.70.06",
+          "torch": "2.14.1+cu130"
+        },
+        "source_sha256": "8353e9b7819cdd37fd24ee8455af78a78352423c0c2db150b03f27d3b720f31d",
+        "eta": 0.5,
+        "update_count": 750,
+        "label_protocol": "mixed_random_order_v1"
+      },
+      "elapsed_seconds": 1459.908704542
+    },
+    "all_tensors_finite": true
+  },
+  "random": {
+    "sha256": "e54c8115c925aba24d7f801b240ddcbeaff85f981ae00bad18e4bbd0e7f7ee2f",
+    "tensors": 304,
+    "receipt": {
+      "status": "complete",
+      "updates": 750,
+      "identity": {
+        "seed": 17,
+        "arm": "random",
+        "data": {
+          "input_hashes": {
+            "final_study_20261120/data/prepared/full_train.jsonl": "20ec80d3224069ff4e328009f735728ece604053346e73e76ad0f61d0adecf66",
+            "multimodal_social_intelligence/grounded_norm_sft/private/prepare_normbank_v1/normbank_examples.jsonl": "378e740a578988359f964e65233b4de86f5d45bd523523982a058a265bd1b1e0",
+            "multimodal_social_intelligence/grounded_norm_sft/private/prepare_normlens_v1/normlens_examples.jsonl": "2be762f619bd39d1bbf634c9946035511f0b1f1cf0f5f03df157f53ef970063f"
+          },
+          "frame_manifest": "59a8a735c7aa4943e99779f7a23be9c6c051aa3321c5bbcca0a750a1e5d7670d",
+          "schedule": "c6d6f5dee63aeb6732219d9fbdf4716073b22ed4ece980e39aad40bc57b0c9d3"
+        },
+        "hardware": {
+          "gpu": "NVIDIA L40S",
+          "driver": "620.70.06",
+          "torch": "2.14.1+cu130"
+        },
+        "source_sha256": "8353e9b7819cdd37fd24ee8455af78a78352423c0c2db150b03f27d3b720f31d",
+        "eta": 0.5,
+        "update_count": 750,
+        "label_protocol": "mixed_random_order_v1"
+      },
+      "elapsed_seconds": 17155.928276199
+    },
+    "all_tensors_finite": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "scientific_status": "Exploratory training pilot complete; no demonstrated net improvement over starting checkpoint or clear SRER gain over SFT",
+  "observations": [
+    "Targeted and preservation lower NLL than random with family-adjusted exploratory99percent source-cluster intervals excluding zero",
+    "Neither targeted nor preservation versus SFT interval excludes zero",
+    "Every trained arm has worse mean development NLL than initial checkpoint",
+    "Training loss decreases while development loss worsens, consistent with overfitting or harmful domain adaptation; not a proven unique cause"
+  ],
+  "limitations": [
+    "64 development examples,7sourcegroups,one seed",
+    "Previously exposed development domain, not independent confirmation",
+    "VideoNorms adaptation eta.25 without retention, not original eta.5 replication",
+    "Attention proxies, not verified social evidence"
+  ],
+  "gpu_function_seconds": 2426.808019669,
+  "estimated_compute_usd": 1.809984269467182,
+  "cost_is_estimate_not_invoice": true,
+  "app_stopped_verified": true,
+  "no_further_compute_launched": true
+}

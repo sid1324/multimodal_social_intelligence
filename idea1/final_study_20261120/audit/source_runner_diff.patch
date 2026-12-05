@@ -1,0 +1,82 @@
+--- h1_reverse_inputs.py
++++ h1_source_inputs.py
+@@ -20,7 +20,7 @@
+ 
+ class H1Inputs:
+     def __init__(self, pins, schedule_path):
+-        identity = json.loads((ROOT / 'audit/reverse_schedule_identity.json').read_text())
++        identity = json.loads((ROOT / 'audit/source_schedule_identity.json').read_text())
+         matches = [r for r in identity['schedules'] if ROOT / r['path'] == Path(schedule_path)]
+         if len(matches) != 1 or sha(schedule_path) != matches[0]['sha256']:
+             raise ValueError('Schedule differs from paired preparation receipt')
+--- h1_reverse_training.py
++++ h1_source_training.py
+@@ -27,8 +27,8 @@
+         self.forward = forward
+         self.schedule = deepcopy(schedule)
+         self.inputs, self.targets = inputs, deepcopy(targets)
+-        if schedule['arm'] not in ('reverse',):
+-            raise ValueError('Only the isolated reverse-order control is supported')
++        if schedule['arm'] not in ('normbank_only', 'normlens_only', 'videonorms_only'):
++            raise ValueError('Only isolated source-only controls are supported')
+         if (schedule['learning_rate'] != 1e-4 or
+                 schedule['lr_policy'] != 'constant_from_first_step_no_warmup' or
+                 schedule['gradient_clip'] != 1 or schedule['optimizer_reset_at_source_boundary']):
+@@ -37,7 +37,7 @@
+             raise ValueError('Incorrect step count')
+         for unit in schedule['units']:
+             task = unit['task']
+-            if task not in ('normbank', 'normlens', 'videonorms'):
++            if task != schedule['arm'].removesuffix('_only'):
+                 raise ValueError('Unknown source')
+             if not 1 <= len(unit['ids']) <= 16 or len(set(unit['ids'])) != len(unit['ids']):
+                 raise ValueError('Invalid source minibatch')
+--- run_h1_reverse.py
++++ run_h1_source.py
+@@ -22,8 +22,8 @@
+ import torch
+ from grounded_norm_sft.runtime.model import load_model, NativeForward, set_train_mode, set_determinism
+ from grounded_norm_sft.runtime.lora import apply_lora
+-from h1_reverse_training import H1Trainer
+-from h1_reverse_inputs import H1Inputs, sha
++from h1_source_training import H1Trainer
++from h1_source_inputs import H1Inputs, sha
+ 
+ 
+ def write(path, data):
+@@ -36,7 +36,7 @@
+ def main():
+     ap = argparse.ArgumentParser()
+     ap.add_argument('--mode', choices=['accept', 'train'], required=True)
+-    ap.add_argument('--arm', choices=['reverse'], required=True)
++    ap.add_argument('--arm', choices=['normbank_only', 'normlens_only', 'videonorms_only'], required=True)
+     ap.add_argument('--seed', type=int, choices=[17, 29, 43], required=True)
+     ap.add_argument('--profile', type=Path, required=True)
+     ap.add_argument('--acceptance', type=Path)
+@@ -64,13 +64,13 @@
+     environment = sorted(f'{d.metadata["Name"]}=={d.version}' for d in importlib.metadata.distributions())
+     if environment != profile['environment']:
+         raise ValueError('Installed environment differs from accepted profile')
+-    code = {p.name: sha(p) for p in (Path(__file__), ROOT/'scripts/h1_reverse_inputs.py',
+-                                    ROOT/'scripts/h1_reverse_training.py', ROOT/'scripts/videonorms_runtime.py')}
++    code = {p.name: sha(p) for p in (Path(__file__), ROOT/'scripts/h1_source_inputs.py',
++                                    ROOT/'scripts/h1_source_training.py', ROOT/'scripts/videonorms_runtime.py')}
+     if args.mode == 'train':
+         if args.acceptance is None:
+             raise ValueError('Full-update and checkpoint acceptance required')
+         accepted = json.loads(args.acceptance.read_text())
+-        if (accepted['status'] != 'accepted' or accepted['hardware'] != actual or
++        if (accepted['status'] != 'accepted' or accepted['arm'] != args.arm or accepted['hardware'] != actual or
+                 accepted['code'] != code or accepted['profile_sha256'] != sha(args.profile)):
+             raise ValueError('Acceptance receipt is missing or stale')
+     args.output.mkdir(parents=True, exist_ok=True)
+@@ -101,8 +101,7 @@
+     schedule = data.schedule
+     if args.mode == 'accept':
+         schedule = dict(schedule)
+-        schedule['units'] = [next(u for u in data.schedule['units'] if u['task'] == task)
+-                             for task in ('normbank', 'normlens', 'videonorms')]
++        schedule['units'] = data.schedule['units'][:3]
+         schedule['steps'] = 3
+     trainer = H1Trainer(params, forward, schedule, data.inputs, data.targets)
+     if args.resume:

@@ -1,0 +1,6 @@
+{
+  "scope": "Float64 illustrative algebra check, not native model validation",
+  "fa_max_absolute_equivalence_error": 1.3877787807814457e-16,
+  "normalization_pre_vs_post_mix_max_difference": 0.8993886770081538,
+  "rng_seed": 20261120
+}

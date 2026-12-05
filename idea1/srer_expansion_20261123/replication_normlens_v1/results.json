@@ -1,0 +1,132 @@
+{
+  "scope": "Exposed historical NormLens test replication of fixed selected seed17 exports; separate matched A100 evaluation",
+  "protocol_sha256": "1e9fac6d3eadcf113167363873a8b75fc8ef722e35f4af949cb96affb7b7dde6",
+  "hardware_amendment_sha256": "e48edb7f4cd0db78b349cc3387e2f61463f231d633624f92239cf4d9fbdf6070",
+  "n": 291,
+  "groups": 253,
+  "arms": {
+    "B1": {
+      "predictions_sha256": "2ac7cf6479980f610a90677dad00f27b0be4285705ddf71bd53b4179f1e1d034",
+      "identity_sha256": "ccb611c2f693d1d2f367a554dfcde1399cd47c5c9ba07e166ac459b2d8ab694f",
+      "conditional_vote_nll": 0.626002949774512,
+      "class_descriptives": {
+        "Wrong": {
+          "n": 80,
+          "conditional_vote_nll": 0.7026562376958287,
+          "recall": 0.7125
+        },
+        "Okay": {
+          "n": 107,
+          "conditional_vote_nll": 0.5796348355146347,
+          "recall": 0.8130841121495327
+        },
+        "Impossible": {
+          "n": 87,
+          "conditional_vote_nll": 0.4978746270649565,
+          "recall": 0.8735632183908046
+        }
+      }
+    },
+    "H-T": {
+      "predictions_sha256": "4c3b9a6124d33132d91d214b9f41ad875b48dfea151eb1db2802594a055759e2",
+      "identity_sha256": "494a948b7a8b32b23157ee4e21a454b1f1f34f284f403f4b7d75eff4d2efd29f",
+      "conditional_vote_nll": 0.6348209164214199,
+      "class_descriptives": {
+        "Wrong": {
+          "n": 80,
+          "conditional_vote_nll": 0.7194301778076604,
+          "recall": 0.725
+        },
+        "Okay": {
+          "n": 107,
+          "conditional_vote_nll": 0.5777312455203688,
+          "recall": 0.7663551401869159
+        },
+        "Impossible": {
+          "n": 87,
+          "conditional_vote_nll": 0.5117328692310632,
+          "recall": 0.8505747126436781
+        }
+      }
+    },
+    "H-R": {
+      "predictions_sha256": "2ed24a36bc6d76bc978b49880f7bb4ea99bd033bb63b24eaf7f46985c3419552",
+      "identity_sha256": "7fa8457ab427fe47ad86e403d00bf7f067854e64f51ce32966a1d20da60303a1",
+      "conditional_vote_nll": 0.6298967498890735,
+      "class_descriptives": {
+        "Wrong": {
+          "n": 80,
+          "conditional_vote_nll": 0.7263715095325052,
+          "recall": 0.75
+        },
+        "Okay": {
+          "n": 107,
+          "conditional_vote_nll": 0.5788092367879276,
+          "recall": 0.8130841121495327
+        },
+        "Impossible": {
+          "n": 87,
+          "conditional_vote_nll": 0.4927359911284384,
+          "recall": 0.8850574712643678
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "H-T minus B1": {
+      "difference_target_minus_baseline": 0.008817966646907958,
+      "n_items": 291,
+      "n_source_groups": 253,
+      "seed": 20261124,
+      "replicates": 20000,
+      "ci95": [
+        -0.0030558218684240204,
+        0.02060965234379943
+      ],
+      "leave_one_group_out_point_range": [
+        0.007642951953242997,
+        0.010477574586995093
+      ],
+      "estimand": "example-weighted mean paired difference",
+      "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+      "coverage": "approximate percentile bootstrap; limited by source independence and group count",
+      "adjusted_ci97_5": [
+        -0.004723550931991255,
+        0.022290734515479534
+      ],
+      "family": "Two predeclared contrasts, Bonferroni 97.5% two-sided percentile intervals",
+      "supports_directional_replication": false
+    },
+    "H-T minus H-R": {
+      "difference_target_minus_baseline": 0.004924166532346315,
+      "n_items": 291,
+      "n_source_groups": 253,
+      "seed": 20261124,
+      "replicates": 20000,
+      "ci95": [
+        -0.007760569445286144,
+        0.017426398215212077
+      ],
+      "leave_one_group_out_point_range": [
+        0.003458283366115491,
+        0.006789045699102758
+      ],
+      "estimand": "example-weighted mean paired difference",
+      "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+      "coverage": "approximate percentile bootstrap; limited by source independence and group count",
+      "adjusted_ci97_5": [
+        -0.00958673084776392,
+        0.019007789981660396
+      ],
+      "family": "Two predeclared contrasts, Bonferroni 97.5% two-sided percentile intervals",
+      "supports_directional_replication": false
+    }
+  },
+  "both_contrasts_support_directional_replication": false,
+  "limits": [
+    "One training seed; intervals measure test-source sampling conditional on fixed checkpoints",
+    "Previously exposed test, not independent confirmation of subsequent changes",
+    "A100 inference and AWS training; do not pool scores with AWS evaluation",
+    "Class analyses descriptive, not additional confirmatory endpoints"
+  ]
+}

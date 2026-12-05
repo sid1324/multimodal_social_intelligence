@@ -1,0 +1,66 @@
+{
+  "scope": "Exploratory VideoNorms domain-adaptation pilot; exposed development data, one seed, not publication confirmation",
+  "n": 64,
+  "groups": 7,
+  "means": {
+    "INITIAL": {
+      "nll": 0.6287976222035164,
+      "vote_credit": 0.6770833333333333
+    },
+    "SFT": {
+      "nll": 0.7784638560951861,
+      "vote_credit": 0.671875
+    },
+    "SRER-R": {
+      "nll": 0.8366818613970584,
+      "vote_credit": 0.59375
+    },
+    "SRER-T": {
+      "nll": 0.759405431092091,
+      "vote_credit": 0.671875
+    },
+    "SRER-P": {
+      "nll": 0.755567721742409,
+      "vote_credit": 0.671875
+    }
+  },
+  "contrasts": {
+    "SRER-R minus SFT": {
+      "nll_difference": 0.058218005301872267,
+      "exploratory_family_adjusted_ci99": [
+        0.0005018847253571365,
+        0.12971408052429084
+      ]
+    },
+    "SRER-T minus SFT": {
+      "nll_difference": -0.01905842500309507,
+      "exploratory_family_adjusted_ci99": [
+        -0.07744647908793201,
+        0.0381403207291095
+      ]
+    },
+    "SRER-P minus SFT": {
+      "nll_difference": -0.022896134352777042,
+      "exploratory_family_adjusted_ci99": [
+        -0.0930999691481702,
+        0.05832227744394913
+      ]
+    },
+    "SRER-T minus SRER-R": {
+      "nll_difference": -0.07727643030496734,
+      "exploratory_family_adjusted_ci99": [
+        -0.19153264679092294,
+        -0.02239796396950999
+      ]
+    },
+    "SRER-P minus SRER-R": {
+      "nll_difference": -0.08111413965464931,
+      "exploratory_family_adjusted_ci99": [
+        -0.17277147198283477,
+        -0.006578153747162134
+      ]
+    }
+  },
+  "all_four_arms_complete": true,
+  "protocol_sha256": "b18c77f00186d337cf510cc57c403cef9352db837b423341ba202675ccd643ea"
+}

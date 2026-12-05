@@ -1,0 +1,33 @@
+{
+  "verified_utc": "2026-11-22T13:01:09.466798+00:00",
+  "job": "24356496_2",
+  "state": "FAILED",
+  "exit_code": "1:0",
+  "start_utc": "2026-11-22T12:09:15Z",
+  "end_utc": "2026-11-22T12:31:56Z",
+  "elapsed": "00:22:41",
+  "saved_items": 24,
+  "expected_items": 32,
+  "next_unwritten_id": "54a421d2-763e-4751-a6b4-54e3d6c46cc1_1361-15",
+  "remaining_items": 8,
+  "identity": {
+    "arm": "mixture",
+    "checkpoint_sha256": "2ae0342b5e5b7826a061e8510c45c178f870b73e16ffbcf4c4c6592ad56ec83f",
+    "cohort": "diag32",
+    "cohort_sha256": "51d2b3b34712b5e04f423b3bf01373c4b2b4bf7b8add3776db7a693792c9a079",
+    "media_sha256": "bd8c6ad1353057782dccde41b96ef373ef501bc2eb53f102e6bc3ba1bad4994a",
+    "primary_manifest_sha256": "91f67d4505ddd617c7c4db1545517934c6d0eafad47d106d4a4e5249f1e1f6eb",
+    "profile_sha256": "4b394086d93a14d298991edcfca5eafb00adb63ac24b60189f3e4403c366b5fc",
+    "protocol": "h1_ego_diag32_v1",
+    "script_sha256": "3e67cba1d6996955fda5c23287eceb90d5ffc8872b2f3e898745a22131c84660",
+    "seed": 17,
+    "training_receipt_sha256": "c8d1bad984128e354493914d216a53388f8ed6cfcfdb84c2e998e8d6ea72ff6d"
+  },
+  "sidecars_verified": true,
+  "archive_sha256": "beb29a8e715ab83eb8cda2a111523b753be0c6834bff821942855ae706c5599e",
+  "archive_ncsa": "/scratch/bjuv/ssingh40/mml_final_20261120/ego-diag-mixture17-failed-attempt1.tar.gz",
+  "error": "RuntimeContractError: candidate log mass 0.006611788851691669 invalid or total mass exceeds 1+tolerance",
+  "candidate_total_mass": 1.0066336949805545,
+  "interpretation": "The fixed candidate scoring consistency contract failed. Cause not established. No tolerance relaxation, per-row exclusion, candidate renormalization, or complete-pair score claimed. Primary400 uses separate generation scoring and remains complete.",
+  "action": "Preserve failure and partial items; no blind retry of a numerical contract failure. Remaining baseline has priority."
+}

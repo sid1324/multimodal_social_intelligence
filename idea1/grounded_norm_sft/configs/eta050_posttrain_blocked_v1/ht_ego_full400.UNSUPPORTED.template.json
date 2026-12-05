@@ -1,0 +1,83 @@
+{
+  "_template": "BLOCKED UNSUPPORTED HYBRID EGO DRAFT. Source0ad25 baseline ego_eval gates acceptB0/B1 only; run loads adapter onlywhen armB1. Must add truthful hybrid-aware verification and armrouting; never relabelH asB1 or allowbasefallback. Preserve frozen400cohort/media,256generationcap, nativeprompts and pairedA5.1controls. NoGPUauthority or productionreadiness implied.",
+  "arm": "H-T",
+  "authorization": {
+    "after_job": null,
+    "approval_path": null,
+    "approval_sha256": null,
+    "reservation_id": null,
+    "source_manifest_sha256": "ba2db78fe6653e480b2c7e32b84af53bef7731ff52455f22bb4fbadd12bac2e8",
+    "source_snapshot_sha256": "0ad25cc3011ca6e759c5a1febd5c6d58932dba090dba27868d07c51464c5cbef"
+  },
+  "ego": {
+    "adapter_dir": null,
+    "cohort": "full400",
+    "first_item_reserve_minutes": 8,
+    "ids_manifest_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/egonormia_eval_ids_v1.json",
+    "ids_manifest_sha256": "51d2b3b34712b5e04f423b3bf01373c4b2b4bf7b8add3776db7a693792c9a079",
+    "max_prompt_tokens": 2048,
+    "sheet_manifest_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/media_decode/full400_v1/ego-sheets-full400-44a7b0eff98e8f6d.jsonl",
+    "sheet_manifest_sha256": "b33d91fdcae8d7e2463edcbeae92f34fbb514c6c7be98f583131f31391460cb3",
+    "source_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/data/raw/egonormia/final_data-09d8a7c53f06ed582236722ba8496c6a504cd1ab.json",
+    "source_sha256": "0f19bc41374bf13b359a55fb65b4ba3e5db5a217c31727bc9ff5b1fa6d32e225"
+  },
+  "job": {
+    "account": "cis260338p",
+    "gres": "gpu:h100-80:1",
+    "partition": "GPU-shared",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "stop_margin_minutes": 10,
+    "time_limit_minutes": null
+  },
+  "paths": {
+    "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/0ad25cc3011ca6e759c5a1febd5c6d58932dba090dba27868d07c51464c5cbef",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/ego_eval/eta050_ht_seed17",
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python"
+  },
+  "phase": "ego_eval",
+  "queue_policy": "held_afterok_root_release",
+  "required_before_launch": {
+    "actual_training_selection_receipt": null,
+    "actual_verified_hybrid_export_report": null,
+    "hybrid_ego_implementation_and_identity_contract": null,
+    "root_budget_reservation_and_fixed_scoring_seals": null,
+    "same_fixed_primary400_and_A5_1_controls_or_disclosed_unrun_controls": null
+  },
+  "rights_attestation": {
+    "attested_at": "2026-10-22T20:05:03+00:00",
+    "attested_by": "Siddharth Singh",
+    "datasets": [
+      "normlens",
+      "normbank",
+      "egonormia"
+    ],
+    "statement": "User attests all data-use permissions are complete; recorded from existing authorization, not independently certified; see provenance/DATA_USE_ATTESTATION.md. Timestamp records the persistent prior attestation now, not the precise original utterance time."
+  },
+  "schema": "gn_baseline_launch_v1",
+  "seal_a": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_EGO_TRANSFER_ADDENDUM_20261023.txt",
+    "sha256": "69149611760b02d3e3b9cb857b6d0711b0d17fd78e22ad3829e970147b0e400f"
+  },
+  "seal_b": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/eta050_sealb_assembly_v1/seal_b_ht.json",
+    "sha256": "c25092922b8a9fee6d7a795d412d804fb1e3577ed18a5a489630e3de0586bdcc"
+  },
+  "seed": 17,
+  "training_amendment": {
+    "diagnostic": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_potency/prospective_eta050_active_parity_v1/diagnostic-prospective-potency-eta050-active-parity-v1.json",
+      "sha256": "f73b0eb924302cef9e8d9964dbe6bde7508e612fb43c9d0ad69864b2bb3d7079"
+    },
+    "eta": 0.5,
+    "original_potency": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_potency/dev_fixed128_v1/potency-726fde9660d99235869dacc8cefaf3ca9e619619329d29d71e9ed39b491170d9.json",
+      "sha256": "89fa0ded30b37a7263b52532116e369444aa6346b93f117372d90cb1376a7b6e"
+    },
+    "protocol": "prospective-srer-training-eta050-v1",
+    "user_approval": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/USER_ETA050_AMENDMENT_APPROVAL_20261023.txt",
+      "sha256": "53cedd4cbc4f61e3f299d76473108c5d1203196ba54e26d96bfa61782da6e645"
+    }
+  }
+}

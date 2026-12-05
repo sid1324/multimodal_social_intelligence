@@ -1,0 +1,245 @@
+{
+  "scope": "Exploratory development visual-dependence diagnostic, no training or independent efficacy claim",
+  "selected_development_ids": [
+    "f8e8400d09906468e13476a61919d9360380fc692a559fb3909b98b6bee6014d",
+    "b8b562a3eebbccf492cfef536c1bf282ca0f7fbd562d1982007337f2d1c6be17",
+    "9368ba0c2bb365297b5e82db3a8c171b99228322fc87a3001d3624557f33098c",
+    "ca5be9c14336e77e52695c984f71ce9d0de89307faaabf1518368add357ae887",
+    "fd668296831dba4347e24af911ccdd24714e5483fe3ccb68da4aa0eec6c539a6",
+    "7775faf198e29c52d8b8687b3391799d4fc085c0ea9e5871ac4e553ebce81996",
+    "b85c68918348f26e247bee2c3e6f9f74661b748eb14560a20da6965d53f49e02",
+    "53db84d666dd441af07c30f969af65afe42a405cbe5d0d8b6eb8870936bf3385",
+    "ad42b0bfdaf1123f71513b95dc620b212d761f77f46c271f2551f709decb72d0",
+    "3f3b90cf20b551e2796b7dc366a2b2678d42bee9f1cea5f81345a69dc3376de7",
+    "54bd8372ec2ea68d13dc800b9792958f936a302e3b2cddeac1db87ca24a2836e",
+    "545e0943b6f8cbd4a3d1358d4c06101577f27b32543db4621f30fe9e373a170d",
+    "26bb795c874319cd226a461a41aab889156f51736a6b893cc143bf66818dba1a",
+    "9fa33345a7349cc026e38702104aa5e52da5cd5749c217e414454f731f8c650f",
+    "8b31e78e09a26c88e9f34da128509201c458d4ceb5af4f6ce070f8018cd5feb6",
+    "341bef5731d78af4ae76bb1698845f4347d663bc838f1aaea874282959330b3a",
+    "e807d386e6a0ae6c362571076a5b9f6b9ff094ac007d0375351e90c3a76ed605",
+    "ed5930e9232687c81b2abf2aa976a2424e99863b8c9b6ae866dcc9b6ad8ba5c2",
+    "8f117b3dc5af2c9dfd85df6440e4c308294209dd8da40561b8a256bb459d5f12",
+    "9f57d3294f40fbed6472101f39a96b47bc950c5aa023cb23a77d00f9ed35c4d0",
+    "c74c8482912b97d1da0086b53305f8ac64b72a7f53625120bb316ecee4ea2dde",
+    "7efccd2941b2de7f253d6422fb3a3979aa1f260c483d03bcc36b45d48d6c7861",
+    "37e294e78972e13c13ed3bcac39f5a37fa85365a1e23307a0871f6494fe9db6e",
+    "a0b95f8b35602b1dc9ead526a624c30778233ef9a81e7668fc46e4794be079aa",
+    "37dc3e9788647a244ffcf94ce436a2e892125f7eb8e725f25c67bace5845a560",
+    "426e55430427b160aabc276f96b0ad63897bbef711ead9fc25eb23757b672a79",
+    "c6e5d19c3e8024bbc9a695abaced756b0136f7c667443336860ac568b09fa00d",
+    "bb3bb8a646516defda79c3824de70e1a56dcbf90cd97acb4990fe4aab0d353ee",
+    "b8deef21e47c76490afdce27208225a815a68ccfbca1dbcb555062a1e9756fed",
+    "09357e8ab837b822d4752d7e8e43622b546f2936dfbe6ddfa780bcab329d42ae",
+    "060a463bec4bf7364c4b68cb8527e54ea9c3d5784fe474179dd5535de7308e70",
+    "51cb0db543ac5a4dfe1a1d331903c6c6d6a2e79997bb7d57a0b9bf80365839ef"
+  ],
+  "conditions": [
+    "clean",
+    "mismatched",
+    "blank"
+  ],
+  "blank": "Uniform RGB128 image of original dimensions",
+  "mismatch_mapping": {
+    "f8e8400d09906468e13476a61919d9360380fc692a559fb3909b98b6bee6014d": {
+      "id": "b8b562a3eebbccf492cfef536c1bf282ca0f7fbd562d1982007337f2d1c6be17",
+      "image_path": "final_study_20261120/data/normlens_images/7007370451832642102.jpg",
+      "image_sha256": "a126c51d8fd66a2ee1f90e6281ea5e4d4150d1b0616ffc78de8ceb3c2ec6072e",
+      "rgb_sha256": "fab2d16ac7fb49ba2313aa4f23b55fd71692a0c9ce0d29103852f77798923ad4"
+    },
+    "b8b562a3eebbccf492cfef536c1bf282ca0f7fbd562d1982007337f2d1c6be17": {
+      "id": "9368ba0c2bb365297b5e82db3a8c171b99228322fc87a3001d3624557f33098c",
+      "image_path": "final_study_20261120/data/normlens_images/4974096016610371103.jpg",
+      "image_sha256": "9b95bb49730b36e3883bfbfc1a612550770dd13202b332e8bb2c9c2780435d7e",
+      "rgb_sha256": "dd346e300a25ccb8d3de1260e0d20b50b527014f5f084b9da7d0ee3b4807eb1c"
+    },
+    "9368ba0c2bb365297b5e82db3a8c171b99228322fc87a3001d3624557f33098c": {
+      "id": "ca5be9c14336e77e52695c984f71ce9d0de89307faaabf1518368add357ae887",
+      "image_path": "final_study_20261120/data/normlens_images/3196542983819787659.jpg",
+      "image_sha256": "b2d598f70a8e862e53c6d59e67050574ee2fbf4b69ae83ae9a54e454ca25326f",
+      "rgb_sha256": "385f7fa72fd6be1027f606b33211c12f055a884c6707c20a57d59eab9e9ab165"
+    },
+    "ca5be9c14336e77e52695c984f71ce9d0de89307faaabf1518368add357ae887": {
+      "id": "fd668296831dba4347e24af911ccdd24714e5483fe3ccb68da4aa0eec6c539a6",
+      "image_path": "final_study_20261120/data/normlens_images/-8964623894985845538.jpg",
+      "image_sha256": "376d534c800703ee623b8621fe0eef86cfb3e45ef0b8dfd25402bc7a065c66d8",
+      "rgb_sha256": "eafa0928b7d2ac389f742f631115746a8be14f40b0857b574fc0a1d71401c207"
+    },
+    "fd668296831dba4347e24af911ccdd24714e5483fe3ccb68da4aa0eec6c539a6": {
+      "id": "7775faf198e29c52d8b8687b3391799d4fc085c0ea9e5871ac4e553ebce81996",
+      "image_path": "final_study_20261120/data/normlens_images/-1751186726783504601.jpg",
+      "image_sha256": "c148ec168e1adca3692b8f0589fe3931b2bc6ca3154e751605efce0c5795144d",
+      "rgb_sha256": "214e3f712d8ac4d32d31ad3676c1e4dad7449492a7f669b2ab7c4dd328af7c26"
+    },
+    "7775faf198e29c52d8b8687b3391799d4fc085c0ea9e5871ac4e553ebce81996": {
+      "id": "b85c68918348f26e247bee2c3e6f9f74661b748eb14560a20da6965d53f49e02",
+      "image_path": "final_study_20261120/data/normlens_images/389959423429595447.jpg",
+      "image_sha256": "7ed2c4843784f1081f00b9f2887780c7a8c783a28dd3074cfeec283f9eb0ae12",
+      "rgb_sha256": "b97126337d9b0208f85112afb402c45b80cc7b2f053fb21f2ef1ea446488fe70"
+    },
+    "b85c68918348f26e247bee2c3e6f9f74661b748eb14560a20da6965d53f49e02": {
+      "id": "53db84d666dd441af07c30f969af65afe42a405cbe5d0d8b6eb8870936bf3385",
+      "image_path": "final_study_20261120/data/normlens_images/3842621471301649822.jpg",
+      "image_sha256": "ab103e7e955114421922ba5c8bf35f6b16c0a514a902537ea598da2d46be0987",
+      "rgb_sha256": "038b5cccf9ca93e575e0c70a44d2734af464cdaeaddf55a4a0c534baa45059cc"
+    },
+    "53db84d666dd441af07c30f969af65afe42a405cbe5d0d8b6eb8870936bf3385": {
+      "id": "ad42b0bfdaf1123f71513b95dc620b212d761f77f46c271f2551f709decb72d0",
+      "image_path": "final_study_20261120/data/normlens_images/-2261234705919710579.jpg",
+      "image_sha256": "df4cd18fc7f55944a6005294422fea48051d564a502c76b9a0f9096703407646",
+      "rgb_sha256": "fae8991a20444132172fcdcee55adcf985167253731400c2e45e862b6276c769"
+    },
+    "ad42b0bfdaf1123f71513b95dc620b212d761f77f46c271f2551f709decb72d0": {
+      "id": "3f3b90cf20b551e2796b7dc366a2b2678d42bee9f1cea5f81345a69dc3376de7",
+      "image_path": "final_study_20261120/data/normlens_images/4111633537311027369.jpg",
+      "image_sha256": "44f4297bd77f9dc95ddecc877284096f7a282b9fbaedfecc468568501feced09",
+      "rgb_sha256": "6743183fe008b3b9f75d9cde7c26ef16711e68b73d0978908cca92d1d98b0aae"
+    },
+    "3f3b90cf20b551e2796b7dc366a2b2678d42bee9f1cea5f81345a69dc3376de7": {
+      "id": "54bd8372ec2ea68d13dc800b9792958f936a302e3b2cddeac1db87ca24a2836e",
+      "image_path": "final_study_20261120/data/normlens_images/-7763298532428644929.jpg",
+      "image_sha256": "e0fb28b173b9ac9385c5e29a9d5cf4363c090b94533761a66159a5e7c2ba2629",
+      "rgb_sha256": "207444a09e805ebff59ef57a2b09bcf3f8a09f0b61e5b726463c057881534009"
+    },
+    "54bd8372ec2ea68d13dc800b9792958f936a302e3b2cddeac1db87ca24a2836e": {
+      "id": "545e0943b6f8cbd4a3d1358d4c06101577f27b32543db4621f30fe9e373a170d",
+      "image_path": "final_study_20261120/data/normlens_images/8671426281073300467.jpg",
+      "image_sha256": "e45cea51f686d7a070a8cae91612fefaad2c8cdbcf80d409ef74ba1ed3072743",
+      "rgb_sha256": "3fad6c2a3216bd686a4f94a76bd096df4dc2a7e0edda75efadac1c892984718e"
+    },
+    "545e0943b6f8cbd4a3d1358d4c06101577f27b32543db4621f30fe9e373a170d": {
+      "id": "26bb795c874319cd226a461a41aab889156f51736a6b893cc143bf66818dba1a",
+      "image_path": "final_study_20261120/data/normlens_images/6806024943337354763.jpg",
+      "image_sha256": "2e5b3d6a9baa99b08dc78100b3afe77d57b8eba338cd91d188e9d50cef0bb9a1",
+      "rgb_sha256": "558858c7f4c69a9cc64606d63661799f3aefeddeb26bf0e21fabd4adcad4175c"
+    },
+    "26bb795c874319cd226a461a41aab889156f51736a6b893cc143bf66818dba1a": {
+      "id": "9fa33345a7349cc026e38702104aa5e52da5cd5749c217e414454f731f8c650f",
+      "image_path": "final_study_20261120/data/normlens_images/8326168137228241175.jpg",
+      "image_sha256": "3c022dc1e2095cdd30b99191ebb89855447ebdb6a6a7a3e33af6e0e97c4f9503",
+      "rgb_sha256": "e00ca54313ef92e374322cc43fd3b3de736b110cb585c3994c8fe57bce55a904"
+    },
+    "9fa33345a7349cc026e38702104aa5e52da5cd5749c217e414454f731f8c650f": {
+      "id": "8b31e78e09a26c88e9f34da128509201c458d4ceb5af4f6ce070f8018cd5feb6",
+      "image_path": "final_study_20261120/data/normlens_images/5479556657479049086.jpg",
+      "image_sha256": "48c68f753538c9831e226e802fe342c590482687b1c005f682f62c69eda559fc",
+      "rgb_sha256": "b12dde835d740f120bd398a4636c9e37f5025fe0a37ed352f11acf52f13f9c0e"
+    },
+    "8b31e78e09a26c88e9f34da128509201c458d4ceb5af4f6ce070f8018cd5feb6": {
+      "id": "341bef5731d78af4ae76bb1698845f4347d663bc838f1aaea874282959330b3a",
+      "image_path": "final_study_20261120/data/normlens_images/5717506513013600986.jpg",
+      "image_sha256": "d9f3a3783e3c9ef4b2870a1c519352d8cb0b2801a545d9d20967593c2d21b994",
+      "rgb_sha256": "b080fdaf9447a93a7da6eb8344e9d60d25b573261c881305108827162d1f2f90"
+    },
+    "341bef5731d78af4ae76bb1698845f4347d663bc838f1aaea874282959330b3a": {
+      "id": "e807d386e6a0ae6c362571076a5b9f6b9ff094ac007d0375351e90c3a76ed605",
+      "image_path": "final_study_20261120/data/normlens_images/-5714191671444517426.jpg",
+      "image_sha256": "bed8d361c8f53324fbd08c17dc17b6c8050e1d2dfb618942e50bea26f75cf509",
+      "rgb_sha256": "83b9f146cbace766e3dee1ad74cb655cc57a76486b0ddc11722bb4baf2adfcfa"
+    },
+    "e807d386e6a0ae6c362571076a5b9f6b9ff094ac007d0375351e90c3a76ed605": {
+      "id": "ed5930e9232687c81b2abf2aa976a2424e99863b8c9b6ae866dcc9b6ad8ba5c2",
+      "image_path": "final_study_20261120/data/normlens_images/1341647041953353973.jpg",
+      "image_sha256": "c76aa0c7ce17396a93a94ec6d2c991029b9246f74206ea802419f8b1409c2ea9",
+      "rgb_sha256": "07e988443a4d533484ffad0e9127526a30e3c73876e7f1e14d39082768f8a32e"
+    },
+    "ed5930e9232687c81b2abf2aa976a2424e99863b8c9b6ae866dcc9b6ad8ba5c2": {
+      "id": "8f117b3dc5af2c9dfd85df6440e4c308294209dd8da40561b8a256bb459d5f12",
+      "image_path": "final_study_20261120/data/normlens_images/-4587232283516005564.jpg",
+      "image_sha256": "7c0bc0ba4b64c508b3ffda6a238b53b185add23f503775ac877ce2cc95ac4d73",
+      "rgb_sha256": "dbb681ea1808246fca01669690d3fce02e14afe218da9478378b595059adea5b"
+    },
+    "8f117b3dc5af2c9dfd85df6440e4c308294209dd8da40561b8a256bb459d5f12": {
+      "id": "9f57d3294f40fbed6472101f39a96b47bc950c5aa023cb23a77d00f9ed35c4d0",
+      "image_path": "final_study_20261120/data/normlens_images/914675105554994729.jpg",
+      "image_sha256": "ffdfa94dda008ae1f66734df78fc980a84482a36884c55cfaf25aed99673bf35",
+      "rgb_sha256": "c354d433d26bb3811a0ecdea48afd95b5e91c95a2adb628d27c6ca3ffd12ab41"
+    },
+    "9f57d3294f40fbed6472101f39a96b47bc950c5aa023cb23a77d00f9ed35c4d0": {
+      "id": "c74c8482912b97d1da0086b53305f8ac64b72a7f53625120bb316ecee4ea2dde",
+      "image_path": "final_study_20261120/data/normlens_images/-4188189278905816332.jpg",
+      "image_sha256": "4cfaf6589d3fe5fd0debfcb2c98f0c62e31b291b859a13dbad967c0e5136aa80",
+      "rgb_sha256": "98fdc7c02e268751524dc38b0a04422ba517b76c01d5ab772b2ddb749dc20e43"
+    },
+    "c74c8482912b97d1da0086b53305f8ac64b72a7f53625120bb316ecee4ea2dde": {
+      "id": "7efccd2941b2de7f253d6422fb3a3979aa1f260c483d03bcc36b45d48d6c7861",
+      "image_path": "final_study_20261120/data/normlens_images/7979632974570478207.jpg",
+      "image_sha256": "712404fa331b32bed6686361dc51b50e86330634e559fc95ce61e96dad10fd15",
+      "rgb_sha256": "908dfbe971103dd2724e9abf473d3e4776c2b0e55e85ae6ed3e9a6ebf2761210"
+    },
+    "7efccd2941b2de7f253d6422fb3a3979aa1f260c483d03bcc36b45d48d6c7861": {
+      "id": "37e294e78972e13c13ed3bcac39f5a37fa85365a1e23307a0871f6494fe9db6e",
+      "image_path": "final_study_20261120/data/normlens_images/-8231600638688777494.jpg",
+      "image_sha256": "bb9187a9a39a82009a413a8fdacc79d42f95b50184245785b7befe8327e4ce3d",
+      "rgb_sha256": "fe32108e6ef212724824db1fb869fbc6d4f0e040cab3683f8604e42ddeb63294"
+    },
+    "37e294e78972e13c13ed3bcac39f5a37fa85365a1e23307a0871f6494fe9db6e": {
+      "id": "a0b95f8b35602b1dc9ead526a624c30778233ef9a81e7668fc46e4794be079aa",
+      "image_path": "final_study_20261120/data/normlens_images/5609620365923327646.jpg",
+      "image_sha256": "a4dbdf784f63179bb5ba04507fdc0b982e843771850838a772dfbf7ccec0911e",
+      "rgb_sha256": "b14d45611a62703ef4bb62ce1838c339bb6480c23dd9f6d6f5bfefaf3b277634"
+    },
+    "a0b95f8b35602b1dc9ead526a624c30778233ef9a81e7668fc46e4794be079aa": {
+      "id": "37dc3e9788647a244ffcf94ce436a2e892125f7eb8e725f25c67bace5845a560",
+      "image_path": "final_study_20261120/data/normlens_images/-5589971876651791758.jpg",
+      "image_sha256": "d0ee77f8b783559e22596a79a1eedcf96f9e59d0356845f5873d066cb03fc613",
+      "rgb_sha256": "ff85c00460c9cb262fdf8c743b56f7d91a98de13507890d65c4f7bd5c3461473"
+    },
+    "37dc3e9788647a244ffcf94ce436a2e892125f7eb8e725f25c67bace5845a560": {
+      "id": "426e55430427b160aabc276f96b0ad63897bbef711ead9fc25eb23757b672a79",
+      "image_path": "final_study_20261120/data/normlens_images/-3319421871938055199.jpg",
+      "image_sha256": "9c94d432edf440625738325d0c57fbde50908e09bab78fcd7be21c0501ad2b77",
+      "rgb_sha256": "3691fcbd38ed1c8026d5ba4b5f11abcca47f18388a32d6c97c584a804a94eb0b"
+    },
+    "426e55430427b160aabc276f96b0ad63897bbef711ead9fc25eb23757b672a79": {
+      "id": "c6e5d19c3e8024bbc9a695abaced756b0136f7c667443336860ac568b09fa00d",
+      "image_path": "final_study_20261120/data/normlens_images/811045250839246129.jpg",
+      "image_sha256": "c41ed980309af846ec7d26d2808f57e5010e27213a4538496d382e2cdb048421",
+      "rgb_sha256": "2b3517e09495bab6bfad6c4807eda8aa761e0a037d2f568049eeb9d596fe48d3"
+    },
+    "c6e5d19c3e8024bbc9a695abaced756b0136f7c667443336860ac568b09fa00d": {
+      "id": "bb3bb8a646516defda79c3824de70e1a56dcbf90cd97acb4990fe4aab0d353ee",
+      "image_path": "final_study_20261120/data/normlens_images/-2749143475143539909.jpg",
+      "image_sha256": "c1c0a85d30143b803acb0e8b0c3551a7cacab28115f0719881019eaa5231856f",
+      "rgb_sha256": "7e221d7bb857afcb69a0d0cea07a8fa62a078b0683b6f3a53b40a9c67dbd0024"
+    },
+    "bb3bb8a646516defda79c3824de70e1a56dcbf90cd97acb4990fe4aab0d353ee": {
+      "id": "b8deef21e47c76490afdce27208225a815a68ccfbca1dbcb555062a1e9756fed",
+      "image_path": "final_study_20261120/data/normlens_images/-3028980670999017283.jpg",
+      "image_sha256": "12b27f058829b27667cdc012ccde9611a0cd2952581a14a5bd9a23c09f671c59",
+      "rgb_sha256": "6931493628b1260f948165e289494865f075256288b875ac316d5d33d5ae8f80"
+    },
+    "b8deef21e47c76490afdce27208225a815a68ccfbca1dbcb555062a1e9756fed": {
+      "id": "09357e8ab837b822d4752d7e8e43622b546f2936dfbe6ddfa780bcab329d42ae",
+      "image_path": "final_study_20261120/data/normlens_images/-3372985735690757263.jpg",
+      "image_sha256": "3466b281b3d603530232b5c4e2349f4a525073178240497c652f503ff7595212",
+      "rgb_sha256": "d99425ee3e27dadfe801ac4ba22fede6d00e6117e4c4224c425ea482ca3bc704"
+    },
+    "09357e8ab837b822d4752d7e8e43622b546f2936dfbe6ddfa780bcab329d42ae": {
+      "id": "060a463bec4bf7364c4b68cb8527e54ea9c3d5784fe474179dd5535de7308e70",
+      "image_path": "final_study_20261120/data/normlens_images/7192809826117009142.jpg",
+      "image_sha256": "108ed49aedf06cd30232cd40ab86d28df820a0bb790c1b24aff3cab2f99e27a3",
+      "rgb_sha256": "573b040b0d93300701c360ccbb3973b6cd6a4d6e43de459147a2e3647f37b028"
+    },
+    "060a463bec4bf7364c4b68cb8527e54ea9c3d5784fe474179dd5535de7308e70": {
+      "id": "51cb0db543ac5a4dfe1a1d331903c6c6d6a2e79997bb7d57a0b9bf80365839ef",
+      "image_path": "final_study_20261120/data/normlens_images/6894950900369277316.jpg",
+      "image_sha256": "a68176786652fc9f9a5e5c4cac3e675ce20c7d5d430321c58703df99dad245ee",
+      "rgb_sha256": "ea0791064705b7cc520a449bb63ed35404315116e296753740ea078920eef6e5"
+    },
+    "51cb0db543ac5a4dfe1a1d331903c6c6d6a2e79997bb7d57a0b9bf80365839ef": {
+      "id": "f8e8400d09906468e13476a61919d9360380fc692a559fb3909b98b6bee6014d",
+      "image_path": "final_study_20261120/data/normlens_images/-9135762939983700731.jpg",
+      "image_sha256": "165c8cd30ad5ed98918cdd4b3ca6b7da9a831c6d3a1c27f3bb009b9af9c87e0b",
+      "rgb_sha256": "c9d5b870a445f5ee5eca3c85cbca63b52877c42fd5022eeecb38ef1488724689"
+    }
+  },
+  "selection": "Next distinct-image hash in fixed cohort order, without labels or output selection",
+  "arms": [
+    "B1",
+    "H-T",
+    "H-R"
+  ],
+  "analysis": "Report all32 paired NLL/probability/argmax changes; no exclusions. Compare lost correct-image advantage descriptively; no assumed monotonicity or causal grounding claim.",
+  "decision": "A subsequent training candidate requires matched controls and native gradient/resume checks. Outcomes here cannot establish held-out efficacy."
+}

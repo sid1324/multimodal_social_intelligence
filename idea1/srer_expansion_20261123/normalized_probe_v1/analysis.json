@@ -1,0 +1,234 @@
+{
+  "scope": "Exploratory development-only descriptive diagnostics, all32 retained; not revised training efficacy or confirmatory inference",
+  "archive_sha256": "95e82f2188404a78e42f365ca061dbae053ecfb3cb7ec8d7f38c795192e948e3",
+  "arms": {
+    "B1": {
+      "FA": {
+        "n": 32,
+        "matched": 32,
+        "unmatched": [],
+        "means_perturbed_minus_clean": {
+          "targeted": {
+            "nll_delta": 0.0038969852224302777,
+            "p_impossible_delta": -0.002340617913432652,
+            "wrong_recall_delta": 0
+          },
+          "original_random": {
+            "nll_delta": 0.0005336137915340558,
+            "p_impossible_delta": -0.0012827881546400022,
+            "wrong_recall_delta": 0
+          },
+          "normalized_targeted": {
+            "nll_delta": 0.0023163605617204062,
+            "p_impossible_delta": -0.001388542976201279,
+            "wrong_recall_delta": 0
+          },
+          "normalized_random": {
+            "nll_delta": 0.0005336137915340558,
+            "p_impossible_delta": -0.0012827881546400022,
+            "wrong_recall_delta": 0
+          }
+        },
+        "normalized_target_minus_random": {
+          "nll_delta": 0.0017827467701863504,
+          "p_impossible_delta": -0.00010575482156127691,
+          "wrong_recall_delta": 0
+        },
+        "interpretation": "Matching achieved; development response is not held-out efficacy"
+      },
+      "D": {
+        "n": 32,
+        "matched": 31,
+        "unmatched": [
+          {
+            "id": "c6e5d19c3e8024bbc9a695abaced756b0136f7c667443336860ac568b09fa00d",
+            "errors": [
+              0.27481465697234436,
+              0.0
+            ]
+          }
+        ],
+        "means_perturbed_minus_clean": {
+          "targeted": {
+            "nll_delta": 0.00764331566557909,
+            "p_impossible_delta": 0.0013429983300738968,
+            "wrong_recall_delta": 0
+          },
+          "original_random": {
+            "nll_delta": -0.003847817754528176,
+            "p_impossible_delta": -0.0002689858556550462,
+            "wrong_recall_delta": 0
+          },
+          "normalized_targeted": {
+            "nll_delta": 0.0015250212726338475,
+            "p_impossible_delta": -0.0003564269754861016,
+            "wrong_recall_delta": 0
+          },
+          "normalized_random": {
+            "nll_delta": -0.0036829378611097745,
+            "p_impossible_delta": -0.0005206802488828544,
+            "wrong_recall_delta": 0
+          }
+        },
+        "normalized_target_minus_random": {
+          "nll_delta": 0.005207959133743622,
+          "p_impossible_delta": 0.00016425327339675277,
+          "wrong_recall_delta": 0
+        },
+        "interpretation": "Descriptive only; Delta matching incomplete"
+      }
+    },
+    "H-T": {
+      "FA": {
+        "n": 32,
+        "matched": 32,
+        "unmatched": [],
+        "means_perturbed_minus_clean": {
+          "targeted": {
+            "nll_delta": -0.003633718184816337,
+            "p_impossible_delta": -0.002712719844566891,
+            "wrong_recall_delta": 0
+          },
+          "original_random": {
+            "nll_delta": -0.0004228564968798247,
+            "p_impossible_delta": -0.001478699250583304,
+            "wrong_recall_delta": 0
+          },
+          "normalized_targeted": {
+            "nll_delta": 0.001445984229212629,
+            "p_impossible_delta": -0.0007782798275002278,
+            "wrong_recall_delta": 0
+          },
+          "normalized_random": {
+            "nll_delta": -0.0004228564968798247,
+            "p_impossible_delta": -0.001478699250583304,
+            "wrong_recall_delta": 0
+          }
+        },
+        "normalized_target_minus_random": {
+          "nll_delta": 0.0018688407260924536,
+          "p_impossible_delta": 0.0007004194230830763,
+          "wrong_recall_delta": 0
+        },
+        "interpretation": "Matching achieved; development response is not held-out efficacy"
+      },
+      "D": {
+        "n": 32,
+        "matched": 31,
+        "unmatched": [
+          {
+            "id": "c6e5d19c3e8024bbc9a695abaced756b0136f7c667443336860ac568b09fa00d",
+            "errors": [
+              0.3889736339434941,
+              0.0
+            ]
+          }
+        ],
+        "means_perturbed_minus_clean": {
+          "targeted": {
+            "nll_delta": 0.004659098666161297,
+            "p_impossible_delta": 0.0008673847532918444,
+            "wrong_recall_delta": 0
+          },
+          "original_random": {
+            "nll_delta": 0.0018483437597751617,
+            "p_impossible_delta": 0.0005967267370579066,
+            "wrong_recall_delta": 0
+          },
+          "normalized_targeted": {
+            "nll_delta": 0.003005419493032003,
+            "p_impossible_delta": 0.0004403370403451845,
+            "wrong_recall_delta": 0
+          },
+          "normalized_random": {
+            "nll_delta": 0.0031462213955819607,
+            "p_impossible_delta": 0.000335191974954796,
+            "wrong_recall_delta": 0
+          }
+        },
+        "normalized_target_minus_random": {
+          "nll_delta": -0.0001408019025499578,
+          "p_impossible_delta": 0.00010514506539038848,
+          "wrong_recall_delta": 0
+        },
+        "interpretation": "Descriptive only; Delta matching incomplete"
+      }
+    },
+    "H-R": {
+      "FA": {
+        "n": 32,
+        "matched": 32,
+        "unmatched": [],
+        "means_perturbed_minus_clean": {
+          "targeted": {
+            "nll_delta": 0.008448738034348924,
+            "p_impossible_delta": -0.00198514277326467,
+            "wrong_recall_delta": 0
+          },
+          "original_random": {
+            "nll_delta": 0.008930331742158158,
+            "p_impossible_delta": 0.00010765985098259989,
+            "wrong_recall_delta": 0
+          },
+          "normalized_targeted": {
+            "nll_delta": 0.008211386483162646,
+            "p_impossible_delta": -0.0007296899293578463,
+            "wrong_recall_delta": 0
+          },
+          "normalized_random": {
+            "nll_delta": 0.008930331742158158,
+            "p_impossible_delta": 0.00010765985098259989,
+            "wrong_recall_delta": 0
+          }
+        },
+        "normalized_target_minus_random": {
+          "nll_delta": -0.0007189452589955111,
+          "p_impossible_delta": -0.0008373497803404462,
+          "wrong_recall_delta": 0
+        },
+        "interpretation": "Matching achieved; development response is not held-out efficacy"
+      },
+      "D": {
+        "n": 32,
+        "matched": 31,
+        "unmatched": [
+          {
+            "id": "c6e5d19c3e8024bbc9a695abaced756b0136f7c667443336860ac568b09fa00d",
+            "errors": [
+              0.24738633930728954,
+              0.0
+            ]
+          }
+        ],
+        "means_perturbed_minus_clean": {
+          "targeted": {
+            "nll_delta": 0.0005725583527237225,
+            "p_impossible_delta": 0.0010808176139107672,
+            "wrong_recall_delta": 0
+          },
+          "original_random": {
+            "nll_delta": 0.004370577718752128,
+            "p_impossible_delta": 0.0009382338557770709,
+            "wrong_recall_delta": 0
+          },
+          "normalized_targeted": {
+            "nll_delta": 0.006048914056736982,
+            "p_impossible_delta": 0.0019243728947913041,
+            "wrong_recall_delta": 0
+          },
+          "normalized_random": {
+            "nll_delta": 0.004830507996181649,
+            "p_impossible_delta": 0.000926539376450819,
+            "wrong_recall_delta": 0
+          }
+        },
+        "normalized_target_minus_random": {
+          "nll_delta": 0.0012184060605553333,
+          "p_impossible_delta": 0.0009978335183404852,
+          "wrong_recall_delta": 0
+        },
+        "interpretation": "Descriptive only; Delta matching incomplete"
+      }
+    }
+  }
+}

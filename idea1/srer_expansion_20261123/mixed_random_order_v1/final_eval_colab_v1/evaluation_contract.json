@@ -1,0 +1,38 @@
+{
+  "arms": [
+    "baseline",
+    "random"
+  ],
+  "seed": 17,
+  "training_updates": 750,
+  "primary_items": 918,
+  "source_groups": 711,
+  "cohort": "exposed replication ScreenB518 plus original400",
+  "permutations": 5,
+  "joint_matrix": [
+    5,
+    5
+  ],
+  "aggregation": "restore canonical axes; average joint probabilities; argmax canonical tie break",
+  "completion_score": "mean log probability of digit plus native assistant-turn terminator",
+  "native_score_tolerance": 0.001,
+  "no_new_Modal_GPU": true,
+  "Modal_cap_usd": 90,
+  "full_run_requires_measured_admission": true,
+  "profile_items": "previously frozen two cases, no gold used",
+  "vllm_acceptance_requires": [
+    "exact adapter tensor coverage",
+    "FP32 adapters/BF16 base",
+    "prompt token identity",
+    "pixel and grid identity",
+    "native score parity",
+    "batch parity",
+    "measured runtime"
+  ],
+  "secondary_endpoints_remain_pending": [
+    "native1024 generation joint accuracy",
+    "NormLens NLL",
+    "VideoNorms NLL",
+    "position bias"
+  ]
+}

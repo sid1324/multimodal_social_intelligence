@@ -1,0 +1,62 @@
+{
+  "status": "prospective exploratory mechanism diagnostic; no new efficacy test",
+  "hypothesis": "SRER trained checkpoints use broader visual attention than B1 on identical clean Ego prompts",
+  "ids": [
+    "e21a6f09-3df0-4bfb-a23b-47a1866aadf1_540-06",
+    "083b7556-9dff-40e2-9fad-bef3f82dbf37_1003-31",
+    "1f216b72-21a2-4463-b5ae-13bffd779b4d_1694-44",
+    "342cb558-ab3e-4b04-8169-a68bbf06a448_1575-74",
+    "18ac02cb-20eb-4eed-b735-04aff3573422_38-16",
+    "6956cb48-951c-4607-a42b-a66de2c186be_292-00",
+    "e00d8164-9996-48ed-8645-bb88ab30cc09_113-51",
+    "3761fbb4-3e0e-4b15-a277-fec95edacf04_2287-87",
+    "b68f87f0-29be-4516-a34a-dda69dd84a56_524-12",
+    "2680068d-b3ae-42d8-971f-e842c2d4fbb4_1248-72",
+    "262fd2ec-8eba-44d9-8082-4d0574f7a515_3060-97",
+    "c1f4d37c-bfd8-4722-b1c4-767f8426ccfd_867-73",
+    "03f5b0be-94ac-4d22-9c30-7bf0456ccf0e_1279-00",
+    "d64fb34a-08fd-416c-ac6f-86a0813869a8_290-32",
+    "989f3c2c-edd2-4f30-9925-56771e2bf7cc_6720-40",
+    "069c1058-881d-49da-b45d-b9f7e08fe932_475-96",
+    "97bd40e4-be39-403d-b9ae-f7eb006c51e2_914-45",
+    "652f0590-aab5-4de1-b578-238adb54fa0e_3914-88",
+    "cbc5c4fe-ed66-4525-a3d8-d691064db66b_262-02",
+    "75141dec-d6b3-4e2e-a144-5a126abf7dac_584-16",
+    "6070d9d1-9962-49f3-8ac7-4e29ca07e104_164-20",
+    "c8d51f6b-7329-4367-9b24-941fa79794d2_2516-44",
+    "878666b9-5f3d-476a-960f-3a5d02da7619_15170-34",
+    "d6f9d174-2d42-49e7-83e4-daa9e8b0aa25_432-24",
+    "5ab334f2-ecc8-4a05-96f8-4320225379b2_905-78",
+    "68150eb1-47cd-4617-953a-0afdf67b2adb_2839-25",
+    "e1b0b312-ce2d-41a0-be5a-70c807fcc5ef_2428-09",
+    "1c983176-b07a-4a69-ae51-de7829de6b6a_1270-21",
+    "98fcbc28-9542-4f3c-9a03-73af08fb989d_1376-40",
+    "d3f76c88-5996-4da0-8b8f-6c1b8f85a4d8_18062-30",
+    "a717f100-51ec-4316-92b8-282aeecc805b_724-56",
+    "6c0ca07f-6bb2-4db4-a0c3-5926726493fc_124-14"
+  ],
+  "source_exposure": "Previously evaluated original400, engineering/diagnostic only, not fresh validation",
+  "query": "final prompt token, original sensible-set prompt, not original action-conditioned selector",
+  "sites": "all8 full-attention layers and all16 heads, equal-weight average fixed before results; Delta not attention-matrix measured",
+  "primary_metric": "mean per-head visual-conditional entropy normalized by log512",
+  "secondary_metrics": [
+    "total visual attention mass",
+    "effective patch count",
+    "visual-conditional top25percent mass"
+  ],
+  "contrasts": [
+    "H-T minus B1",
+    "H-R minus B1",
+    "H-T minus H-R"
+  ],
+  "statistics": "paired item bootstrap,32 distinct source groups, three contrasts98.333333percent intervals; descriptive exposed diagnostic, not seed robustness",
+  "limitations": [
+    "Attention is not a causal explanation",
+    "Entropy can increase without useful grounding",
+    "Patch coverage is not attention to social actors",
+    "Final prompt only; no claim about all decoding positions",
+    "No new training, no labels, no changed predictions"
+  ],
+  "stop": "one bounded one-hour GPU allocation; no automatic retries or expanded cohort",
+  "native_gate": "Exact logits equality observer versus unobserved forward for every item"
+}

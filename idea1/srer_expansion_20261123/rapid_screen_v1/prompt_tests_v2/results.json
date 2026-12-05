@@ -1,0 +1,52 @@
+{
+  "scope": "32-case exposed Screen-A exploratory diagnostic; no confirmation or modification to full-B recipe",
+  "n": 32,
+  "results": {
+    "clean_sequential": {
+      "joint_accuracy": 0.21875,
+      "correct_count": 7,
+      "action_accuracy": 0.21875
+    },
+    "clean_joint": {
+      "joint_accuracy": 0.21875,
+      "correct_count": 7,
+      "action_accuracy": 0.21875
+    },
+    "describe_sequential": {
+      "joint_accuracy": 0.1875,
+      "correct_count": 6,
+      "action_accuracy": 0.1875,
+      "delta_vs_clean_same_selection": -0.03125,
+      "rescues": 0,
+      "regressions": 1
+    },
+    "describe_joint": {
+      "joint_accuracy": 0.21875,
+      "correct_count": 7,
+      "action_accuracy": 0.21875,
+      "delta_vs_clean_same_selection": 0.0,
+      "rescues": 0,
+      "regressions": 0
+    },
+    "retrieve_sequential": {
+      "joint_accuracy": 0.3125,
+      "correct_count": 10,
+      "action_accuracy": 0.3125,
+      "delta_vs_clean_same_selection": 0.09375,
+      "rescues": 4,
+      "regressions": 1
+    },
+    "retrieve_joint": {
+      "joint_accuracy": 0.3125,
+      "correct_count": 10,
+      "action_accuracy": 0.3125,
+      "delta_vs_clean_same_selection": 0.09375,
+      "rescues": 4,
+      "regressions": 1
+    }
+  },
+  "description_cap_hits": 18,
+  "description_empty": 0,
+  "retrieval": "BM25 training-only NormBank, not embedding retrieval/NormThinker reproduction",
+  "freeze_sha256": "aa6bb3da2b5b99a43e240cd41b62f79518a8ba805cb3955e7002a5f2cb8a08dc"
+}

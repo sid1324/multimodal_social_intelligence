@@ -1,0 +1,56 @@
+{
+  "_template": "ROOT RESERVATION REQUIRED. Clean B1 registered paper seed29, three epochs under prospective matched-seed SealA extension; original seed17 seal preserved. Existing100GPUh aggregate approval;2h4SU per-attempt planning cap from completed seed17 runtime plus contingency. Accepted immutable18280 source, independent output directory, reservation null. All normal gates and cumulative ledger remain mandatory. No result/export/evaluation implied.",
+  "schema": "gn_baseline_launch_v1",
+  "phase": "b1_train",
+  "arm": "B1",
+  "seed": 29,
+  "authorization": {
+    "approval_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/approvals/compute_approval_aggregate_100gpuh_20261023.json",
+    "approval_sha256": "092ff07d0348d1e30c2d467f4e187be766ce5e77c498ea3f9cba1481568b9994",
+    "reservation_id": null,
+    "source_snapshot_sha256": "18280c21472e87585bafca694b1c8fdfaeeaf81a96ed2c3359ebfa34aa29dbb3",
+    "source_manifest_sha256": "c8cd5260fc2f4af6ce6b77adad0fdd48aa97662a952ec75fcfc9916eb3f90776"
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 120,
+    "stop_margin_minutes": 5,
+    "dev_reserve_minutes": 30
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/b1_train/seed29_e3_v1",
+    "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/18280c21472e87585bafca694b1c8fdfaeeaf81a96ed2c3359ebfa34aa29dbb3"
+  },
+  "rights_attestation": {
+    "attested_by": "Siddharth Singh",
+    "attested_at": "2026-10-22T20:05:03+00:00",
+    "datasets": [
+      "normlens",
+      "normbank",
+      "egonormia"
+    ],
+    "statement": "User attests all data-use permissions are complete; recorded from existing authorization, not independently certified; see provenance/DATA_USE_ATTESTATION.md. Timestamp records the persistent prior attestation now, not the precise original utterance time."
+  },
+  "seal_a": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_MATCHED_SEEDS_EXTENSION_20261024.txt",
+    "sha256": "dfd429a8e7e6073d5c66af650ead4cce82aeecf11ffc41acdb7bef02db12e562"
+  },
+  "data": {
+    "normlens_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/normlens_post_ego_overlap_v1/normlens_examples_post_ego_overlap.jsonl",
+    "normlens_manifest_sha256": "2be762f619bd39d1bbf634c9946035511f0b1f1cf0f5f03df157f53ef970063f",
+    "normlens_image_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/data/raw/normlens/image",
+    "normbank_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/prepare_normbank_v1/normbank_examples.jsonl",
+    "normbank_manifest_sha256": "378e740a578988359f964e65233b4de86f5d45bd523523982a058a265bd1b1e0"
+  },
+  "horizon": {
+    "epochs": 3,
+    "committed_at": "2026-10-24T23:44:02.572309+00:00",
+    "basis": "Prospective matched seed29 extension binds immutable parent protocol and unchanged final manifests/pins/scoring. Three epochs,261updates; same optimizer, noEOS supervision and epoch-boundary devNLL/earlier-tie checkpoint rule. Completed seed17 training2780scheduler seconds;1.25*2780=3475seconds with remaining startup/IO margin fits2h4SU planning cap. Existing100GPUh cumulative actual-plus-open reservations govern; root reserves before submission. No test-tuned selection or altered design."
+  },
+  "checkpoint_policy": "epoch_boundary_dev_cond_nll_ties_earlier"
+}

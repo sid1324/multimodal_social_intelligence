@@ -1,0 +1,53 @@
+{
+  "_template": "Planning template bound to the accepted passed export report SHA256 48ac1452c95dcda7d65078a6633796c6a7b2f1a4e7ebf48d1f8ba5c13f6df0e1, independently verified for the configured adapter root. B1 heldout image completed all 291 examples in 185 seconds (0.1027778 SU actual); B0 text-only and shuffle completed in 171 and 169 seconds, supporting 20-minute / 2/3 SU caps for each B1 control. The remaining phase plan is text-only 20 minutes / 2/3 SU, shuffle 20 minutes / 2/3 SU, and retention 30 minutes / 1 SU: 0.1027778 SU actual plus 7/3 SU planned caps is 2.4361111 SU, below the existing b1_eval 3 SU cap. Planned caps are not reservations. Renderer must bind the existing immutable 60 SU approval SHA and a single-use reservation ID after reconciling current phase/global ledger capacity; no new approval or budget. Ledger actual and reserved usage remain authoritative. Runtime Seal A identity remains fixed; final calibration scoring seal is separate.",
+  "schema": "gn_baseline_launch_v1",
+  "phase": "b1_eval",
+  "arm": "B1",
+  "seed": 17,
+  "authorization": {
+    "approval_path": "approvals/compute_approval_60su_v1.json",
+    "approval_sha256": null,
+    "reservation_id": null
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 20,
+    "stop_margin_minutes": 5
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/b1_eval"
+  },
+  "rights_attestation": {
+    "attested_by": "Siddharth Singh",
+    "attested_at": "2026-10-22T20:05:03+00:00",
+    "datasets": [
+      "normlens",
+      "normbank",
+      "egonormia"
+    ],
+    "statement": "User attests all data-use permissions are complete; recorded from existing authorization, not independently certified; see provenance/DATA_USE_ATTESTATION.md. Timestamp records the persistent prior attestation now, not the precise original utterance time."
+  },
+  "seal_a": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_BASELINE_PROTOCOL_20261022.txt",
+    "sha256": "facddd4dec4e608bd4b81ff11a7fbcc754a914b58a224ffa411a5aee7c599456"
+  },
+  "data": {
+    "normlens_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/normlens_post_ego_overlap_v1/normlens_examples_post_ego_overlap.jsonl",
+    "normlens_manifest_sha256": "2be762f619bd39d1bbf634c9946035511f0b1f1cf0f5f03df157f53ef970063f",
+    "normlens_image_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/data/raw/normlens/image"
+  },
+  "eval": {
+    "split": "test",
+    "task": "normlens",
+    "condition": "shuffle",
+    "first_forward_reserve_minutes": 2,
+    "shuffle_map": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/eval_manifests_final_v1/shuffle_map_test.json",
+    "shuffle_map_sha256": "b764ec940783923df6e867860e29553560e62ad592269f38dc2961bd892a1dc1",
+    "adapter_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/b1_train/export_b1_seed17_e3_5f4efe0f2e83e59f_u00261_epoch"
+  }
+}

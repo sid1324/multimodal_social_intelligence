@@ -1,0 +1,27 @@
+{
+  "arms": [
+    "B1",
+    "H-T",
+    "H-R"
+  ],
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 20261124,
+  "ci_two_sided": 0.975,
+  "contrasts": [
+    "H-T minus B1",
+    "H-T minus H-R"
+  ],
+  "endpoint": "conditional vote NLL over all291, original 3-class vote probabilities",
+  "execution": "separate follow-up; old evaluation deadline and completed results remain unchanged",
+  "family_size": 2,
+  "favorable_direction": "negative",
+  "gold_sha256": "f10f32655aa9ba0e415e34a1e1e924dedca58dcb4827693446bb3010244f1b5e",
+  "inference": "same accepted native L40S runtime for all arms; original image budget, no intervention hooks, BF16base/FP32LoRA",
+  "inputs_sha256": "5cbe08c9c05b05d171d6124b4dfc1110a3beb9ad82a37529734a80bd8074d9e1",
+  "interpretation": "Both adjusted upper bounds below zero support directional exposed-test replication; otherwise retain uncertainty and report all results.",
+  "n": 291,
+  "purpose": "exposed historical test replication, not new independent confirmation",
+  "source_groups": 253,
+  "status": "prepared_not_executed",
+  "training": "existing selected AWS seed17 exports; no retraining or reselection"
+}

@@ -1,0 +1,65 @@
+{
+  "_proposal": {
+    "status": "PROPOSAL - UNAPPROVED. No user budget approval, approval envelope, ledger reservation or closed runtime pin gates exist. Every gate below fails closed until they do.",
+    "doc": "docs/BASELINE_PROFILE_PROPOSAL.md",
+    "stage": "2 of 2. Launchable only after stage 1 (configs/gpu_inventory_proposal.json) has produced its receipt, the parent has reviewed driver/CUDA compatibility, and runtime_pins.json has been updated in a separate reviewed edit. Model-stage readiness is PARTIAL; the Linux CUDA 13 driver is UNKNOWN.",
+    "purpose": "First native Qwen3.5-9B synthetic B1 smoke/profile: device check, native forward/backward, goal of two complete 16-example NormLens+NormBank weighted-objective updates, timing and peak memory. Adapters discarded. If the time cap stops it, the report says incomplete with requested/completed counts.",
+    "does_not_establish": ["real-image throughput", "Ego throughput or decode", "full training horizon or LR schedule", "any dev/test/Ego result"],
+    "budget_proposed": {"su_per_gpu_hour": 2, "gpus": 1, "time_limit_minutes": 25, "max_su": 0.8333333333333334,
+                        "arithmetic": "25 min / 60 x 2 SU/GPU-h x 1 GPU = 5/6 SU (hard Slurm limit); su_per_gpu_hour to be confirmed by the user/PSC"},
+    "approval_envelope_proposed": {
+      "schema": "gn_compute_approval_v1",
+      "approval_id": null,
+      "approved_by": null,
+      "approved_at": null,
+      "account": "cis260338p",
+      "partition": "GPU-shared",
+      "gres": "gpu:h100-80:1",
+      "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+      "total_su": 1.0,
+      "su_per_gpu_hour": 2,
+      "ledger_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/ledger/compute_ledger.jsonl",
+      "phases": {
+        "gpu_inventory": {"max_su": 0.16666666666666666, "max_wall_minutes": 5},
+        "gpu_profile_preseal": {"max_su": 0.8333333333333334, "max_wall_minutes": 25}
+      },
+      "_retry_note": "The ledger counts both jobs and every retry against total_su 1.0. With both jobs reserved in full there is no headroom for a retry unless sacct settlement records lower actual consumption."
+    },
+    "open_prerequisites": [
+      "stage 1 inventory receipt reviewed by the parent; gpu_driver/cuda/torch pins updated afterwards in a separate reviewed edit (never automatically)",
+      "explicit user approval of the single 1.0 SU envelope recorded by the executor (approval_id/approved_by/approved_at)",
+      "configs/runtime_pins.json psc.approved_su_budget (null)",
+      "configs/runtime_pins.json runtime_gates_open: torch, peft, accelerate, safetensors, delta_kernel_backend, cuda, gpu_driver, container_or_env_hash (all null)",
+      "configs/runtime_pins.json model.processor_and_chat_template_sha256 and model.safetensors_shard_sha256 (null)",
+      "Linux runtime env / Transformers source / shard pins verified on PSC",
+      "ledger reservation created by render-job for this exact attempt"
+    ]
+  },
+  "schema": "gn_baseline_launch_v1",
+  "phase": "gpu_profile_preseal",
+  "arm": "B1",
+  "seed": 17,
+  "authorization": {
+    "approval_path": null,
+    "approval_sha256": null,
+    "reservation_id": null
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 25,
+    "stop_margin_minutes": 5
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/profile_preseal"
+  },
+  "profile": {
+    "scope": "synthetic",
+    "max_updates": 2,
+    "first_update_reserve_minutes": 15
+  }
+}

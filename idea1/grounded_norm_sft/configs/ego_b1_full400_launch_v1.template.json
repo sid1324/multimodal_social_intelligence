@@ -1,0 +1,51 @@
+{
+  "_template": "Blocked planning template. Bind every null gate from verified artifacts before render-job; use existing immutable 60 SU approval and current serial chain. Wall time is a per-attempt cap, not an entitlement to repeat or exhaust a phase. Do not render until profile receipts justify the complete planned work within remaining phase/global SU.",
+  "schema": "gn_baseline_launch_v1",
+  "phase": "ego_eval",
+  "arm": "B1",
+  "seed": 17,
+  "authorization": {
+    "approval_path": "approvals/compute_approval_60su_v1.json",
+    "approval_sha256": null,
+    "reservation_id": null
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 90,
+    "stop_margin_minutes": 5
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/ego_eval"
+  },
+  "rights_attestation": {
+    "attested_by": "Siddharth Singh",
+    "attested_at": "2026-10-22T20:05:03+00:00",
+    "datasets": [
+      "normlens",
+      "normbank",
+      "egonormia"
+    ],
+    "statement": "User attests all data-use permissions are complete; recorded from existing authorization, not independently certified; see provenance/DATA_USE_ATTESTATION.md. Timestamp records the persistent prior attestation now, not the precise original utterance time."
+  },
+  "seal_a": {
+    "path": null,
+    "sha256": null
+  },
+  "ego": {
+    "cohort": "full400",
+    "source_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/data/raw/egonormia/final_data-09d8a7c53f06ed582236722ba8496c6a504cd1ab.json",
+    "source_sha256": "0f19bc41374bf13b359a55fb65b4ba3e5db5a217c31727bc9ff5b1fa6d32e225",
+    "ids_manifest_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/egonormia_eval_ids_v1.json",
+    "ids_manifest_sha256": "51d2b3b34712b5e04f423b3bf01373c4b2b4bf7b8add3776db7a693792c9a079",
+    "sheet_manifest_path": null,
+    "sheet_manifest_sha256": null,
+    "max_prompt_tokens": 2048,
+    "first_item_reserve_minutes": 8,
+    "adapter_dir": null
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "tolerance": 0.001,
+  "checks": [
+    {
+      "arm": "baseline",
+      "id": "2efc9b47-0a23-4247-89a6-db46dae6c998_416-58",
+      "max_error": 0.0,
+      "same_prediction": true
+    },
+    {
+      "arm": "baseline",
+      "id": "f8c9dee9-a82f-46e8-9cd5-9380e197ac25_28-43",
+      "max_error": 0.0,
+      "same_prediction": true
+    },
+    {
+      "arm": "random",
+      "id": "2efc9b47-0a23-4247-89a6-db46dae6c998_416-58",
+      "max_error": 0.0,
+      "same_prediction": true
+    },
+    {
+      "arm": "random",
+      "id": "f8c9dee9-a82f-46e8-9cd5-9380e197ac25_28-43",
+      "max_error": 0.0,
+      "same_prediction": true
+    }
+  ]
+}

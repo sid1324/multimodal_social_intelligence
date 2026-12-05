@@ -1,0 +1,69 @@
+{
+  "_template": "BLOCKED PENDING ACTUAL PASSED NATIVEEXPORT AND ROOT REVIEW. B1seed29 actualselectedepoch0/u87; expectedexportdirectory is only recipe-derived, not export evidence. adapter_dir remainsNULL until actualreport is verified/bound. ExactextendedSealA,d8b6/current200GPUh, unchanged baselinenormlens_shufflerecipe and frozen scoring. Existing30min1SU cap,5minmargin, allretrycostscumulative; no scientific outcome or loadedexport proof fabricated.",
+  "schema": "gn_baseline_launch_v1",
+  "phase": "b1_eval",
+  "arm": "B1",
+  "seed": 29,
+  "authorization": {
+    "approval_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/approvals/compute_approval_aggregate_200gpuh_20261024.json",
+    "approval_sha256": "cadc52f137352a9ccda262efd661fc9c604d2f114735f8fdfdc08edc7904ff5b",
+    "reservation_id": null,
+    "source_snapshot_sha256": "d8b6f447f5180890201afca6ed298f69617f590ee1e6ddea237d6e6a4e1b6bc5",
+    "source_manifest_sha256": "866da299190eca570ca1419f44a12cde0b6ca04e2ec423b34c74d36f30b7ec33"
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 20,
+    "stop_margin_minutes": 5
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/b1_eval/seed29_e3_v1",
+    "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/d8b6f447f5180890201afca6ed298f69617f590ee1e6ddea237d6e6a4e1b6bc5"
+  },
+  "rights_attestation": {
+    "attested_by": "Siddharth Singh",
+    "attested_at": "2026-10-22T20:05:03+00:00",
+    "datasets": [
+      "normlens",
+      "normbank",
+      "egonormia"
+    ],
+    "statement": "User attests all data-use permissions are complete; recorded from existing authorization, not independently certified; see provenance/DATA_USE_ATTESTATION.md. Timestamp records the persistent prior attestation now, not the precise original utterance time."
+  },
+  "seal_a": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_MATCHED_SEEDS_EXTENSION_20261024.txt",
+    "sha256": "dfd429a8e7e6073d5c66af650ead4cce82aeecf11ffc41acdb7bef02db12e562"
+  },
+  "data": {
+    "normlens_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/normlens_post_ego_overlap_v1/normlens_examples_post_ego_overlap.jsonl",
+    "normlens_manifest_sha256": "2be762f619bd39d1bbf634c9946035511f0b1f1cf0f5f03df157f53ef970063f",
+    "normlens_image_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/data/raw/normlens/image"
+  },
+  "eval": {
+    "split": "test",
+    "task": "normlens",
+    "condition": "shuffle",
+    "first_forward_reserve_minutes": 2,
+    "shuffle_map": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/eval_manifests_final_v1/shuffle_map_test.json",
+    "shuffle_map_sha256": "b764ec940783923df6e867860e29553560e62ad592269f38dc2961bd892a1dc1",
+    "adapter_dir": null
+  },
+  "required_before_launch": {
+    "expected_export_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/b1_train/seed29_e3_v1/export_b1_seed29_e3_2686f9800c18c564_u00087_epoch",
+    "actual_passed_export_report": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/b1_train/seed29_e3_v1/export_b1_seed29_e3_2686f9800c18c564_u00087_epoch/export_report.json",
+      "sha256": null
+    },
+    "independent_export_review_required": true,
+    "selection": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/b1_train/seed29_e3_v1/b1_seed29_e3_2686f9800c18c564/selection.json",
+      "sha256": "9ff0ca213e99332c11d508b7186b13f14814efdc0770ee70a35ea2fbb67ceab5"
+    },
+    "selected_checkpoint_manifest_sha256": "c5828adc5141e2a46ea90137e13f46920cd71671bde794f9f37026aa868385a7"
+  }
+}

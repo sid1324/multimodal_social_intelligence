@@ -1,0 +1,98 @@
+{
+  "scope": "Exploratory privileged-timestamp oracle; not learned method efficacy or independent confirmation",
+  "n_groups": 32,
+  "means": {
+    "B1": {
+      "uniform8": {
+        "nll": 0.7427492326823995,
+        "accuracy": 0.625
+      },
+      "oracle_event": {
+        "nll": 0.7093437084695324,
+        "accuracy": 0.625
+      },
+      "random_window": {
+        "nll": 0.709297803172376,
+        "accuracy": 0.59375
+      }
+    },
+    "H-T": {
+      "uniform8": {
+        "nll": 0.7035893391002901,
+        "accuracy": 0.6875
+      },
+      "oracle_event": {
+        "nll": 0.6664599462528713,
+        "accuracy": 0.6875
+      },
+      "random_window": {
+        "nll": 0.6762138899648562,
+        "accuracy": 0.71875
+      }
+    },
+    "H-R": {
+      "uniform8": {
+        "nll": 0.7114309861790389,
+        "accuracy": 0.625
+      },
+      "oracle_event": {
+        "nll": 0.6957354110199958,
+        "accuracy": 0.59375
+      },
+      "random_window": {
+        "nll": 0.6669522362062708,
+        "accuracy": 0.6875
+      }
+    }
+  },
+  "contrasts": {
+    "B1_oracle_minus_uniform8": {
+      "nll_difference": -0.03340552421286702,
+      "interval_99_1667": [
+        -0.12617549473798134,
+        0.04156751397094929
+      ]
+    },
+    "B1_oracle_minus_random_window": {
+      "nll_difference": 4.590529715642333e-05,
+      "interval_99_1667": [
+        -0.06227764198556542,
+        0.053424989768973405
+      ]
+    },
+    "H-T_oracle_minus_uniform8": {
+      "nll_difference": -0.037129392847418785,
+      "interval_99_1667": [
+        -0.12260181867750361,
+        0.02696675886400055
+      ]
+    },
+    "H-T_oracle_minus_random_window": {
+      "nll_difference": -0.009753943711984903,
+      "interval_99_1667": [
+        -0.07104354902403429,
+        0.04348879749159096
+      ]
+    },
+    "H-R_oracle_minus_uniform8": {
+      "nll_difference": -0.015695575159043074,
+      "interval_99_1667": [
+        -0.0744556507706875,
+        0.03793713797640539
+      ]
+    },
+    "H-R_oracle_minus_random_window": {
+      "nll_difference": 0.028783174813725054,
+      "interval_99_1667": [
+        -0.03283645575575065,
+        0.09631822254887085
+      ]
+    }
+  },
+  "limits": [
+    "Six corrected exploratory contrasts.",
+    "No effect establishes where to look spatially.",
+    "Annotation-guided and random-window-width branches both use privileged temporal information.",
+    "All542parent results were exposed before this protocol; do not claim fresh validation."
+  ]
+}

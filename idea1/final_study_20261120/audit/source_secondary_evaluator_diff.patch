@@ -1,0 +1,89 @@
+--- evaluate_retention.py
++++ evaluate_source_retention.py
+@@ -26,6 +26,7 @@
+ from grounded_norm_sft.serializer import Serializer
+ from score_retention import MANIFEST as COHORT, MANIFEST_SHA as COHORT_SHA, score
+ from h1_inputs import sha
++from source_eval_contract import validate_source_run
+ 
+ 
+ def write(path, value):
+@@ -69,7 +70,7 @@
+     ap = argparse.ArgumentParser()
+     ap.add_argument('--model-dir', required=True)
+     ap.add_argument('--profile', required=True, type=Path)
+-    ap.add_argument('--adapter-run', type=Path)
++    ap.add_argument('--adapter-run', type=Path, required=True)
+     ap.add_argument('--output', required=True, type=Path)
+     ap.add_argument('--max-seconds', required=True, type=int)
+     args = ap.parse_args()
+@@ -93,13 +94,12 @@
+         raise ValueError('Hardware/environment differs from accepted profile')
+     identity = dict(cohort_sha256=COHORT_SHA, profile_sha256=sha(args.profile),
+         code={name:sha(ROOT/'scripts'/name) for name in
+-              ('evaluate_retention.py','score_retention.py')},
++              ('evaluate_source_retention.py','source_eval_contract.py','score_retention.py')},
+         arm='base', seed=None, tasks=['normbank','normlens'])
+     run = None
+     if args.adapter_run:
+         run = json.loads((args.adapter_run/'run.json').read_text())
+-        if run['status'] != 'complete' or run['mode'] != 'train' or run['next_update'] != 750:
+-            raise ValueError('Only complete final750 adapters allowed')
++        final_steps = validate_source_run(run, ROOT)
+         identity.update(arm=run['arm'], seed=run['seed'], checkpoint_sha256=sha(args.adapter_run/'checkpoint.pt'),
+                         training_receipt_sha256=sha(args.adapter_run/'run.json'))
+     identity = json.loads(json.dumps(identity))
+@@ -120,7 +120,7 @@
+         ck = torch.load(args.adapter_run/'checkpoint.pt', map_location='cpu', weights_only=True)
+         contract = {k:run[k] for k in ('data','code','hardware','profile_sha256','seed','arm')}
+         digest = hashlib.sha256(json.dumps(contract,sort_keys=True).encode()).hexdigest()
+-        if ck['input_digest'] != digest or ck['next_update'] != 750:
++        if ck['input_digest'] != digest or ck['next_update'] != final_steps:
+             raise ValueError('Checkpoint contract mismatch')
+         params = {n:p for n,p in model.named_parameters() if p.requires_grad}
+         assert set(params) == set(ck['parameters'])
+
+--- evaluate_videonorms.py
++++ evaluate_source_videonorms.py
+@@ -27,6 +27,7 @@
+ from videonorms_runtime import VideoNormsSerializer
+ from score_videonorms import COHORT, COHORT_SHA, CONDITIONS, score
+ from h1_inputs import sha
++from source_eval_contract import validate_source_run
+ 
+ 
+ def write(path, value):
+@@ -59,7 +60,7 @@
+     ap = argparse.ArgumentParser()
+     ap.add_argument('--model-dir', required=True)
+     ap.add_argument('--profile', required=True, type=Path)
+-    ap.add_argument('--adapter-run', type=Path)
++    ap.add_argument('--adapter-run', type=Path, required=True)
+     ap.add_argument('--output', required=True, type=Path)
+     ap.add_argument('--max-seconds', required=True, type=int)
+     args = ap.parse_args()
+@@ -84,13 +85,12 @@
+     identity = dict(cohort_sha256=COHORT_SHA, profile_sha256=sha(args.profile),
+         frame_manifest_sha256=sha(ROOT/'audit/frame_manifest.json'),
+         code={name:sha(ROOT/'scripts'/name) for name in
+-              ('evaluate_videonorms.py','videonorms_runtime.py','score_videonorms.py')},
++              ('evaluate_source_videonorms.py','source_eval_contract.py','videonorms_runtime.py','score_videonorms.py')},
+         arm='base', seed=None, conditions=CONDITIONS)
+     run = None
+     if args.adapter_run:
+         run = json.loads((args.adapter_run/'run.json').read_text())
+-        if run['status'] != 'complete' or run['mode'] != 'train' or run['next_update'] != 750:
+-            raise ValueError('Only complete final750 adapters allowed')
++        final_steps = validate_source_run(run, ROOT)
+         identity.update(arm=run['arm'], seed=run['seed'], checkpoint_sha256=sha(args.adapter_run/'checkpoint.pt'),
+                         training_receipt_sha256=sha(args.adapter_run/'run.json'))
+     identity = json.loads(json.dumps(identity))
+@@ -111,7 +111,7 @@
+         ck = torch.load(args.adapter_run/'checkpoint.pt', map_location='cpu', weights_only=True)
+         contract = {k:run[k] for k in ('data','code','hardware','profile_sha256','seed','arm')}
+         digest = hashlib.sha256(json.dumps(contract,sort_keys=True).encode()).hexdigest()
+-        if ck['input_digest'] != digest or ck['next_update'] != 750:
++        if ck['input_digest'] != digest or ck['next_update'] != final_steps:
+             raise ValueError('Checkpoint contract mismatch')
+         params = {n:p for n,p in model.named_parameters() if p.requires_grad}
+         assert set(params) == set(ck['parameters'])

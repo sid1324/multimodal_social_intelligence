@@ -1,0 +1,51 @@
+{
+  "checks": "passed for all three seed pairs",
+  "input_hashes": {
+    "final_study_20261120/data/prepared/full_train.jsonl": "20ec80d3224069ff4e328009f735728ece604053346e73e76ad0f61d0adecf66",
+    "multimodal_social_intelligence/grounded_norm_sft/private/prepare_normbank_v1/normbank_examples.jsonl": "378e740a578988359f964e65233b4de86f5d45bd523523982a058a265bd1b1e0",
+    "multimodal_social_intelligence/grounded_norm_sft/private/prepare_normlens_v1/normlens_examples.jsonl": "2be762f619bd39d1bbf634c9946035511f0b1f1cf0f5f03df157f53ef970063f"
+  },
+  "schedules": [
+    {
+      "examples": 11910,
+      "path": "data/schedules/curriculum_seed17.json",
+      "sha256": "b3412be9af4178e6581a65068045b376853eb3b7d5f45cd19c37071bdec9610a",
+      "steps": 750
+    },
+    {
+      "examples": 11910,
+      "path": "data/schedules/mixture_seed17.json",
+      "sha256": "c6d6f5dee63aeb6732219d9fbdf4716073b22ed4ece980e39aad40bc57b0c9d3",
+      "steps": 750
+    },
+    {
+      "examples": 11910,
+      "path": "data/schedules/curriculum_seed29.json",
+      "sha256": "4efdb1016ebf3280a7b9443bf0769aa50a67f0bd7916fd35b310261772d116ba",
+      "steps": 750
+    },
+    {
+      "examples": 11910,
+      "path": "data/schedules/mixture_seed29.json",
+      "sha256": "613c921b8593dda2f9e49065cc7d408a7cddda2dd9439337134502e1c43043cd",
+      "steps": 750
+    },
+    {
+      "examples": 11910,
+      "path": "data/schedules/curriculum_seed43.json",
+      "sha256": "8fd353052df93e695edbd0ebfdf30cd2defe6425743d16fa4ce39343faf7c9a7",
+      "steps": 750
+    },
+    {
+      "examples": 11910,
+      "path": "data/schedules/mixture_seed43.json",
+      "sha256": "6c6ae121cdfec945415f9c12785ec4ed17baed84e54b09500b76e1848857a662",
+      "steps": 750
+    }
+  ],
+  "source_counts": {
+    "normbank": 1395,
+    "normlens": 1395,
+    "videonorms": 1180
+  }
+}

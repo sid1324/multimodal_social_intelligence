@@ -1,0 +1,65 @@
+{
+  "_template": "HELD prospective B1 first32 generation diagnostic paired to completed400/0-failure job49723016, manifest 76a18aeffb3fba875aa46e3ff9d47e38b77b488a7cce6aa2f81ae6b082c95f76. Same frozen protocol94efba59f29042ae70b2e513d3fb5d902d70ee61acb6234d39f85c7c90212f83 and reviewed immutable6fdca91314cd52a0e72829ff019b6c9d9b8968af4f4461fc0854b89ae5d7917c release as accepted B0 diagnostic. Seed17 and exact selected export with parent Seal A lineage are preserved. Reuse original256 controls; generate cap512-only and concise256-only, both sensible visual/text-only; best/justification unchanged. No accuracy selection or primary score replacement. Actual B1 primary first32 visual sensible generation23.179861683398485seconds/486tokens and text-only16.803617844358087seconds/379tokens. B0 completed comparison scheduler717seconds supports a60min conservative job bound, not a measured B1 comparison throughput guarantee. One H100,60min maximum1GPUh/2SU under existing aggregate100GPUh authority;10min stop margin/8min reserve. Root alone reserves/renders/held-submits/releases; reservation remains null.",
+  "schema": "gn_baseline_launch_v1",
+  "phase": "ego_eval",
+  "arm": "B1",
+  "seed": 17,
+  "authorization": {
+    "approval_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/approvals/compute_approval_aggregate_100gpuh_20261023.json",
+    "approval_sha256": "092ff07d0348d1e30c2d467f4e187be766ce5e77c498ea3f9cba1481568b9994",
+    "reservation_id": null,
+    "after_job": null,
+    "source_snapshot_sha256": "6fdca91314cd52a0e72829ff019b6c9d9b8968af4f4461fc0854b89ae5d7917c",
+    "source_manifest_sha256": "849bd800b2477db44ce13cf95b16e1fecbbbc9da7fca880f84bc177fa08e3525"
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 60,
+    "stop_margin_minutes": 10
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/ego_eval/b1_generation_first32_v1",
+    "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/6fdca91314cd52a0e72829ff019b6c9d9b8968af4f4461fc0854b89ae5d7917c"
+  },
+  "rights_attestation": {
+    "attested_by": "Siddharth Singh",
+    "attested_at": "2026-10-22T20:05:03+00:00",
+    "datasets": [
+      "normlens",
+      "normbank",
+      "egonormia"
+    ],
+    "statement": "User attests all data-use permissions are complete; recorded from existing authorization, not independently certified; see provenance/DATA_USE_ATTESTATION.md. Timestamp records the persistent prior attestation now, not the precise original utterance time."
+  },
+  "seal_a": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_EGO_TRANSFER_ADDENDUM_20261023.txt",
+    "sha256": "69149611760b02d3e3b9cb857b6d0711b0d17fd78e22ad3829e970147b0e400f"
+  },
+  "ego": {
+    "cohort": "diag32",
+    "source_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/data/raw/egonormia/final_data-09d8a7c53f06ed582236722ba8496c6a504cd1ab.json",
+    "source_sha256": "0f19bc41374bf13b359a55fb65b4ba3e5db5a217c31727bc9ff5b1fa6d32e225",
+    "ids_manifest_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/egonormia_eval_ids_v1.json",
+    "ids_manifest_sha256": "51d2b3b34712b5e04f423b3bf01373c4b2b4bf7b8add3776db7a693792c9a079",
+    "sheet_manifest_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/media_decode/full400_v1/ego-sheets-full400-44a7b0eff98e8f6d.jsonl",
+    "sheet_manifest_sha256": "b33d91fdcae8d7e2463edcbeae92f34fbb514c6c7be98f583131f31391460cb3",
+    "max_prompt_tokens": 2048,
+    "first_item_reserve_minutes": 8,
+    "primary_manifest_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/ego_eval/b1_full400_lineage_retry_v1/ego_ego_eval_B1_full400_9935fb93c603365e/manifest.json",
+    "primary_manifest_sha256": "76a18aeffb3fba875aa46e3ff9d47e38b77b488a7cce6aa2f81ae6b082c95f76",
+    "diagnostic_protocol": "ego_generation_first32_v1",
+    "protocol_manifest_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/ego_generation_first32_protocol_v1.json",
+    "protocol_manifest_sha256": "94efba59f29042ae70b2e513d3fb5d902d70ee61acb6234d39f85c7c90212f83",
+    "adapter_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/b1_train/export_b1_seed17_e3_5f4efe0f2e83e59f_u00261_epoch",
+    "adapter_parent_seal_a": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_BASELINE_PROTOCOL_20261022.txt",
+      "sha256": "facddd4dec4e608bd4b81ff11a7fbcc754a914b58a224ffa411a5aee7c599456"
+    }
+  },
+  "queue_policy": "held_afterok_root_release"
+}

@@ -1,0 +1,65 @@
+{
+  "scope": "Development-only descriptive sensitivity, no causal or efficacy inference; mismatched/blank labels are original-image labels, not valid counterfactual ground truth",
+  "arms": {
+    "B1": {
+      "mismatched": {
+        "n": 32,
+        "mean": {
+          "nll_delta": 1.051761739710734,
+          "p_impossible_delta": 0.21954070762876654,
+          "argmax_flip": 0.4375,
+          "wrong_recall_delta": -0.4444444444444444
+        }
+      },
+      "blank": {
+        "n": 32,
+        "mean": {
+          "nll_delta": 0.9381277750537266,
+          "p_impossible_delta": 0.28017152741813334,
+          "argmax_flip": 0.59375,
+          "wrong_recall_delta": -0.4444444444444444
+        }
+      }
+    },
+    "H-T": {
+      "mismatched": {
+        "n": 32,
+        "mean": {
+          "nll_delta": 1.111818739855274,
+          "p_impossible_delta": 0.20887133539326896,
+          "argmax_flip": 0.46875,
+          "wrong_recall_delta": -0.4444444444444444
+        }
+      },
+      "blank": {
+        "n": 32,
+        "mean": {
+          "nll_delta": 0.7818894774478394,
+          "p_impossible_delta": 0.16545415629479976,
+          "argmax_flip": 0.59375,
+          "wrong_recall_delta": -0.4444444444444444
+        }
+      }
+    },
+    "H-R": {
+      "mismatched": {
+        "n": 32,
+        "mean": {
+          "nll_delta": 1.0198502551725446,
+          "p_impossible_delta": 0.2201581660865486,
+          "argmax_flip": 0.46875,
+          "wrong_recall_delta": -0.4444444444444444
+        }
+      },
+      "blank": {
+        "n": 32,
+        "mean": {
+          "nll_delta": 0.8493767660305215,
+          "p_impossible_delta": 0.2233798026882141,
+          "argmax_flip": 0.625,
+          "wrong_recall_delta": -0.4444444444444444
+        }
+      }
+    }
+  }
+}

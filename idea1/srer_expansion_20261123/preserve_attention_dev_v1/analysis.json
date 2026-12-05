@@ -1,0 +1,41 @@
+{
+  "scope": "Exploratory attention-surrogate inference perturbation; not causal evidence labels, training efficacy or novelty",
+  "n": 32,
+  "source_groups": 7,
+  "means": {
+    "clean": 0.5724823251948692,
+    "preserve_high": 0.5688000259106047,
+    "random": 0.5741376897203736,
+    "perturb_high": 0.5743985010194592
+  },
+  "contrasts": {
+    "preserve_high_minus_random": {
+      "mean": -0.005337663809768856,
+      "descriptive_ci95": [
+        -0.018313289674765924,
+        0.003507652630408605
+      ]
+    },
+    "preserve_high_minus_clean": {
+      "mean": -0.0036822992842644453,
+      "descriptive_ci95": [
+        -0.011224193103385694,
+        0.0008233042828964465
+      ]
+    },
+    "perturb_high_minus_preserve_high": {
+      "mean": 0.005598475108854473,
+      "descriptive_ci95": [
+        -0.004390683521827062,
+        0.020972939317717272
+      ]
+    }
+  },
+  "fixed_development_gate_passed": true,
+  "gate_limit": "Passing is necessary not sufficient for training; nominal equal dose/count does not equal effective representation displacement. Seven clusters and prior development exposure limit inference.",
+  "hardware": {
+    "name": "NVIDIA L40S",
+    "driver": "620.70.06",
+    "tier": "Modal separate from AWS and NCSA"
+  }
+}

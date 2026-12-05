@@ -1,0 +1,156 @@
+{
+  "_template": "BOUND FAMILY-CAPABLE SOURCE; independent acceptance and all gates required before root reservation/render. Prospective paired F-T attention-only / D-T Delta-only eta=.5 profile, seed43, same3epoch horizon,2completeupdates per arm plus existing overheads and nativechecks;90min3SU planningcap under200GPUh successor includinghistory andpendingheadroom. Shared H-T both-family engineering proof retains originalparentdose and explicitly binds this familycapability; actualFT/DT updates measure forcedroutes. Existing C2 remains both-family targeted support diagnostics, not familytraining exposure. No maintraining/SealB results, random-family arm, H-Rmatch, or retroactive .25PASS.",
+  "schema": "gn_hybrid_launch_v1",
+  "phase": "hybrid_profile_preseal",
+  "authorization": {
+    "approval_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/approvals/compute_approval_aggregate_200gpuh_20261024.json",
+    "approval_sha256": "cadc52f137352a9ccda262efd661fc9c604d2f114735f8fdfdc08edc7904ff5b",
+    "reservation_id": null,
+    "source_snapshot_sha256": "273a517b3a812f0fbd83b39f2def0b7d7ec2ce6836025d8dabdfc49bd9bd62b7",
+    "source_manifest_sha256": "823a8b652f0a5e8b7dcc0c107490808d9b1dc3e25ab878cd8d748b6d0fd5b9ad"
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 90,
+    "stop_margin_minutes": 5,
+    "item_reserve_seconds": 60
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_profile/family_eta050_seed43_v1",
+    "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/273a517b3a812f0fbd83b39f2def0b7d7ec2ce6836025d8dabdfc49bd9bd62b7",
+    "processor_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+  },
+  "rights_attestation": {
+    "attested_by": "Siddharth Singh",
+    "attested_at": "2026-10-22T20:05:03+00:00",
+    "datasets": [
+      "normlens",
+      "normbank",
+      "egonormia"
+    ],
+    "statement": "User attests all data-use permissions are complete; recorded from existing authorization, not independently certified; see provenance/DATA_USE_ATTESTATION.md. Timestamp records the persistent prior attestation now, not the precise original utterance time."
+  },
+  "seal_a": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_BASELINE_PROTOCOL_20261022.txt",
+    "sha256": "facddd4dec4e608bd4b81ff11a7fbcc754a914b58a224ffa411a5aee7c599456"
+  },
+  "data": {
+    "normlens_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/normlens_post_ego_overlap_v1/normlens_examples_post_ego_overlap.jsonl",
+    "normlens_manifest_sha256": "2be762f619bd39d1bbf634c9946035511f0b1f1cf0f5f03df157f53ef970063f",
+    "normlens_image_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/data/raw/normlens/image",
+    "normbank_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/prepare_normbank_v1/normbank_examples.jsonl",
+    "normbank_manifest_sha256": "378e740a578988359f964e65233b4de86f5d45bd523523982a058a265bd1b1e0"
+  },
+  "split": "train",
+  "operator_plan": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/hybrid_norm_sft_plan_FINAL_v1.2.md",
+    "sha256": "73018242c9a0d9b4cb1e5295209b6072d2ba674d99f1c3c070051a5dc3a48a26"
+  },
+  "seed": 43,
+  "horizon": {
+    "epochs": 3,
+    "basis": "Prospective paired family seed43 profile at unchanged three-epoch horizon. Actual native acceptance, two complete updates per F-T/D-T arm and overheads must precede new family main SealB; profile alone authorizes no main training."
+  },
+  "profile": {
+    "selected_core_arms": [
+      "F-T",
+      "D-T"
+    ],
+    "complete_updates_per_arm": 2,
+    "measure_overheads": true,
+    "native_acceptance": {
+      "fixture_ids": [
+        "000980b5eae2dc91d5929f8de82a35934ebe1860b3bf9c5b2210fa89c2c14d39"
+      ],
+      "normbank_fixture_id": "0000c66af3e670738f83e6723dc89d329f3a1fef21681d34604f2eac21eca009",
+      "max_prompt_tokens": 512,
+      "checks": [
+        "native_inventory_alignment",
+        "source_algebra",
+        "prefix_isolation",
+        "endpoint_gradients",
+        "checkpointing_sequential_equivalence",
+        "same_environment_resume",
+        "native_disabled_repeats",
+        "bf16_native_reference"
+      ]
+    }
+  },
+  "train_cache_index": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_cache/train_eta050_v1/index-e206dcd08f0564f9017c30657c193182b418b15de7124e248bdde7c88d9b762c.json",
+  "train_cache_index_sha256": "ed3717900bf6a9daa3e8b8d8929840bc396d1d8855d3fa25ce590bb250b7951b",
+  "dev_cache_index": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_cache/dev_v1/index-4f0e5573a2acc0f67abfc12b6f2b2372fa205df4d13e9e81e247d068dfecb6e5.json",
+  "dev_cache_index_sha256": "4f1c3a518295161d3d7cce7e30fd2f02bbb8ea9194ca0cd91906734ed5d477a2",
+  "potency": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_potency/prospective_eta050_active_parity_v1/diagnostic-prospective-potency-eta050-active-parity-v1.json",
+  "potency_sha256": "f73b0eb924302cef9e8d9964dbe6bde7508e612fb43c9d0ad69864b2bb3d7079",
+  "training_amendment": {
+    "protocol": "prospective-srer-training-eta050-v1",
+    "eta": 0.5,
+    "user_approval": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/USER_ETA050_AMENDMENT_APPROVAL_20261023.txt",
+      "sha256": "53cedd4cbc4f61e3f299d76473108c5d1203196ba54e26d96bfa61782da6e645"
+    },
+    "diagnostic": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_potency/prospective_eta050_active_parity_v1/diagnostic-prospective-potency-eta050-active-parity-v1.json",
+      "sha256": "f73b0eb924302cef9e8d9964dbe6bde7508e612fb43c9d0ad69864b2bb3d7079"
+    },
+    "original_potency": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_potency/dev_fixed128_v1/potency-726fde9660d99235869dacc8cefaf3ca9e619619329d29d71e9ed39b491170d9.json",
+      "sha256": "89fa0ded30b37a7263b52532116e369444aa6346b93f117372d90cb1376a7b6e"
+    }
+  },
+  "cache_acquisition_sources": {
+    "train": {
+      "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/5145a2aa212a04670a3f74fd6b8ab28b60ac3e848b09698fb2b2eccd19251e4c",
+      "source_snapshot_sha256": "5145a2aa212a04670a3f74fd6b8ab28b60ac3e848b09698fb2b2eccd19251e4c",
+      "source_manifest_sha256": "77f81e9a3454cb5605bb6c1fec1c6cbe6d638f9b2506135f208189ae3db2fdf8",
+      "cache_index_sha256": "ed3717900bf6a9daa3e8b8d8929840bc396d1d8855d3fa25ce590bb250b7951b"
+    },
+    "dev": {
+      "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/a46e93fe49755401efeae520dacdcc2ece0361f14608e4d71b3067c95384de82",
+      "source_snapshot_sha256": "a46e93fe49755401efeae520dacdcc2ece0361f14608e4d71b3067c95384de82",
+      "source_manifest_sha256": "e594af2f3fd552489b6ff7992fac2c67d1ebd1ee9d058ddcc9b77c61084a5ab8",
+      "cache_index_sha256": "4f1c3a518295161d3d7cce7e30fd2f02bbb8ea9194ca0cd91906734ed5d477a2"
+    }
+  },
+  "required_before_launch": {
+    "train_cache_index": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_cache/train_eta050_v1/index-e206dcd08f0564f9017c30657c193182b418b15de7124e248bdde7c88d9b762c.json",
+    "train_cache_index_sha256": "ed3717900bf6a9daa3e8b8d8929840bc396d1d8855d3fa25ce590bb250b7951b",
+    "train_cache_output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/hybrid_cache/train_eta050_v1",
+    "consumer_code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/273a517b3a812f0fbd83b39f2def0b7d7ec2ce6836025d8dabdfc49bd9bd62b7",
+    "consumer_source_snapshot_sha256": "273a517b3a812f0fbd83b39f2def0b7d7ec2ce6836025d8dabdfc49bd9bd62b7",
+    "consumer_source_manifest_sha256": "823a8b652f0a5e8b7dcc0c107490808d9b1dc3e25ab878cd8d748b6d0fd5b9ad",
+    "reservation_id": null,
+    "fixed_normlens_candidate_actual_cache_support_receipt": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/ASTRA_TRAIN_CACHE_ACCEPTANCE_49723055.json",
+      "sha256": "6a1eac19c74d862f441efd3daf8e10264d2fc743a9ecb1c07991a6e8522f3c8a"
+    },
+    "fixture_selection_receipt": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/eta050_native_fixture_selection_v1.json",
+    "checks": [
+      "Bind exact completed train index path/hash both top-level and cache_acquisition_sources.train; never synthesize an index hash.",
+      "Validate fixed candidate belongs to actual TRAIN manifest/cache and has supported, nonempty targeted cached patches; bind receipt before launch. If ineligible, revise candidate deterministically from actual cache eligibility before launch; no runtime adaptive replacement.",
+      "Verify each producer scientific dependency closure equals sealed consumer release under training_cache_source.py.",
+      "Verify actual serialized prompt hashes/token counts match selection receipt; no truncation or outcome-based selection.",
+      "Review lifetime ledger and choose final cap <=90min/3SU suggestion, then root reserves/renders/submits.",
+      "Bind a reviewed immutable family-capable source snapshot/manifest; actualpairedprofile does not authorize main training. MainFT/DT seeds17/29/43 require family profile, matchedclean initialization/exposure, measuredcontingentfeasibility and newSealB."
+    ]
+  },
+  "family_control_amendment": {
+    "protocol": "prospective-srer-family-controls-eta050-v1",
+    "eta": 0.5,
+    "arms": [
+      "F-T",
+      "D-T"
+    ],
+    "support_policy": "targeted_cached_support_with_matched_clean_random_c2",
+    "parent_amendment_sha256": "d339339ba7da2c32e28c06a9f8bec114ab3851106993325c07a3c652cb449329",
+    "user_approval": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/USER_ETA050_FAMILY_CONTROLS_APPROVAL_20261024.txt",
+      "sha256": "2dec703fab6a7df13bc0e7b213c070330ec18b8fb7e46332fd657bda6291d366"
+    }
+  }
+}

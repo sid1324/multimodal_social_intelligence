@@ -1,0 +1,261 @@
+{
+  "status": "Post-hoc, single-seed exploratory diagnostics; no multiplicity-adjusted claims",
+  "provenance": {
+    "B1": {
+      "path": "multimodal_social_intelligence/grounded_norm_sft/provenance/psc_b1_test_image_49665696/runs/b1_eval/eval_B1_normlens_test_image_e019e740eef8f912/predictions.jsonl",
+      "sha256": "43fab7cffa1572c3dbc2ae658b9e30dacc740bf43a219deb729e6171d4d3e049"
+    },
+    "H-T": {
+      "path": "multimodal_social_intelligence/grounded_norm_sft/provenance/psc_corrected_primary_20261025/runs/hybrid_eval/eta050_ht_seed17_e3_v1_200gpuh_fp32_verified_retry_v1/eval_H-T_61afa07ebe960dae/predictions.jsonl",
+      "sha256": "11c156f7d12f84b5bb67bfcbe6215ab520890769bb74a28e2db7c547b138fca9"
+    },
+    "H-R": {
+      "path": "multimodal_social_intelligence/grounded_norm_sft/provenance/psc_corrected_primary_20261025/runs/hybrid_eval/eta050_hr_seed17_e3_v1_200gpuh_fp32_verified_retry_v1/eval_H-R_512bdda170917e52/predictions.jsonl",
+      "sha256": "adc972cde1fde59cbf26cbd1d0853c9c445a02da5936686606ef9ccc8801a355"
+    }
+  },
+  "comparisons": {
+    "B1": {
+      "all": {
+        "n": 291,
+        "nll_difference": {
+          "status": "ok",
+          "point": -0.023989287390582557,
+          "ci_low": -0.04291916888626591,
+          "ci_high": -0.005879291135638841,
+          "percentiles": [
+            2.5,
+            97.5
+          ],
+          "reps": 2000,
+          "seed": 20261021,
+          "n_examples": 291,
+          "n_clusters": 253
+        },
+        "leave_one_image_group_out": {
+          "min_difference": -0.02600500960300564,
+          "max_difference": -0.020306804540655445,
+          "n_nonnegative": 0,
+          "n_groups": 253,
+          "interpretation": "Point-estimate influence only; not independent replication."
+        },
+        "example_nll_improved": 125,
+        "example_nll_worsened": 166
+      },
+      "untied": {
+        "n": 274,
+        "nll_difference": {
+          "status": "ok",
+          "point": -0.02179059273776163,
+          "ci_low": -0.040979942930503256,
+          "ci_high": -0.0018184264238787179,
+          "percentiles": [
+            2.5,
+            97.5
+          ],
+          "reps": 2000,
+          "seed": 20261021,
+          "n_examples": 274,
+          "n_clusters": 239
+        },
+        "accuracy_difference": {
+          "status": "ok",
+          "point": 0.010948905109489052,
+          "ci_low": -0.018658463301470175,
+          "ci_high": 0.04135728472123703,
+          "percentiles": [
+            2.5,
+            97.5
+          ],
+          "reps": 2000,
+          "seed": 20261021,
+          "n_examples": 274,
+          "n_clusters": 239
+        }
+      },
+      "wrong_okay": {
+        "n": 187,
+        "nll_difference": {
+          "status": "ok",
+          "point": -0.0020183268327198744,
+          "ci_low": -0.024476797897618457,
+          "ci_high": 0.019144422021761254,
+          "percentiles": [
+            2.5,
+            97.5
+          ],
+          "reps": 2000,
+          "seed": 20261021,
+          "n_examples": 187,
+          "n_clusters": 171
+        },
+        "accuracy_difference": {
+          "status": "ok",
+          "point": -0.016042780748663103,
+          "ci_low": -0.054355250653361845,
+          "ci_high": 0.022730519480519462,
+          "percentiles": [
+            2.5,
+            97.5
+          ],
+          "reps": 2000,
+          "seed": 20261021,
+          "n_examples": 187,
+          "n_clusters": 171
+        }
+      },
+      "impossible": {
+        "n": 87,
+        "nll_difference": {
+          "status": "ok",
+          "point": -0.0642896010623916,
+          "ci_low": -0.1070240735498537,
+          "ci_high": -0.02890362037237431,
+          "percentiles": [
+            2.5,
+            97.5
+          ],
+          "reps": 2000,
+          "seed": 20261021,
+          "n_examples": 87,
+          "n_clusters": 80
+        },
+        "accuracy_difference": {
+          "status": "ok",
+          "point": 0.06896551724137931,
+          "ci_low": 0.023255813953488372,
+          "ci_high": 0.12222222222222222,
+          "percentiles": [
+            2.5,
+            97.5
+          ],
+          "reps": 2000,
+          "seed": 20261021,
+          "n_examples": 87,
+          "n_clusters": 80
+        }
+      }
+    },
+    "H-R": {
+      "all": {
+        "n": 291,
+        "nll_difference": {
+          "status": "ok",
+          "point": -0.022438662488679068,
+          "ci_low": -0.03757776739122498,
+          "ci_high": -0.006145516426973083,
+          "percentiles": [
+            2.5,
+            97.5
+          ],
+          "reps": 2000,
+          "seed": 20261021,
+          "n_examples": 291,
+          "n_clusters": 253
+        },
+        "leave_one_image_group_out": {
+          "min_difference": -0.02387578828065283,
+          "max_difference": -0.019472690484011457,
+          "n_nonnegative": 0,
+          "n_groups": 253,
+          "interpretation": "Point-estimate influence only; not independent replication."
+        },
+        "example_nll_improved": 126,
+        "example_nll_worsened": 165
+      },
+      "untied": {
+        "n": 274,
+        "nll_difference": {
+          "status": "ok",
+          "point": -0.021832140074037373,
+          "ci_low": -0.038297554264306255,
+          "ci_high": -0.004706490281114278,
+          "percentiles": [
+            2.5,
+            97.5
+          ],
+          "reps": 2000,
+          "seed": 20261021,
+          "n_examples": 274,
+          "n_clusters": 239
+        },
+        "accuracy_difference": {
+          "status": "ok",
+          "point": 0.0072992700729927005,
+          "ci_low": -0.017922758567339676,
+          "ci_high": 0.03226388727145682,
+          "percentiles": [
+            2.5,
+            97.5
+          ],
+          "reps": 2000,
+          "seed": 20261021,
+          "n_examples": 274,
+          "n_clusters": 239
+        }
+      },
+      "wrong_okay": {
+        "n": 187,
+        "nll_difference": {
+          "status": "ok",
+          "point": -0.007304813466265035,
+          "ci_low": -0.026807138277633986,
+          "ci_high": 0.011070949018856927,
+          "percentiles": [
+            2.5,
+            97.5
+          ],
+          "reps": 2000,
+          "seed": 20261021,
+          "n_examples": 187,
+          "n_clusters": 171
+        },
+        "accuracy_difference": {
+          "status": "ok",
+          "point": -0.0106951871657754,
+          "ci_low": -0.042105263157894736,
+          "ci_high": 0.02197802197802198,
+          "percentiles": [
+            2.5,
+            97.5
+          ],
+          "reps": 2000,
+          "seed": 20261021,
+          "n_examples": 187,
+          "n_clusters": 171
+        }
+      },
+      "impossible": {
+        "n": 87,
+        "nll_difference": {
+          "status": "ok",
+          "point": -0.05305754324246755,
+          "ci_low": -0.08464387131458312,
+          "ci_high": -0.023515274879793453,
+          "percentiles": [
+            2.5,
+            97.5
+          ],
+          "reps": 2000,
+          "seed": 20261021,
+          "n_examples": 87,
+          "n_clusters": 80
+        },
+        "accuracy_difference": {
+          "status": "ok",
+          "point": 0.04597701149425287,
+          "ci_low": 0.011363636363636364,
+          "ci_high": 0.09305061559507509,
+          "percentiles": [
+            2.5,
+            97.5
+          ],
+          "reps": 2000,
+          "seed": 20261021,
+          "n_examples": 87,
+          "n_clusters": 80
+        }
+      }
+    }
+  }
+}

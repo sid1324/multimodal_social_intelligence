@@ -1,0 +1,13 @@
+Independent manager review — prospective eta050 protocol consumers
+
+Separate protocol prospective-srer-training-eta050-v1 binds exact human-approval receipt53cedd4cbc4f61e3f299d76473108c5d1203196ba54e26d96bfa61782da6e645, prospective diagnosticf73b0eb924302cef9e8d9964dbe6bde7508e612fb43c9d0ad69864b2bb3d7079, and original failed report89fa0ded30b37a7263b52532116e369444aa6346b93f117372d90cb1376a7b6e. Original protocol remains unchanged. New validator recomputes fixed128 conditional KL in FP64, checks finite outputs, exact original clean records, assignments, mask/site identities, active parity128 and repeat groups, both-family thresholds. A validated capability is required for eta.5; default.25 API is not widened silently.
+
+New Seal B schema and profile/trainer/C2 consumers carry the same dose identity. Only H-T/H-R are authorized amended training arms. All training remains three epochs with frozen allowed seeds, seed17 planned first. No H-Rmatch. Strict per-index acquisition provenance checks separate train/dev producer source snapshots, full manifests and unchanged transitive acquisition/alignment/selector/serialization/native pin dependencies plus acquisition pipeline AST. Original cache bytes are not modified.
+
+Independent regression executed in pinned runtime:
+PYTHONPATH=src .venv-runtime/bin/python -m pytest -q tests/test_eta050_training.py tests/test_training_cache_source.py tests/test_interventions_native.py tests/test_interventions_adapters.py tests/test_interventions_trainer.py tests/test_interventions_seal_b.py tests/test_interventions_profiling.py tests/test_interventions_manipulation.py tests/test_diagnostic_potency.py
+Result99passed,exit0. Includes real tiny-native FA/D eta.5 backward/checkpoint replay and existing.25 regression. A subsequent two-case scope regression covers F-T/D-T refusal in amended profile, Seal B and trainer; author passed, independent final focused rerun recorded separately when complete.
+
+This is CPU implementation acceptance, not real9B training acceptance or Seal B. Real9B acceptance producer was absent and is being implemented/reviewed separately. Actual train cache, native gradient/backend checks, complete-update/overhead profiling and feasibility remain prerequisites. No source release was frozen by this receipt because the separate acceptance producer is still under development. No GPU jobs were submitted by the manager.
+
+Final independent focused rerun completed: PYTHONPATH=src .venv-runtime/bin/python -m pytest -q tests/test_eta050_training.py tests/test_training_cache_source.py :9passed,exit0, including both new family-ablation refusal cases. No source changes required after this result.

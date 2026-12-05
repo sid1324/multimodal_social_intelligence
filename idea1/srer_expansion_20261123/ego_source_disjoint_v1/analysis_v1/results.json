@@ -1,0 +1,55 @@
+{
+  "admission": "all27cells_verified",
+  "means": {
+    "B1": 0.4937459389213775,
+    "H-T": 0.5337881741390513,
+    "H-R": 0.5389051332033787
+  },
+  "parse_valid_counts": {
+    "B1": 970,
+    "H-T": 1016,
+    "H-R": 1019
+  },
+  "comparisons": {
+    "H-T minus B1": {
+      "difference": 0.04004223521767382,
+      "ci97_5_two_tests": [
+        0.02403846153846154,
+        0.05688238469570945
+      ],
+      "ci99_375_eight_tests": [
+        0.020606549109760366,
+        0.06076556095762376
+      ],
+      "reps": 40000,
+      "seed": 20261125,
+      "n_items": 1026,
+      "n_groups": 727,
+      "higher_is_better": true
+    },
+    "H-T minus H-R": {
+      "difference": -0.005116959064327485,
+      "ci97_5_two_tests": [
+        -0.01661755672537643,
+        0.006380385072768761
+      ],
+      "ci99_375_eight_tests": [
+        -0.019059467655907027,
+        0.008699198255837223
+      ],
+      "reps": 40000,
+      "seed": 20261125,
+      "n_items": 1026,
+      "n_groups": 727,
+      "higher_is_better": true
+    }
+  },
+  "limitations": [
+    "UUID-prefix grouping unverified against full originalEgo4D metadata; potential residualdependence",
+    "One trainingseed; no seedrobustness claim",
+    "Follow-up motivated by prior inconclusive results; allpriorresults retained",
+    "Positive result alone does not establish novelty"
+  ],
+  "exposure": "Benchmark annotations previously explored; not an untouched benchmark. These groups are outside the original400 evaluation cohort; broader exposure still audited. No new-method tuning allowed.",
+  "scope": "Fixed single-seed checkpoints; source sampling uncertainty only; matched A100 evaluation, no pooling"
+}

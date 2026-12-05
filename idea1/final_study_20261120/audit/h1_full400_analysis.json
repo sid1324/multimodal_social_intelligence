@@ -1,0 +1,42 @@
+{
+  "schema": "h1_joint_analysis_v1",
+  "metric": "joint_action_justification_accuracy",
+  "contrast": "curriculum minus mixture",
+  "bootstrap": {
+    "status": "ok",
+    "point": -0.05,
+    "ci_low": -0.07937006460875808,
+    "ci_high": -0.02134562970615533,
+    "percentiles": [
+      2.5,
+      97.5
+    ],
+    "reps": 2000,
+    "seed": 3268209891003016946,
+    "n_examples": 400,
+    "n_clusters": 348
+  },
+  "seed_differences": {
+    "17": -0.05,
+    "29": -0.0575,
+    "43": -0.0425
+  },
+  "seed_difference_sd": 0.0075,
+  "seed_difference_range": [
+    -0.0575,
+    -0.0425
+  ],
+  "arm_seed_accuracy": {
+    "curriculum_17": 0.335,
+    "curriculum_29": 0.2725,
+    "curriculum_43": 0.3525,
+    "mixture_17": 0.385,
+    "mixture_29": 0.33,
+    "mixture_43": 0.395
+  },
+  "primary_support_criterion_passed": false,
+  "interpretation": "Source-cluster uncertainty conditional on these three seeds; not a publication verdict.",
+  "group_provenance": "Author generation-code convention verified (audit/ego_group_source_provenance.json); exact original-metadata join unresolved.",
+  "cohort_sha256": "51d2b3b34712b5e04f423b3bf01373c4b2b4bf7b8add3776db7a693792c9a079",
+  "input_sha256": "77657b900a79590e77ab0b24ee68dde7ce6c01779ac1d910cd7a0aeba1c04295"
+}

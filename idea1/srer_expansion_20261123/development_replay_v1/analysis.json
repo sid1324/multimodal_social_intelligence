@@ -1,0 +1,453 @@
+{
+  "scope": "Descriptive development replay and exploratory calibration; not confirmatory efficacy or equivalence",
+  "protocol_sha256": "0e4f4789790ef10c874ff57202d79bab525f524e514b872970d80f0a1a1753fe",
+  "arms": {
+    "B1": {
+      "predictions_sha256": "a61f4148027b47db5ff662eed0d188707b9c4edff3bafa0245f7e13712664765",
+      "aws_dev_nll": 0.6685500240039675,
+      "a100_dev_nll": 0.6667815392740082,
+      "a100_minus_aws": {
+        "difference_target_minus_baseline": -0.0017684847299592281,
+        "n_items": 296,
+        "n_source_groups": 253,
+        "seed": 20261125,
+        "replicates": 20000,
+        "ci95": [
+          -0.0052207786037565896,
+          0.0017405804122552463
+        ],
+        "ci97_5_bonferroni_two_endpoints": [
+          -0.0056579717178967,
+          0.0022892975007034375
+        ],
+        "leave_one_group_out_point_range": [
+          -0.0025003877966719283,
+          -0.001335789153494748
+        ],
+        "estimand": "example-weighted mean paired difference",
+        "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+        "coverage": "approximate percentile bootstrap; limited by source independence and group count"
+      },
+      "argmax_flips": 6,
+      "max_absolute_logprob_difference": 0.45535582304000854,
+      "gap_grid_diagnostic": {
+        "n_gaps": 592,
+        "zero_steps": 274,
+        "one_step": 280,
+        "two_or_more_steps": 38,
+        "max_distance_from_0_125_grid": 0.5
+      },
+      "crossfit_dev_nll": 0.6494546215403209,
+      "crossfit_parameters": [
+        [
+          0.2644707284536509,
+          0.21086719891450184,
+          0.188753724834899
+        ],
+        [
+          0.28433205436343845,
+          0.059274790734831925,
+          -0.0038626652103890195
+        ],
+        [
+          0.3119657652564237,
+          0.13996196061699975,
+          -0.03002851436656342
+        ],
+        [
+          0.25031109940241825,
+          0.19181179457766992,
+          -0.01287046964030239
+        ],
+        [
+          0.278573332210636,
+          0.2443731772469414,
+          0.23853391954272132
+        ]
+      ],
+      "full_dev_calibration_parameters": [
+        0.2795197537747543,
+        0.1675444620651874,
+        0.07355724338620476
+      ],
+      "raw_test_nll": 0.626002949774512,
+      "calibrated_test_nll_exploratory": 0.6117939715412555
+    },
+    "H-T": {
+      "predictions_sha256": "6b23cc5f43d1626731a955d556ae8a3567d082b006a721d9157742cff2893c50",
+      "aws_dev_nll": 0.6545190962886405,
+      "a100_dev_nll": 0.6548644750600959,
+      "a100_minus_aws": {
+        "difference_target_minus_baseline": 0.00034537877145535595,
+        "n_items": 296,
+        "n_source_groups": 253,
+        "seed": 20261125,
+        "replicates": 20000,
+        "ci95": [
+          -0.0030038720008451346,
+          0.003727697704320685
+        ],
+        "ci97_5_bonferroni_two_endpoints": [
+          -0.003481912354617594,
+          0.004200355958264975
+        ],
+        "leave_one_group_out_point_range": [
+          -0.0003258312852727839,
+          0.0007406907526983455
+        ],
+        "estimand": "example-weighted mean paired difference",
+        "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+        "coverage": "approximate percentile bootstrap; limited by source independence and group count"
+      },
+      "argmax_flips": 5,
+      "max_absolute_logprob_difference": 0.3711509704589844,
+      "gap_grid_diagnostic": {
+        "n_gaps": 592,
+        "zero_steps": 288,
+        "one_step": 265,
+        "two_or_more_steps": 39,
+        "max_distance_from_0_125_grid": 0.5
+      },
+      "crossfit_dev_nll": 0.6381920850428658,
+      "crossfit_parameters": [
+        [
+          0.2643207405663135,
+          0.15088953401136593,
+          0.1566419431426987
+        ],
+        [
+          0.2874762706233827,
+          0.0115323518762771,
+          -0.029268126879697046
+        ],
+        [
+          0.3217529628507963,
+          0.090221175077656,
+          -0.054084632263277005
+        ],
+        [
+          0.2615941153654562,
+          0.12396245027064018,
+          -0.03272790034504009
+        ],
+        [
+          0.27932241841168554,
+          0.1947659475376926,
+          0.21381451530142181
+        ]
+      ],
+      "full_dev_calibration_parameters": [
+        0.28457619021552477,
+        0.11270928504275456,
+        0.04812160098343889
+      ],
+      "raw_test_nll": 0.6348209164214199,
+      "calibrated_test_nll_exploratory": 0.6164084354047794
+    },
+    "H-R": {
+      "predictions_sha256": "68a356effd112d3c2115e25d94246d81a2d3d00a1eb4bce3b6ec02338dc82c61",
+      "aws_dev_nll": 0.6577813863344293,
+      "a100_dev_nll": 0.6571639419866312,
+      "a100_minus_aws": {
+        "difference_target_minus_baseline": -0.0006174443477981914,
+        "n_items": 296,
+        "n_source_groups": 253,
+        "seed": 20261125,
+        "replicates": 20000,
+        "ci95": [
+          -0.003958224672773264,
+          0.0028140091582288555
+        ],
+        "ci97_5_bonferroni_two_endpoints": [
+          -0.004382656892036137,
+          0.0033624946212294266
+        ],
+        "leave_one_group_out_point_range": [
+          -0.0012644765269350352,
+          -0.0002860423929928126
+        ],
+        "estimand": "example-weighted mean paired difference",
+        "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+        "coverage": "approximate percentile bootstrap; limited by source independence and group count"
+      },
+      "argmax_flips": 4,
+      "max_absolute_logprob_difference": 0.3658890724182129,
+      "gap_grid_diagnostic": {
+        "n_gaps": 592,
+        "zero_steps": 298,
+        "one_step": 258,
+        "two_or_more_steps": 36,
+        "max_distance_from_0_125_grid": 0.5
+      },
+      "crossfit_dev_nll": 0.6431511352979168,
+      "crossfit_parameters": [
+        [
+          0.2415416889047268,
+          0.2157903164974191,
+          0.14503811819042806
+        ],
+        [
+          0.2773313107965799,
+          0.05604523630948984,
+          -0.05221476945003118
+        ],
+        [
+          0.298362327206359,
+          0.12823295638856375,
+          -0.08284241938275563
+        ],
+        [
+          0.2363302407055732,
+          0.1817225277175907,
+          -0.0782059422484297
+        ],
+        [
+          0.2509999241083757,
+          0.248551560260815,
+          0.21159886186801605
+        ]
+      ],
+      "full_dev_calibration_parameters": [
+        0.26295998655250097,
+        0.16372534908540742,
+        0.025107079646053923
+      ],
+      "raw_test_nll": 0.6298967498890736,
+      "calibrated_test_nll_exploratory": 0.6147424614834031
+    }
+  },
+  "contrasts": {
+    "H-T minus B1": {
+      "AWS_dev": {
+        "difference_target_minus_baseline": -0.014030927715326953,
+        "n_items": 296,
+        "n_source_groups": 253,
+        "seed": 20261125,
+        "replicates": 20000,
+        "ci95": [
+          -0.026322322577010147,
+          -0.0018873884229021582
+        ],
+        "ci97_5_bonferroni_two_endpoints": [
+          -0.0280522531821064,
+          -0.0003440931967776103
+        ],
+        "leave_one_group_out_point_range": [
+          -0.015455498836916926,
+          -0.01260654114001028
+        ],
+        "estimand": "example-weighted mean paired difference",
+        "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+        "coverage": "approximate percentile bootstrap; limited by source independence and group count"
+      },
+      "A100_dev": {
+        "difference_target_minus_baseline": -0.011917064213912369,
+        "n_items": 296,
+        "n_source_groups": 253,
+        "seed": 20261125,
+        "replicates": 20000,
+        "ci95": [
+          -0.02414305032616217,
+          -3.271955954318223e-05
+        ],
+        "ci97_5_bonferroni_two_endpoints": [
+          -0.025741467614578854,
+          0.0016712285858142602
+        ],
+        "leave_one_group_out_point_range": [
+          -0.013830590266993783,
+          -0.010264290008459994
+        ],
+        "estimand": "example-weighted mean paired difference",
+        "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+        "coverage": "approximate percentile bootstrap; limited by source independence and group count"
+      },
+      "A100_minus_AWS_contrast_change": {
+        "difference_target_minus_baseline": 0.0021138635014145844,
+        "n_items": 296,
+        "n_source_groups": 253,
+        "seed": 20261125,
+        "replicates": 20000,
+        "ci95": [
+          -0.0021755759782746175,
+          0.006396178387491724
+        ],
+        "ci97_5_bonferroni_two_endpoints": [
+          -0.0027882159894808732,
+          0.007048321568749475
+        ],
+        "leave_one_group_out_point_range": [
+          0.001587680740898153,
+          0.0027390481346902702
+        ],
+        "estimand": "example-weighted mean paired difference",
+        "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+        "coverage": "approximate percentile bootstrap; limited by source independence and group count"
+      },
+      "crossfit_calibrated_dev": {
+        "difference_target_minus_baseline": -0.01126253649745506,
+        "n_items": 296,
+        "n_source_groups": 253,
+        "seed": 20261125,
+        "replicates": 20000,
+        "ci95": [
+          -0.020397363439988436,
+          -0.0024174516132383166
+        ],
+        "ci97_5_bonferroni_two_endpoints": [
+          -0.021570054189501687,
+          -0.0011974207967780743
+        ],
+        "leave_one_group_out_point_range": [
+          -0.012578250821366313,
+          -0.009864563640267304
+        ],
+        "estimand": "example-weighted mean paired difference",
+        "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+        "coverage": "approximate percentile bootstrap; limited by source independence and group count"
+      },
+      "calibrated_test_exploratory": {
+        "difference_target_minus_baseline": 0.004614463863523974,
+        "n_items": 291,
+        "n_source_groups": 253,
+        "seed": 20261125,
+        "replicates": 20000,
+        "ci95": [
+          -0.0042662949352235,
+          0.01313860480695666
+        ],
+        "ci97_5_bonferroni_two_endpoints": [
+          -0.005615471902491791,
+          0.014295772452205828
+        ],
+        "leave_one_group_out_point_range": [
+          0.003693366323456274,
+          0.005878168465667657
+        ],
+        "estimand": "example-weighted mean paired difference",
+        "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+        "coverage": "approximate percentile bootstrap; limited by source independence and group count"
+      }
+    },
+    "H-T minus H-R": {
+      "AWS_dev": {
+        "difference_target_minus_baseline": -0.0032622900457887944,
+        "n_items": 296,
+        "n_source_groups": 253,
+        "seed": 20261125,
+        "replicates": 20000,
+        "ci95": [
+          -0.01676952817090507,
+          0.010511013704886924
+        ],
+        "ci97_5_bonferroni_two_endpoints": [
+          -0.018601819348308617,
+          0.012501911932209186
+        ],
+        "leave_one_group_out_point_range": [
+          -0.005631481795203694,
+          -0.0015147553240090314
+        ],
+        "estimand": "example-weighted mean paired difference",
+        "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+        "coverage": "approximate percentile bootstrap; limited by source independence and group count"
+      },
+      "A100_dev": {
+        "difference_target_minus_baseline": -0.002299466926535247,
+        "n_items": 296,
+        "n_source_groups": 253,
+        "seed": 20261125,
+        "replicates": 20000,
+        "ci95": [
+          -0.016071678528656513,
+          0.011681862681049246
+        ],
+        "ci97_5_bonferroni_two_endpoints": [
+          -0.017939946921435072,
+          0.013666553322714728
+        ],
+        "leave_one_group_out_point_range": [
+          -0.004668425930882637,
+          -0.0002598907932027047
+        ],
+        "estimand": "example-weighted mean paired difference",
+        "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+        "coverage": "approximate percentile bootstrap; limited by source independence and group count"
+      },
+      "A100_minus_AWS_contrast_change": {
+        "difference_target_minus_baseline": 0.0009628231192535474,
+        "n_items": 296,
+        "n_source_groups": 253,
+        "seed": 20261125,
+        "replicates": 20000,
+        "ci95": [
+          -0.003122197995086544,
+          0.005022724569578735
+        ],
+        "ci97_5_bonferroni_two_endpoints": [
+          -0.0037466111271610477,
+          0.00561149771575762
+        ],
+        "leave_one_group_out_point_range": [
+          0.0003723136360421094,
+          0.0015806303493876522
+        ],
+        "estimand": "example-weighted mean paired difference",
+        "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+        "coverage": "approximate percentile bootstrap; limited by source independence and group count"
+      },
+      "crossfit_calibrated_dev": {
+        "difference_target_minus_baseline": -0.004959050255050878,
+        "n_items": 296,
+        "n_source_groups": 253,
+        "seed": 20261125,
+        "replicates": 20000,
+        "ci95": [
+          -0.015222521310307166,
+          0.005348267671017268
+        ],
+        "ci97_5_bonferroni_two_endpoints": [
+          -0.016570983195562723,
+          0.006806678985349007
+        ],
+        "leave_one_group_out_point_range": [
+          -0.006786276328315111,
+          -0.0033642749818852645
+        ],
+        "estimand": "example-weighted mean paired difference",
+        "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+        "coverage": "approximate percentile bootstrap; limited by source independence and group count"
+      },
+      "calibrated_test_exploratory": {
+        "difference_target_minus_baseline": 0.0016659739213763511,
+        "n_items": 291,
+        "n_source_groups": 253,
+        "seed": 20261125,
+        "replicates": 20000,
+        "ci95": [
+          -0.007872583073801082,
+          0.01091827515056325
+        ],
+        "ci97_5_bonferroni_two_endpoints": [
+          -0.009330256593013706,
+          0.012289275033928567
+        ],
+        "leave_one_group_out_point_range": [
+          0.0005348263233313616,
+          0.0031713944260685287
+        ],
+        "estimand": "example-weighted mean paired difference",
+        "scope": "test-source sampling conditional on fixed checkpoints; no seed variance",
+        "coverage": "approximate percentile bootstrap; limited by source independence and group count"
+      }
+    }
+  },
+  "limitations": [
+    "Intervals descriptive95%; no equivalence or multiplicity-adjusted success claim",
+    "Development previously used for checkpoint selection",
+    "Calibration fit on development only, but test already exposed",
+    "Changes conflate recorded training-evaluation path and hardware; not hardware-only causal attribution",
+    "One seed; no training-variance claim",
+    "Calibration intervals condition on fitted parameters; bootstrap does not refit calibrators"
+  ]
+}

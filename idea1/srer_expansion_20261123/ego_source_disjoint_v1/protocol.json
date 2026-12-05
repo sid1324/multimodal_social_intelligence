@@ -1,0 +1,31 @@
+{
+  "purpose": "Fixed additional source-disjoint evaluation of unchanged original SRER and controls, after prior inconclusive findings",
+  "cohort_n": 1026,
+  "source_groups": 727,
+  "selection": "All1853 original candidates excluding every UUID-prefix group represented in earlier400; no outcome filters",
+  "exposure": "Benchmark annotations previously explored; not an untouched benchmark. These groups are outside the original400 evaluation cohort; broader exposure still audited. No new-method tuning allowed.",
+  "endpoint": "Original native sensible-set IoU with fixed parser/failure policy",
+  "arms": [
+    "B1",
+    "H-T",
+    "H-R"
+  ],
+  "checkpoint_selection": "Existing selected L40S-trained seed17 exports, no training or reselection",
+  "runtime": "Allarms matched accepted A100 native evaluator, never pool with earlier AWS scores",
+  "contrasts": [
+    "HT minus B1",
+    "HT minus HR"
+  ],
+  "family": "Two prospective follow-up contrasts,97.5% two-sided source-cluster bootstrap intervals; additionally report conservative8-comparison99.375% intervals spanning4originaltransfer+2NormLens+2newcontrasts",
+  "bootstrap_replicates": 40000,
+  "bootstrap_seed": 20261125,
+  "stopping": "Fixed1026 cohort only; no additions based on significance. Any missing cell means incomplete comparison. No outcome inspection until all3arms complete or fixed12:11UTC inference cutoff.",
+  "media_revision": "2937df7fa96d8515417e7b5122fbf8eaeeaeee86",
+  "media_policy": "Pinned pre-action video_prev only, exact LFS hash andsize, original8frames/sheetconstruction and pinned decoder, boundedtemporarydownloads. Missing/corrupt data stops admission; no silent exclusions.",
+  "limitations": [
+    "UUID-prefix grouping unverified against full originalEgo4D metadata; potential residualdependence",
+    "One trainingseed; no seedrobustness claim",
+    "Follow-up motivated by prior inconclusive results; allpriorresults retained",
+    "Positive result alone does not establish novelty"
+  ]
+}

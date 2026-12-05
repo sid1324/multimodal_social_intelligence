@@ -1,0 +1,41 @@
+{
+  "n_items": 918,
+  "n_groups": 711,
+  "seeds": [
+    17
+  ],
+  "per_seed_difference": {
+    "17": 0.014161220043572984
+  },
+  "mean_difference": 0.014161220043572984,
+  "paired_source_and_seed_bootstrap_95ci": [
+    -0.006507592190889371,
+    0.03421633554083885
+  ],
+  "source_only_conditional_on_seeds_95ci": [
+    -0.006507592190889371,
+    0.03421633554083885
+  ],
+  "draws": 20000,
+  "limits": [
+    "Previously explored evaluation sets",
+    "One authorized training seed: source-cluster uncertainty only, no seed robustness claim",
+    "Intervals do not establish mechanism or novelty",
+    "Source groups must be provenance-verified before admission"
+  ],
+  "counts": {
+    "baseline": 450,
+    "random": 463
+  },
+  "accuracy": {
+    "baseline": 0.49019607843137253,
+    "random": 0.5043572984749455
+  },
+  "matched_discordance": {
+    "random_wins": 53,
+    "baseline_wins": 40
+  },
+  "secondary_endpoints": "Not completed for this final matched pair",
+  "AWS_archive": "/Users/siddharthsingh/Documents/Semester 3/Multimodal machine Learning/srer_expansion_20261123/mixed_random_order_v1/final_eval_colab_v1/parallel_backups/20261128T173607Z.tar.gz",
+  "identity_verified": true
+}

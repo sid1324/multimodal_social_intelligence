@@ -1,0 +1,132 @@
+Midterm Course Project Assignment – Report
+The midterm project assignment has two major parts: midterm project report, followed by midterm
+project presentations. The goal of the midterm report assignment is to implement a first baseline version
+of each research idea and to study its success and failure cases, to guide future research explorations (for
+the final report). These initial results will help you to revise your proposed research ideas.
+
+    ●   Deadline: Sunday, October 25th 8pm
+
+The midterm report should start following the structure of a typical research paper, including motivation
+of your research problem, related work, a formal mathematical description of your problem, descriptions
+of your initial baseline models (more details below), experimental setup including the dataset, discussion
+of experimental results and revised research ideas. The analysis and discussion of the experimental results
+(e.g., analysis of failure cases) is particularly important to understand, to identify shortcomings of the
+previous approaches and revise the research ideas you are proposing for the final report.
+
+Formatting and page limits
+
+Please follow the submission guidelines as closely as possible. The length of the report is dependent on
+the number of students in the team, to enable more space for the extra research ideas and extra
+baseline model:
+
+    •   Teams of 4 students: 10 pages + unlimited extra pages for references
+    •   Teams of 5 students: 11 pages + unlimited extra pages for references
+    •   Teams of 6 students: 12 pages + unlimited extra pages for references
+
+You can optionally include an appendix document with extra results and derivations, up to 5 more pages
+(not including the extra page for AI/LLM disclosure, described below). It is important to note that
+appendix will not be used for grading.
+
+Style files can be found at this URL: https://icml.cc/Conferences/2026/AuthorInstructions
+
+Disclosure of AI/LLM Usage + Teammate contributions
+
+Each team is required to describe in detail ALL usage of AI models (including LLM, VLMs and other AI agent
+models) that were used for the development of this course project. This includes any AI model used for
+brainstorming ideas, creating or editing code, or writing text for the report. As explained in the syllabus,
+AI/LLM usage is allowed when properly disclosed. It is important for students to take a leading role in
+developing the project, including ideas, write-ups and coding. The usage of AI/LLM models should be
+limited to a smaller percentage of the task, when possible. The report needs to include a page (not
+counted in the page limit, but instead as an appendix) describing the AI/LLM usage.
+
+The second part of this disclosure should include a description of what each teammate has done for the
+assignment. Describe the tasks that each teammate took on, including details about the idea
+development, the coding and debugging, literature review and writing of the report.
+
+Equal contributions between teammates
+
+It is important that all team members participate equally in the project. The Github repository may be
+used to help assess the relative work performed by each member of the team. If any team member has
+concern in the participation level of other members, they should contact the instructor and/or TA as
+promptly as possible.
+
+Report outline
+
+The midterm project report should start following the general structure of a research paper, with the main
+difference that it includes multiple (somewhat parallel) research ideas. One of the main goals of this
+midterm report is to analyze the performance of existing multimodal baseline models on your dataset.
+This analysis should guide your research ideas for the final report experiments. You should also take the
+opportunity to formalize mathematically your research problem.
+
+Each team needs to implement N-1 initial baseline models, where N is equal to the number of students in
+the team. An initial baseline model is a first implementation of the research idea, using recent state-of-
+the-art approaches. This is a starting point for research idea explorations. Each N-1 research idea should
+have one baseline model/approach. For each research idea, in the final report, it is expected that you will
+compare your latest results with the midterm baseline model. Your analysis of failure cases (in the
+midterm report) will help you refine the research ideas (for the final report).
+
+    ●   Abstract (1 paragraph): In a few sentences, you should motivate your problem, explain the
+        specific technical challenge(s) you are solving, describe the research ideas explored in the report
+        and summarize the main findings from your experiments.
+    ●   Introduction (about 1/2 page to 1 page): First, describe and motivate your research problem.
+        Explain why this problem is important for the research community and, if possible, the society in
+        general. Second, define the specific research challenges that have not been addressed in prior
+        work (and are addressed by your research ideas). Third, explain your proposed work and how it
+        will help solving (or better understanding) the specific research challenges. This third paragraph
+        often starts with “In this paper,…”. If possible, have an overview figure illustrating the specific
+        research challenges and how you propose to solve them.
+    ●   Related Work (about 2/3 of a page): The goal of this section is twofold: (1) present an overview
+        of the work happening in your research area, and (2) highlight how your approach differs from
+        prior work. Instead of simply listing all the prior work, try to group them by categories aligned
+        with each of your research ideas. This will allow you to have a more structured related work
+        section and will make it easier for the reader to place your work in the right context. This section
+        should include about 12-15 citations of prior work. Whenever possible, you should state how your
+        proposed work from the prior work (e.g., “To our knowledge, this paper is the first to…”).
+    ●   Problem statement (1/4 of a page): formalize mathematically your research problem. This should
+        include the mathematical definition of the variables involved in your problem (e.g., input variable
+        x and labels y). You should also include an objective function describing your main objective. While
+        this section may be relatively short (e.g., quarter of a page), you should be consistent with your
+        notation later in the paper. This section can be relatively short (e.g. 2 paragraphs or 1 long
+        paragraph).
+    ●   Experimental methodology (1/2 page): Describe the dataset(s) used in this project, including the
+        input modalities and annotations (labels). Describe your experimental methodology for
+        evaluating the baseline approaches, including evaluation metrics and datasplits (for training,
+        validation and testing). For this course project, you are not required to use the whole dataset(s)
+        when training or evaluating the models – we understand that you have limited computing
+    resources. You can focus on the subset of the data that is most relevant to the multimodal
+    questions you are exploring (e.g., based on your analysis from the second assignment). If writing
+    space becomes limited, you can move some of the implementation details in the appendix, but
+    the main design decisions should be explained in the main report. As a reminder, grading will only
+    be done using the main part of the report.
+●   For each research idea (it may be easier to create a section for each research idea, each of them
+    with the following subsections – or you can integrate all research ideas together, with the
+    following 3 sections):
+         o Initial implementations of the research ideas (about 1 page per idea, a total of 3-5
+            pages): For each of your N-1 research ideas (where N is the number of teammates),
+            describe the initial implementation of the research idea that can be used as a baseline for
+            the upcoming research exploration (for the final report). These baseline implementations
+            of your research ideas should be based on recent state-of-the-art models. When possible,
+            include a mathematical formalization of the model/approach (e.g., loss function), aligned
+            with the notation used in the problem statement. You should include about 1 page per
+            research idea, including an introduction of the research idea, before the description of
+            the initial implementation.
+         o Results and Discussion (about 0.75-1 page per idea, a total of 2.5-3.5 pages): Present in
+            tables or figures your experimental results. You should have some evaluation on a test
+            set different from the training set. For the midterm, the priority is to understand the
+            failure cases of the baseline approaches. You should have a table with the evaluation
+            metrics on the test set, but the follow-up analysis of the success and failure cases in
+            central. This analysis could be done by doing ablation of the baseline model. It is also
+            good to perform a qualitative analysis of the samples that were not successfully modeled.
+            From these failure cases, focus on the ones that are related to the multimodal concepts
+            studied in the course. Include a discussion (if possible, with examples and figures) of the
+            failure cases, hypothesizing what caused this failure and how to improve. This error
+            analysis is an important part of the report.
+         o Updated research ideas (about 0.5 page per idea, a total of 1-2 pages): Describe the
+            updated research ideas you plan to explore for the final report. These ideas should not be
+            simply variations of the same model (e.g., testing different configurations for the
+            attention module). These research ideas should be directly putting in practice multimodal
+            concepts learned during the course. Whenever possible, try to give some mathematical
+            formulation for the updated research ideas. You should discuss how the results of the
+            midterm changed the research ideas. The number of research ideas per team is N-1,
+            where N is the number of students in the team.
+

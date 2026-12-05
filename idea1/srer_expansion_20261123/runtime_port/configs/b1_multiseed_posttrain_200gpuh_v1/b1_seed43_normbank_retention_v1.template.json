@@ -1,0 +1,66 @@
+{
+  "_template": "BLOCKED PENDING ACTUAL PASSED NATIVEEXPORT AND ROOT REVIEW. B1seed43 actualselectedepoch0/u87; expectedexportdirectory is only recipe-derived, not export evidence. adapter_dir remainsNULL until actualreport is verified/bound. ExactextendedSealA,d8b6/current200GPUh, unchanged baselinenormbank_retentionrecipe and frozen scoring. Existing30min1SU cap,5minmargin, allretrycostscumulative; no scientific outcome or loadedexport proof fabricated.",
+  "schema": "gn_baseline_launch_v1",
+  "phase": "b1_eval",
+  "arm": "B1",
+  "seed": 43,
+  "authorization": {
+    "approval_path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/approvals/compute_approval_aggregate_200gpuh_20261024.json",
+    "approval_sha256": "cadc52f137352a9ccda262efd661fc9c604d2f114735f8fdfdc08edc7904ff5b",
+    "reservation_id": null,
+    "source_snapshot_sha256": "d8b6f447f5180890201afca6ed298f69617f590ee1e6ddea237d6e6a4e1b6bc5",
+    "source_manifest_sha256": "866da299190eca570ca1419f44a12cde0b6ca04e2ec423b34c74d36f30b7ec33"
+  },
+  "job": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "time_limit_minutes": 30,
+    "stop_margin_minutes": 5
+  },
+  "paths": {
+    "python": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv-runtime/bin/python",
+    "model_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/models/Qwen3.5-9B-c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "output_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/b1_eval/seed43_e3_v1",
+    "code_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/releases/d8b6f447f5180890201afca6ed298f69617f590ee1e6ddea237d6e6a4e1b6bc5"
+  },
+  "rights_attestation": {
+    "attested_by": "Siddharth Singh",
+    "attested_at": "2026-10-22T20:05:03+00:00",
+    "datasets": [
+      "normlens",
+      "normbank",
+      "egonormia"
+    ],
+    "statement": "User attests all data-use permissions are complete; recorded from existing authorization, not independently certified; see provenance/DATA_USE_ATTESTATION.md. Timestamp records the persistent prior attestation now, not the precise original utterance time."
+  },
+  "seal_a": {
+    "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/provenance/SEAL_A_MATCHED_SEEDS_EXTENSION_20261024.txt",
+    "sha256": "dfd429a8e7e6073d5c66af650ead4cce82aeecf11ffc41acdb7bef02db12e562"
+  },
+  "data": {
+    "normbank_manifest": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/private/prepare_normbank_v1/normbank_examples.jsonl",
+    "normbank_manifest_sha256": "378e740a578988359f964e65233b4de86f5d45bd523523982a058a265bd1b1e0"
+  },
+  "eval": {
+    "split": "test",
+    "task": "normbank_retention",
+    "condition": "normbank_retention",
+    "first_forward_reserve_minutes": 2,
+    "adapter_dir": null
+  },
+  "required_before_launch": {
+    "expected_export_dir": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/b1_train/seed43_e3_v1/export_b1_seed43_e3_9f0f4cd0177862b4_u00087_epoch",
+    "actual_passed_export_report": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/b1_train/seed43_e3_v1/export_b1_seed43_e3_9f0f4cd0177862b4_u00087_epoch/export_report.json",
+      "sha256": null
+    },
+    "independent_export_review_required": true,
+    "selection": {
+      "path": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/runs/b1_train/seed43_e3_v1/b1_seed43_e3_9f0f4cd0177862b4/selection.json",
+      "sha256": "356d63048d12a9f5b556aa9602b7c381cbb54360776e9523c5a71c6228e895db"
+    },
+    "selected_checkpoint_manifest_sha256": "a8002a6569952e3ee3bbb8bd0713183560b8e783a25155583a9da260d6d936f8"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "_note": "Pins supplied/verified by the parent manager (see provenance/native_source and provenance/psc_verified_assets_20261022.md). Fields set to null are OPEN GATES: they must be filled with verified immutable values before any model/GPU execution. Nothing here was invented by the code author.",
+  "pin_notes": {
+    "updated": "2026-10-22: model/environment pins from root/manager PSC verification receipts (provenance/psc_verified_assets_20261022.md); GPU driver and CUDA context/BF16 compatibility reviewed from accepted inventory provenance/psc_inventory_49600003.json (job 49600003). No model execution evidence follows from inventory.",
+    "model.safetensors_shard_sha256": "upstream LFS sha256 of each shard at HF revision c202236235762e1c871ad0ccb60c8ee5ba337b9a (/tmp/gn-qwen-pinned-tree.json); root verified all 4 remote shards on PSC against these",
+    "model.processor_and_chat_template_sha256": "runtime.pins.processor_assets_digest of the PSC processor assets; equal to the local digest",
+    "runtime_gates_open.torch": "distribution version compared by pins.verify_runtime_packages; the installed build reports torch.__version__ 2.14.1+cu130 (see configs/gpu_inventory_proposal.json inventory.expected_torch_version)",
+    "runtime_gates_open.cuda": "torch.version.cuda 13.0 confirmed by accepted provenance/psc_inventory_49600003.json; torch.__version__ 2.14.1+cu130, distribution 2.14.1.",
+    "runtime_gates_open.delta_kernel_backend": "selected policy (the only supported value), not GPU-verified. Root verifies that fla/causal_conv1d/kernels are absent before any GPU run",
+    "runtime_gates_open.container_or_env_hash": "sha256 of provenance/runtime_environment_linux.freeze.txt: a resolved-dependency freeze (pip check reports 61 compatible packages), NOT a binary/container/image fingerprint",
+    "runtime_gates_open.gpu_driver": "610.57.04 from accepted PSC job 49600003 inventory (provenance/psc_inventory_49600003.json, sha256 01f0fa875d383e7637a0a92019646c975f05f270aabfcbcc27c294c065a39b93). One NVIDIA H100 80GB HBM3; CUDA context/BF16 matmul passed. No model load, forward/backward, throughput or data evidence.",
+    "psc.approved_su_budget": "60: user approval recorded 2026-10-22 09:58 America/New_York in provenance/USER_COMPUTE_APPROVAL_20261022.txt (sha256 65152a94975eede34ed18ab92bf60a1b972a55f28409b5152801527dc2ba64c4; \"once you are ready to prceed I approve 60 SU\"): sole account cis260338p, at most one H100 80 GB at a time, max 6 h per job, cumulative 60 SU cap (30 GPU-hours at the root-confirmed 2 SU per H100 GPU-hour), all profiling/retries counted; a cap, not a target. This pin is only the project cap checked by the approval envelope; the executable immutable envelope/ledger is owned by root; accepted inventory job 49600003 has run and root reconciles its usage in that ledger",
+    "decoder_provenance": "summarized from the two status=verified receipts produced by scripts/verify_decoder_provenance.py (byte correspondence of supplied wheels to installed files, not publisher authenticity). Receipt file SHA256s are the manager's shasum evidence (2026-10-22); the manager and root independently reran the 33 decoder-verifier tests (pass). cpu_data_env.resolved_wheel_hashes (the full CPU environment) remains null and unresolved; only these two decoder receipts are bound. No decode, overlap audit or Seal A follows from these pins"
+  },
+  "model": {
+    "repo": "Qwen/Qwen3.5-9B",
+    "hf_commit_sha": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "config_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+    "config_source": "provenance/native_source/model-config.json",
+    "processor_and_chat_template_sha256": "e9f18a36d425a6d2dd683858b85df3f5d2774b98a809f5f0c84ae2c322f46473",
+    "safetensors_shard_sha256": {
+      "model.safetensors-00001-of-00004.safetensors": "db6f444b43d318c92f360a13a25561a6a65b10c0631b8ed305a426dbaa6c380e",
+      "model.safetensors-00002-of-00004.safetensors": "31c7d7e2dd5d207840b31cc59083c8f4c4718959149e0358c0364052bb9a0330",
+      "model.safetensors-00003-of-00004.safetensors": "7ec36ba3a4176a44c3c0876ad80c56a2f70c84bf008d82e9501df642f17dadec",
+      "model.safetensors-00004-of-00004.safetensors": "b62b0c4cd7e44edee103ee8f4fe225f246d5e768e07bfd5f25b63a8aa1fdd0c6"
+    }
+  },
+  "transformers": {
+    "git_sha": "f348d3dcfa9317bed603e01b8ca22b11fe59615c",
+    "receipt": "provenance/native_source/gn-transformers-commit.json",
+    "modeling_qwen3_5_sha256": "63b50baa3ad02a94ea04ebf5e24a9a2da09cc879f165123a82943dff1a2dc825",
+    "version_string_note": "5.21.0.dev0 string alone is insufficient; install from the exact git SHA"
+  },
+  "runtime_gates_open": {
+    "torch": "2.14.1",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0",
+    "safetensors": "0.8.0",
+    "delta_kernel_backend": "torch_native_fallback",
+    "cuda": "13.0",
+    "gpu_driver": "610.57.04",
+    "container_or_env_hash": "33b42be8b9176f7e89b1e9525861f928a648cd8923c005e9540d4a86ff6b4011"
+  },
+  "cpu_data_env": {
+    "requirements_file": "requirements-cpu.txt",
+    "resolved_wheel_hashes": null,
+    "status": "requested exact versions; resolution and wheel hashes to be recorded by the orchestrator after install"
+  },
+  "decoder_provenance": {
+    "verifier": "scripts/verify_decoder_provenance.py",
+    "scope": "supplied wheel RECORD hashes/sizes == wheel member bytes == installed files (package files and bundled native libraries); not publisher authenticity",
+    "linux": {
+      "receipt": "provenance/decoder_provenance_linux_v1.json",
+      "receipt_sha256": "c7a21536350b7a78376b5baa7f83dfa55cdb215bc5b6b12f872eaea1ec1f0711",
+      "python": "CPython 3.11.6 linux-x86_64",
+      "site_packages": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft/.venv/lib/python3.11/site-packages",
+      "wheels": {
+        "av": {
+          "filename": "av-18.1.0-cp311-abi3-manylinux_2_28_x86_64.whl",
+          "sha256": "8a032e8d8ebc73dec079364b9b4a6837638a2d106e8472314e685ffbf163e700",
+          "size": 35786210,
+          "verified_files": 259,
+          "installed_file_hashes_sha256": "e1d09a6d65390978b516b86b53d83cd51803776d544f5c62f67bd03f6d781706"
+        },
+        "pillow": {
+          "filename": "pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+          "sha256": "a625df9a2a5597fa5e5266e01aefc82604bb85d291e3547981e863560d75da6c",
+          "size": 7140667,
+          "verified_files": 138,
+          "installed_file_hashes_sha256": "96ad9d360e84380ff38d33a64bd3a24e0ff4e2c1c093b92aa7bb9f1d05d01c02"
+        }
+      },
+      "imported": {
+        "av": "18.1.0",
+        "pillow": "13.0.0",
+        "libjpeg_turbo": "3.2.0",
+        "av_library_versions": {
+          "libavcodec": "62.28.102",
+          "libavdevice": "62.3.102",
+          "libavfilter": "11.14.102",
+          "libavformat": "62.12.102",
+          "libavutil": "60.26.102",
+          "libswresample": "6.3.102",
+          "libswscale": "9.5.102"
+        }
+      }
+    },
+    "macos": {
+      "receipt": "private/decoder_provenance_macos_v1.json",
+      "receipt_sha256": "c4d4b3b2f43ef2d8c2a9845f08a41b17c4922fbaf76528c47682671371dfedbb",
+      "python": "CPython 3.11.6 macosx-10.9-universal2 (local project .venv)",
+      "wheels": {
+        "pillow": {
+          "filename": "pillow-13.0.0-cp311-cp311-macosx_11_0_arm64.whl",
+          "sha256": "37290fbef0c73e2d51d594eb78fded7dc7170d1c3ad0a890269e6fd8c8c4e061",
+          "size": 4856298,
+          "verified_files": 137,
+          "installed_file_hashes_sha256": "9d3a81698c848e78f05f8e415849482c8a6e04838ea8e767aca6c7392f64e473"
+        }
+      },
+      "imported": {
+        "pillow": "13.0.0",
+        "libjpeg_turbo": "3.2.0"
+      },
+      "note": "no PyAV wheel was verified on macOS; Ego decode is pinned to the Linux environment"
+    }
+  },
+  "psc": {
+    "account": "cis260338p",
+    "partition": "GPU-shared",
+    "gres": "gpu:h100-80:1",
+    "remote_root": "/ocean/projects/cis260338p/ssingh40/grounded_norm_sft",
+    "remote_root_created": true,
+    "approved_su_budget": 60,
+    "jobs_launched": 0
+  }
+}

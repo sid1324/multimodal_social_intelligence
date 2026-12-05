@@ -1,0 +1,82 @@
+{
+  "schema": "paired_extension_exploratory_evaluation_v1",
+  "frozen_utc": "2026-11-25T10:56:59.008969+00:00",
+  "roles": [
+    "B1",
+    "HT_original",
+    "HT_paired",
+    "HR_paired"
+  ],
+  "datasets": {
+    "NormLens": {
+      "n": 291,
+      "primary_metric": "conditional vote NLL",
+      "direction": "lower"
+    },
+    "VideoNorms": {
+      "n": 542,
+      "primary_metric": "conditional vote NLL",
+      "direction": "lower",
+      "groups": 32
+    },
+    "EgoNormia": {
+      "n": 1026,
+      "primary_metric": "original sensible-set IoU, original parser including invalid outputs",
+      "direction": "higher",
+      "groups": 727
+    }
+  },
+  "contrasts": [
+    [
+      "HT_paired",
+      "B1"
+    ],
+    [
+      "HT_paired",
+      "HT_original"
+    ],
+    [
+      "HT_paired",
+      "HR_paired"
+    ]
+  ],
+  "family_tests": 9,
+  "two_sided_family_alpha": 0.05,
+  "per_contrast_confidence": 0.9944444444444445,
+  "bootstrap": {
+    "unit": "source group, all arms paired",
+    "samples": 40000,
+    "seed": 20261125,
+    "statistic": "example-weighted mean difference"
+  },
+  "inputs": {
+    "srer_expansion_20261123/replication_normlens_v1/inputs.json": "5cbe08c9c05b05d171d6124b4dfc1110a3beb9ad82a37529734a80bd8074d9e1",
+    "srer_expansion_20261123/data/transfer_videonorms542_inputs.jsonl": "41a72ddc09974a87e9fef67970569f2c948a6b7cfcb753e43f7c7c1bd28d5269",
+    "srer_expansion_20261123/ego_source_disjoint_v1/cohort.json": "688c186d8c8f2734256b4c88f6f8bf6a1130e3709aa9fdfac9b95f260413a4fb",
+    "srer_expansion_20261123/ego_source_disjoint_v1/batches/00/inputs.jsonl": "4e65939579cfc9148af2a3c2c5b76d62a7742ec7eda4b0bce270fde4cc46a170",
+    "srer_expansion_20261123/ego_source_disjoint_v1/batches/01/inputs.jsonl": "164b91982fab031a121e82932805ba234e4737d2a9a61a92f4f75ae318f94ef9",
+    "srer_expansion_20261123/ego_source_disjoint_v1/batches/02/inputs.jsonl": "797055a6be26c3db1736e15585cdbaa58c2bf7fd3db89b0ace67b2b4568f9490",
+    "srer_expansion_20261123/ego_source_disjoint_v1/batches/03/inputs.jsonl": "118d3feb53bc73150f6b15100909181916aea785c24a770dbe96a5bc94ebd35b",
+    "srer_expansion_20261123/ego_source_disjoint_v1/batches/04/inputs.jsonl": "df25e362fe5425b68d89d088587f1f3047f654d43907bac291353c4232f3c455",
+    "srer_expansion_20261123/ego_source_disjoint_v1/batches/05/inputs.jsonl": "8a87dbfbec9c334a521e5d0af132d771b109f9b9081dcd0445053815b462d915",
+    "srer_expansion_20261123/ego_source_disjoint_v1/batches/06/inputs.jsonl": "fc50a4279ae15de44efb3781a81373a9e07cab12544b0ab7e27c83df28bedc17",
+    "srer_expansion_20261123/ego_source_disjoint_v1/batches/07/inputs.jsonl": "54c6c4fe2a33b68645db0fde91c230e053c704c40f5433a7c1c191de1dc0bce5",
+    "srer_expansion_20261123/ego_source_disjoint_v1/batches/08/inputs.jsonl": "788381e0934efd2c84fa92267738de961e3e34ec2e56fd185bbc5a640d5734bd"
+  },
+  "policy": [
+    "All these benchmarks are already exposed; this is exploratory assessment of one fixed candidate, not fresh independent confirmation.",
+    "No outcome-dependent filtering, prompt changes, weight changes, extra training candidates or sample additions.",
+    "Select checkpoints solely by original full development conditional NLL, ties earlier epoch.",
+    "Do not pool current A100 retraining with prior L40S experiments.",
+    "No seed-robustness claim from seed17 only.",
+    "Report all nine contrasts and all incomplete cells; no efficacy inspection until fixed comparison complete or cutoff."
+  ],
+  "optional_after_primary": "Same32development visual-dependence controls; descriptive only, no selection or new test claims",
+  "cutoff_utc": "2026-11-25T16:42:27+00:00",
+  "report_deadline_utc": "2026-11-25T19:42:27+00:00",
+  "gold_files": {
+    "srer_expansion_20261123/replication_normlens_v1/gold.json": "f10f32655aa9ba0e415e34a1e1e924dedca58dcb4827693446bb3010244f1b5e",
+    "srer_expansion_20261123/data/transfer_videonorms542_gold.jsonl": "1906e3329a2a6b17e586b3291658b1cf82be9f0c0e93f73f55d8c1ac7df5259c",
+    "srer_expansion_20261123/data/transfer_ego1853_gold.jsonl": "2a188eb35fa7a5f31efae5173c99802069299e7edd6c80f1bd0a082ca8fe4c0b"
+  }
+}

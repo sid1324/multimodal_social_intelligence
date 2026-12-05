@@ -1,0 +1,25 @@
+# Matched SRER runner handoff
+
+Prepared by the training-runner agent; no GPU jobs submitted and no GPU acceptance claimed. `train_tests.py` contains synthetic CPU-only contract fixtures, not evidence for a real run.
+
+## Inputs that must exist
+- Successful real native summary for ONE selected hardware tier, including complete source map and immutable `port_pins` artifact.
+- Successful parent `input_acceptance.py` receipt (`srer_input_acceptance_v1`), including historical fixture/pixel parity, Pillow byte identity, all train/dev caches and scheduled NormBank inputs.
+- Recovered historical source/cache archive, full original NormLens/NormBank manifests and original images already staged.
+- Parent `audit/input_historical_decoder.json`, the exact historical decoder receipt.
+
+No null acceptance field in `audit/train_launch_template.json` authorizes a run. The input audit is hardware-independent; its scientific input contract is compared to the accepted tier. The current installed decoder bytes are rechecked at every profile/train/export launch.
+
+## Per-job launch pattern (root submits; this agent submits nothing)
+1. On the allocated node, extract the existing runtime_bundle.tar into a fresh node-local temporary directory. Copy the shared `runtime_port` source/config/native-source tree to a second job-local directory. Do NOT modify shared pins. Use the local runtime's Python for every following command. Set an outer timeout based on remaining Slurm seconds and retain all logs/receipts on shared storage.
+2. Call `scripts/train_bind_config.py --native-summary <accepted-summary.json> --input-acceptance <passed-input-audit.json> --port-root <job-local-port> --output-root <shared-new-tier-run-root> --config <new-attempt-config.json> --arm B1 --mode profile --wall-seconds <remaining-seconds>`.
+3. Call `scripts/train_matched.py --config <new-attempt-config.json> --arm B1 --mode profile`. Repeat as a separate disposable process/job for H-T on the same accepted tier. H-R is optional third priority. All profiles start at identical seed17 initialization and use the full261-update schedule. They perform two actual optimizer updates; additional whole scheduled windows probe the longest NormBank input and longest NormLens input separately for each D/FA family; finally they time the complete original clean dev/C2 callback. No adapter is exported. Partial progress persists in the profile run directory.
+4. Merge successful per-arm `profile.json` files with `scripts/train_merge_profiles.py --profiles <B1-profile.json> <HT-profile.json> [<HR-profile.json>] --output <new-matched-profile.json>`. The merger rejects mixed source/pins/input/init and incomplete probes.
+5. Bind a fresh training config using the same native summary/input audit/output root, `--profile <matched-profile.json> --mode train --arm B1` (or H-T), then call `train_matched.py --config ... --arm ... --mode train`. A scientific run uses all261updates/3epochs, original AdamW/cosine and original epoch dev selection. Hybrid arms retain original CheckpointDev including initial and epoch C2. B1 retains original clean objective and native resumable dev evaluator. Time caps pause through original checkpoint machinery; `--resume` is explicit and exact identity must match. Do not replace the measured profile or any recipe/input/source binding for a started arm.
+6. After full completion, bind `--mode export` with the same evidence and call `train_matched.py --mode export`. This uses original `export_pipeline.export_selected` for B1/H-T/H-R alike. It rechecks all3epoch checkpoints and native dev selection, then exports FP32 PEFT tensors with original two independent native reload proofs. Uniform output is `<output-root>/exports/<arm>/adapter_model.safetensors`, `adapter_config.json`, `export_report.json`. Transfer evaluator integration agent has this contract.
+
+## Budget admission
+At least B1/H-T must have measured profiles before either trains. Default planned arms are B1/H-T; adding H-R requires `--planned-arms B1 H-T H-R` and a real H-R profile. Reserves are1.25times measured complete-update and full-dev timings. Complete planned training plus at least3hours evaluation/report reserve must fit the hard deadline. The check currently conservatively budgets the full planned horizons on every launch; if resuming late, parent must explicitly review remaining-work accounting rather than bypass the guard or silently shorten schedules. Queue delays are not included in measured GPU throughput.
+
+## Remaining practical validation
+The scaffolding compiles and seven CPU admission/merge tests pass. It has NOT run on a GPU. Parent must inspect the native and full-input receipts, bind actual profiles and review first runtime behavior. Original code remains untouched. Stage all train_*.py files, train_launch_template.json, and the parent's input_acceptance.py alongside them. Train runner relies on the parent's exact input-audit script hash, so audit-script edits after its receipt require a reviewed compatible receipt or rerun.

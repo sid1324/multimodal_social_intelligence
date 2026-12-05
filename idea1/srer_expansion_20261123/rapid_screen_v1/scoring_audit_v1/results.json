@@ -1,0 +1,85 @@
+{
+  "n": 518,
+  "scope": "post-screen descriptive scoring audit; no retuning",
+  "arms": {
+    "B1": {
+      "mean": {
+        "sequential_joint_accuracy": 0.24517374517374518,
+        "joint_selection_accuracy": 0.27606177606177607,
+        "action_position_counts": {
+          "1": 488,
+          "2": 11,
+          "3": 11,
+          "4": 8
+        },
+        "mean_action_confidence": 0.4848878833184066,
+        "action_accuracy": 0.2799227799227799,
+        "action_ece_10bins": 0.2148549059421191,
+        "mean_action_entropy": 1.2774274686248497,
+        "mean_action_brier": 0.7454831588499198
+      },
+      "sum": {
+        "sequential_joint_accuracy": 0.24517374517374518,
+        "joint_selection_accuracy": 0.2606177606177606,
+        "action_position_counts": {
+          "1": 488,
+          "2": 11,
+          "3": 11,
+          "4": 8
+        },
+        "mean_action_confidence": 0.6881553508276299,
+        "action_accuracy": 0.2799227799227799,
+        "action_ece_10bins": 0.40823257090484993,
+        "mean_action_entropy": 0.8328187657003605,
+        "mean_action_brier": 0.9099483023947812
+      },
+      "candidate_length_patterns": {
+        "[2, 2, 2, 2, 2]": 3108
+      }
+    },
+    "H-R": {
+      "mean": {
+        "sequential_joint_accuracy": 0.38803088803088803,
+        "joint_selection_accuracy": 0.4189189189189189,
+        "action_position_counts": {
+          "1": 345,
+          "3": 59,
+          "4": 65,
+          "2": 48,
+          "5": 1
+        },
+        "mean_action_confidence": 0.4242653943858738,
+        "action_accuracy": 0.4498069498069498,
+        "action_ece_10bins": 0.04192024825469335,
+        "mean_action_entropy": 1.3446907798262413,
+        "mean_action_brier": 0.6594516074345107
+      },
+      "sum": {
+        "sequential_joint_accuracy": 0.38803088803088803,
+        "joint_selection_accuracy": 0.40540540540540543,
+        "action_position_counts": {
+          "1": 345,
+          "3": 59,
+          "4": 65,
+          "2": 48,
+          "5": 1
+        },
+        "mean_action_confidence": 0.5847531288679017,
+        "action_accuracy": 0.4498069498069498,
+        "action_ece_10bins": 0.13547107196090813,
+        "mean_action_entropy": 0.9852419529593914,
+        "mean_action_brier": 0.6898298706622052
+      },
+      "candidate_length_patterns": {
+        "[2, 2, 2, 2, 2]": 3108
+      }
+    }
+  },
+  "gold_position_counts": {
+    "3": 119,
+    "1": 124,
+    "2": 135,
+    "4": 126,
+    "5": 14
+  }
+}

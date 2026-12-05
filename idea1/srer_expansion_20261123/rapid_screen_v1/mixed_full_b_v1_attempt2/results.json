@@ -1,0 +1,59 @@
+{
+  "scope": "post-screen exploratory mixed-SFT comparator audit",
+  "n": 518,
+  "accuracy": {
+    "B1_seq": 0.24517374517374518,
+    "B1_joint": 0.27606177606177607,
+    "MIXED_seq": 0.3918918918918919,
+    "MIXED_joint": 0.3918918918918919,
+    "H-R_seq": 0.38803088803088803,
+    "H-R_joint": 0.4189189189189189
+  },
+  "contrasts": {
+    "MIXED-B1_seq": {
+      "difference": 0.1467181467181467,
+      "ci95_descriptive": [
+        0.10216110019646366,
+        0.19209205716184766
+      ],
+      "ci98_75_four_contrast_family_only": [
+        0.09126984126984128,
+        0.20309477756286268
+      ]
+    },
+    "MIXED-HR_seq": {
+      "difference": 0.0038610038610038533,
+      "ci95_descriptive": [
+        -0.034416826003824064,
+        0.041749502982107334
+      ],
+      "ci98_75_four_contrast_family_only": [
+        -0.04536915707166179,
+        0.05222500393594552
+      ]
+    },
+    "MIXED-B1_joint": {
+      "difference": 0.11583011583011582,
+      "ci95_descriptive": [
+        0.07302121215758288,
+        0.15891472868217055
+      ],
+      "ci98_75_four_contrast_family_only": [
+        0.06165703275529866,
+        0.1709094975600941
+      ]
+    },
+    "MIXED-HR_joint": {
+      "difference": -0.02702702702702703,
+      "ci95_descriptive": [
+        -0.06513409961685823,
+        0.011673151750972721
+      ],
+      "ci98_75_four_contrast_family_only": [
+        -0.07617210189649164,
+        0.02162208806439592
+      ]
+    }
+  },
+  "not_independent_confirmation": true
+}

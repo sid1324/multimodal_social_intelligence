@@ -1,0 +1,183 @@
+{
+  "verified_utc": "2026-11-22T05:10:17.990814+00:00",
+  "scope": "Descriptive optimization diagnostics; all six complete fixed training runs; no held-out selection",
+  "input_sha256": {
+    "training_clipping_four_complete.json": "9137341c1f52df46f7bb29408f996947c50bd2cfab724f73070d8c21a10951c2",
+    "seed43_final_training_receipts.json": "66a5a6b69131af681436f57869e5bec4d06642393cbe5a25decb8759cda9b9ba"
+  },
+  "cells": [
+    {
+      "seed": 17,
+      "arm": "curriculum",
+      "log_sha256": "24ef7d8016709a26d3ac7c18162d8ca8485d7be0fd17434eaa9afbab45022fbe",
+      "sources": {
+        "normbank": {
+          "updates": 264,
+          "fraction_above_clip1": 0.9810606060606061,
+          "mean_preclip_norm": 5.0114057399050305,
+          "median_preclip_norm": 4.183095455169678,
+          "max_preclip_norm": 25.55879783630371
+        },
+        "normlens": {
+          "updates": 264,
+          "fraction_above_clip1": 0.9696969696969697,
+          "mean_preclip_norm": 2.1937056068669665,
+          "median_preclip_norm": 1.8872158527374268,
+          "max_preclip_norm": 9.98294734954834
+        },
+        "videonorms": {
+          "updates": 222,
+          "fraction_above_clip1": 0.963963963963964,
+          "mean_preclip_norm": 3.694867696277462,
+          "median_preclip_norm": 3.2309123277664185,
+          "max_preclip_norm": 12.321282386779785
+        }
+      }
+    },
+    {
+      "seed": 17,
+      "arm": "mixture",
+      "log_sha256": "689a946efdc1248eda2b28f09b75f7d28afe5ba4263204c71a54dcff1bc6c3b2",
+      "sources": {
+        "normbank": {
+          "updates": 264,
+          "fraction_above_clip1": 0.9924242424242424,
+          "mean_preclip_norm": 5.047310486661665,
+          "median_preclip_norm": 4.3831610679626465,
+          "max_preclip_norm": 24.23297882080078
+        },
+        "normlens": {
+          "updates": 264,
+          "fraction_above_clip1": 0.9848484848484849,
+          "mean_preclip_norm": 2.420371147832184,
+          "median_preclip_norm": 2.2777899503707886,
+          "max_preclip_norm": 5.9953742027282715
+        },
+        "videonorms": {
+          "updates": 222,
+          "fraction_above_clip1": 0.9684684684684685,
+          "mean_preclip_norm": 3.8909425571695104,
+          "median_preclip_norm": 3.171082019805908,
+          "max_preclip_norm": 42.760765075683594
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "curriculum",
+      "log_sha256": "b9d3cb699de7038d42eb45e1e10fc62948206efbe0589c27e63c13eeeeedcee7",
+      "sources": {
+        "normbank": {
+          "updates": 264,
+          "fraction_above_clip1": 0.9924242424242424,
+          "mean_preclip_norm": 4.37779776943904,
+          "median_preclip_norm": 3.8175071477890015,
+          "max_preclip_norm": 24.186498641967773
+        },
+        "normlens": {
+          "updates": 264,
+          "fraction_above_clip1": 0.9696969696969697,
+          "mean_preclip_norm": 2.459503630119743,
+          "median_preclip_norm": 2.1783796548843384,
+          "max_preclip_norm": 10.75741958618164
+        },
+        "videonorms": {
+          "updates": 222,
+          "fraction_above_clip1": 0.9819819819819819,
+          "mean_preclip_norm": 4.207271788437088,
+          "median_preclip_norm": 3.3436461687088013,
+          "max_preclip_norm": 57.758827209472656
+        }
+      }
+    },
+    {
+      "seed": 29,
+      "arm": "mixture",
+      "log_sha256": "ff9a275d5a7afe2725b36db32683f9c537ead808016afcb4f9beb10876093bf2",
+      "sources": {
+        "normbank": {
+          "updates": 264,
+          "fraction_above_clip1": 1,
+          "mean_preclip_norm": 4.238776270638812,
+          "median_preclip_norm": 3.6032317876815796,
+          "max_preclip_norm": 24.13117790222168
+        },
+        "normlens": {
+          "updates": 264,
+          "fraction_above_clip1": 0.9810606060606061,
+          "mean_preclip_norm": 2.2446019952044343,
+          "median_preclip_norm": 2.030547261238098,
+          "max_preclip_norm": 11.67431640625
+        },
+        "videonorms": {
+          "updates": 222,
+          "fraction_above_clip1": 0.9819819819819819,
+          "mean_preclip_norm": 3.231804130582122,
+          "median_preclip_norm": 2.834190845489502,
+          "max_preclip_norm": 16.519927978515625
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "arm": "curriculum",
+      "log_sha256": "469eb1ca9eb195949663eb5a83670bd50d77fa9964d559e41d566d36b4e97ffa",
+      "sources": {
+        "normbank": {
+          "updates": 264,
+          "fraction_above_clip1": 0.9810606060606061,
+          "mean_preclip_norm": 4.330414087596265,
+          "median_preclip_norm": 3.8443890810012817,
+          "max_preclip_norm": 17.819883346557617
+        },
+        "normlens": {
+          "updates": 264,
+          "fraction_above_clip1": 0.9583333333333334,
+          "mean_preclip_norm": 2.3017274290323257,
+          "median_preclip_norm": 2.1245269775390625,
+          "max_preclip_norm": 9.10759449005127
+        },
+        "videonorms": {
+          "updates": 222,
+          "fraction_above_clip1": 0.972972972972973,
+          "mean_preclip_norm": 4.028611140610935,
+          "median_preclip_norm": 3.2181527614593506,
+          "max_preclip_norm": 15.74252986907959
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "arm": "mixture",
+      "log_sha256": "e7d978859affd0cae6181762ae67888bb2618e247b920daf25cc04baaa8dc176",
+      "sources": {
+        "normbank": {
+          "updates": 264,
+          "fraction_above_clip1": 0.9772727272727273,
+          "mean_preclip_norm": 4.63533532258236,
+          "median_preclip_norm": 3.8508338928222656,
+          "max_preclip_norm": 32.45454025268555
+        },
+        "normlens": {
+          "updates": 264,
+          "fraction_above_clip1": 0.9621212121212122,
+          "mean_preclip_norm": 2.287623742087321,
+          "median_preclip_norm": 1.9938017129898071,
+          "max_preclip_norm": 41.94612503051758
+        },
+        "videonorms": {
+          "updates": 222,
+          "fraction_above_clip1": 0.9864864864864865,
+          "mean_preclip_norm": 2.743124210082733,
+          "median_preclip_norm": 2.4200719594955444,
+          "max_preclip_norm": 23.490921020507812
+        }
+      }
+    }
+  ],
+  "clip_fraction_range": [
+    0.9583333333333334,
+    1
+  ],
+  "interpretation": "Frequent clipping is part of frozen optimization, not a causal explanation or grounds for tuning."
+}

@@ -1,0 +1,60 @@
+"""Bounded three-arm observer. Upload requires explicit project-asset approval."""
+import json
+from pathlib import Path
+import modal
+from runtime_probe import image as runtime_image
+ROOT=Path(__file__).resolve().parent
+image=runtime_image.add_local_dir(ROOT/'payload','/payload')
+app=modal.App('srer-attention32-science-v1')
+volume=modal.Volume.from_name('srer-attention32-20261126',create_if_missing=True,version=2)
+def save(path, obj):
+ Path(path).write_text(json.dumps(obj,indent=2)+'\n')
+@app.function(image=image,gpu='L40S',cpu=4,memory=49152,timeout=3000,retries=0,max_containers=1,volumes={'/data':volume})
+def observe():
+ import subprocess,os,time,threading,traceback
+ started=time.monotonic()
+ try:
+  Path('/data/scientific_launch.lock').mkdir()
+  for arm in ('B1','H-T','H-R'):
+   remaining=2850-(time.monotonic()-started)
+   if remaining<120:raise TimeoutError('Insufficient remaining bounded runtime')
+   env=dict(os.environ);env.pop('LD_LIBRARY_PATH',None)
+   with open('/data/'+arm+'.log','w') as log:
+    proc=subprocess.Popen(['python','-u','/payload/worker.py','--config','/payload/'+arm+'.json'],env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True)
+    timer=threading.Timer(min(950,remaining),proc.kill);timer.start()
+    try:
+     for line in proc.stdout:log.write(line);log.flush();print(line,end='',flush=True)
+     code=proc.wait()
+    finally:timer.cancel()
+   save('/data/'+arm+'_exit.json',{'exit_code':code});volume.commit()
+   if code or not Path('/data/outputs',arm,'COMPLETE').exists():raise RuntimeError(arm+' incomplete; preserve attempt')
+  result={'status':'complete','arms':['B1','H-T','H-R'],'seconds':time.monotonic()-started}
+ except Exception:
+  result={'status':'failed','traceback':traceback.format_exc()}
+ save('/data/run_receipt.json',result);volume.commit()
+ return json.dumps(result)
+@app.function(image=image,cpu=2,memory=8192,timeout=5400,retries=0,max_containers=1,volumes={'/data':volume})
+def pipeline():
+ import hashlib,traceback
+ try:
+  Path('/data/pipeline.lock').mkdir()
+  from huggingface_hub import snapshot_download
+  pins=json.loads(Path('/payload/accepted_port/configs/runtime_pins.json').read_text())['model']
+  snapshot_download(pins['repo'],revision=pins['hf_commit_sha'],local_dir='/data/model',allow_patterns=['*.json','*.safetensors'],max_workers=4)
+  for name,digest in {**pins['safetensors_shard_sha256'],'config.json':pins['config_sha256']}.items():
+   h=hashlib.sha256()
+   with open('/data/model/'+name,'rb') as f:
+    for block in iter(lambda:f.read(8388608),b''):h.update(block)
+   if h.hexdigest()!=digest:raise ValueError('Model hash mismatch '+name)
+  save('/data/model_COMPLETE.json',{'revision':pins['hf_commit_sha'],'verified':True});volume.commit()
+  result=json.loads(observe.remote());volume.reload()
+ except Exception:
+  result={'status':'failed','traceback':traceback.format_exc()}
+ save('/data/pipeline_receipt.json',result);volume.commit()
+ return json.dumps(result)
+@app.local_entrypoint()
+def main():
+ (ROOT/'launch.lock').mkdir()
+ result=json.loads(pipeline.remote())
+ save(ROOT/'pipeline_receipt.json',result)
+ print(json.dumps(result,indent=2))
