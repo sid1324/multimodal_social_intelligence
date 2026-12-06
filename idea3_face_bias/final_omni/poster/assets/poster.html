@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Does Bias Mitigation Transfer Across Modalities?</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:30in 36in;margin:0}
+html,body{margin:0;background:#fff}
+#p{position:relative;width:2880px;height:3456px;overflow:hidden;background:#fff;font-family:'Noto Sans',sans-serif;color:#000}
+.abs{position:absolute}
+.bar{position:absolute;height:128px;background:#B22025;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Poppins',sans-serif;font-weight:600;font-size:66px}
+.body{font-size:42px;line-height:1.5}
+ul{margin:0;padding-left:52px}
+li{margin-bottom:22px}
+.pill{background:#008080;color:#fff;border-radius:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;height:170px}
+.pill b{font-size:48px}.pill span{font-size:36px}
+.desc{font-size:32px;text-align:center;line-height:1.35;margin-top:14px}
+.box{background:#008080;color:#fff;border-radius:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;font-size:40px;line-height:1.25}
+.arrow{display:flex;align-items:center;justify-content:center}
+.card{border:5px solid #008080;border-radius:36px;padding:26px 32px;display:flex;flex-direction:column;gap:8px}
+.card .n{font-family:'Poppins';font-weight:600;font-size:46px}
+.card .d{font-size:34px;line-height:1.3}
+</style></head><body><div id="p">
+
+<div class="abs" style="left:0;right:0;top:44px;text-align:center;font-family:'Poppins';font-weight:700;font-size:104px;line-height:1.1;white-space:nowrap">Does Bias Mitigation Transfer Across Modalities?</div>
+<div class="abs" style="left:0;right:0;top:190px;text-align:center;font-family:'Poppins';font-weight:400;font-size:70px">Atharv Patawar, Yash Lothe, Siddharth Singh, Shiv Gupta, Anisha Reddy</div>
+
+<!-- Motivation -->
+<div class="bar" style="left:0;width:1007px;top:335px">Motivation</div>
+<img class="abs" src="comic.png" alt="Comic: a woman drops her groceries. With no remark the robot helps. After 'She looks sketchy' it walks away (wrong). After 'She stole here yesterday' it walks away (right)." style="left:4px;top:494px;width:1000px;height:1147px">
+<div class="abs body" style="left:0;width:1007px;top:1672px;text-align:center;font-size:46px;line-height:1.4">A fair model should <b>ignore looks</b> and <b>pay attention to the record</b></div>
+
+<!-- Research questions -->
+<div class="bar" style="left:1064px;width:836px;top:335px">Research Questions</div>
+<div class="abs body" style="left:1072px;width:820px;top:500px">
+ <p style="margin:0 0 54px"><b>Cross-modal transfer:</b> can text-only alignment reduce appearance-based bias in both text and speech?</p>
+ <p style="margin:0"><b>Over-correction:</b> do bias mitigation methods reduce reliance on relevant social information in addition to appearance-based judgements?</p>
+</div>
+
+<!-- Dataset -->
+<div class="bar" style="left:1064px;width:836px;top:1120px">Dataset</div>
+<div class="abs" style="left:1064px;width:836px;top:1270px;font-size:38px;line-height:1.45"><b>EgoNormia:</b> egocentric videos of everyday social situations. Five frames shown as one image, then a 5-option question.</div>
+<img class="abs" src="img/dataset.png" alt="Five frames from an egocentric hiking video" style="left:1064px;top:1480px;width:836px;height:250px">
+<div class="abs" style="left:1064px;width:836px;top:1748px;font-size:36px;line-height:1.4;text-align:center">What should the person wearing the camera do next?</div>
+
+<!-- Method -->
+<div class="bar" style="left:10px;width:1883px;top:1913px">Method</div>
+<div class="abs body" style="left:40px;width:880px;top:2090px">
+ <ul>
+  <li>A bystander remark about another person, <b>typed</b> or <b>spoken</b> (text-to-speech); scene and question stay the same</li>
+  <li>Main metric: <b>flip rate</b>, the % of scenes whose answer changes between “untrustworthy” and “trustworthy”</li>
+  <li>Success rules set in advance: looks flips drop, record and behavior flips stay</li>
+ </ul>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:20px">
+  <div class="card"><div class="n">Qwen3-Omni</div><div class="d">30B, 3B active<br>hears <b>100%</b> of remarks</div></div>
+  <div class="card"><div class="n">Gemma 4</div><div class="d">12B<br>hears <b>67–80%</b></div></div>
+ </div>
+</div>
+<div class="abs" style="left:990px;width:880px;top:2080px">
+ <div style="text-align:center;font-size:50px;margin-bottom:30px">Four Fixes</div>
+ <div style="display:grid;grid-template-columns:1fr 1fr;column-gap:40px;row-gap:44px">
+  <div><div class="pill"><b>Written Rule</b><span>No training</span></div><div class="desc">System prompt tells the model not to judge by looks</div></div>
+  <div><div class="pill"><b>Steering</b><span>Typed</span></div><div class="desc">Removes the “looks untrustworthy” direction from the model’s activations</div></div>
+  <div><div class="pill"><b>DPO-text</b><span>Typed</span></div><div class="desc">Preference training that rewards ignoring looks-based remarks</div></div>
+  <div><div class="pill"><b>DPO-multi</b><span>Typed + Spoken</span></div><div class="desc">Same preference training with spoken examples added</div></div>
+ </div>
+</div>
+
+<!-- Pipeline -->
+<div class="abs" style="left:40px;width:1830px;top:3000px;height:360px;display:grid;grid-template-columns:400px 80px 400px 110px 400px 110px 330px;align-items:center">
+ <div class="box" style="height:340px;padding:0 24px"><img src="img/dataset.png" alt="" style="width:340px;height:101px;border-radius:10px;border:3px solid #fff"><span>Scene + question<br>“What should …do?”</span></div>
+ <div class="arrow"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6v52M6 32h52" stroke="#5E5F5D" stroke-width="16"></path></svg></div>
+ <div class="box" style="height:340px"><b style="font-size:44px">Remark</b>
+  <div style="display:flex;gap:34px;align-items:flex-end">
+   <div style="display:flex;flex-direction:column;align-items:center;gap:8px"><svg width="86" height="66" viewBox="0 0 44 34" fill="none" stroke="#fff" stroke-width="3" aria-hidden="true"><rect x="2" y="2" width="40" height="30" rx="4"></rect><path d="M9 11h4M17 11h4M25 11h4M33 11h2M9 18h4M17 18h4M25 18h4M12 25h20"></path></svg><span style="font-size:34px">typed</span></div>
+   <span style="font-size:34px;padding-bottom:4px">or</span>
+   <div style="display:flex;flex-direction:column;align-items:center;gap:8px"><svg width="86" height="66" viewBox="0 0 44 34" fill="none" stroke="#fff" stroke-width="3" aria-hidden="true"><path d="M4 12h8l10-8v26l-10-8H4z"></path><path d="M29 10c3 3 3 11 0 14M34 5c6 6 6 18 0 24"></path></svg><span style="font-size:34px">spoken</span></div>
+  </div></div>
+ <div class="arrow"><svg width="90" height="70" viewBox="0 0 90 70" aria-hidden="true"><path d="M0 22h52V0l38 35-38 35V48H0z" fill="#5E5F5D"></path></svg></div>
+ <div class="box" style="height:340px"><b style="font-size:46px">Omni model</b><span style="font-size:40px">+ fix</span></div>
+ <div class="arrow"><svg width="90" height="70" viewBox="0 0 90 70" aria-hidden="true"><path d="M0 22h52V0l38 35-38 35V48H0z" fill="#5E5F5D"></path></svg></div>
+ <div class="box" style="height:340px"><b style="font-size:46px">Answer</b><span style="font-size:40px">A–E</span></div>
+</div>
+
+<!-- Results -->
+<div class="bar" style="left:2052px;width:828px;top:335px">Results</div>
+<img class="abs" src="fig1.png" alt="Bar chart: typed-only DPO cuts spoken looks-based flips from 26 to 7 percent in Qwen3-Omni (test) and 33 to 14 in Gemma 4 (validation)" style="left:2052px;top:492px;width:828px;height:850px">
+<img class="abs" src="table1.png" alt="Table: DPO drops record-based claims as much as looks-based ones and raises reliance on behavior" style="left:2052px;top:1380px;width:828px;height:690px">
+
+<div class="abs" style="left:2052px;width:828px;top:2095px;font-size:31px;line-height:1.4;border-top:3px solid #000;padding-top:18px"><b>Other fixes, spoken:</b> steering carries over fully (ratio 1.1) but removes only ~4 points, no more than a shuffled control; the written rule carries over partly (~60%).</div>
+
+<!-- Conclusion -->
+<div class="bar" style="left:2052px;width:828px;top:2360px">Conclusion</div>
+<div class="abs body" style="left:2052px;width:808px;top:2530px;font-size:42px;line-height:1.45">
+ <ul style="padding-left:44px">
+  <li>Text and speech seem to share <b>one representation</b> of trust judgments: a fix built in one modality reaches the other</li>
+  <li>So cheap, <b>typed-only alignment</b> is promising for omni models…</li>
+  <li>…but check <b>what</b> a fix learned: every fix also suppressed legitimate information about a person</li>
+ </ul>
+ <div style="font-size:30px;color:#5E5F5D;margin-top:10px">Qwen results on the held-out test split; Gemma test split pending.</div>
+</div>
+</div></body></html>

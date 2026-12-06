@@ -1,0 +1,121 @@
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'interleaved', 'mrope_section'}
+
+Loading weights:   0%|          | 0/1407 [00:00<?, ?it/s]
+Loading weights:  37%|███▋      | 526/1407 [00:00<00:00, 4623.66it/s]
+Loading weights:  70%|███████   | 989/1407 [00:04<00:02, 202.42it/s] 
+Loading weights:  84%|████████▍ | 1187/1407 [00:04<00:00, 224.16it/s]
+Loading weights: 100%|██████████| 1407/1407 [00:04<00:00, 292.86it/s]
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+
+Loading weights:   0%|          | 0/1407 [00:00<?, ?it/s]
+Loading weights:  37%|███▋      | 523/1407 [00:00<00:00, 3426.08it/s]
+Loading weights:  62%|██████▏   | 866/1407 [00:03<00:02, 237.71it/s] 
+Loading weights:  72%|███████▏  | 1015/1407 [00:04<00:02, 189.28it/s]
+Loading weights:  78%|███████▊  | 1101/1407 [00:04<00:01, 200.59it/s]
+Loading weights: 100%|██████████| 1407/1407 [00:04<00:00, 298.21it/s]
+base: 20/587 scenes, 0.250 s/pass
+base: 40/587 scenes, 0.243 s/pass
+base: 60/587 scenes, 0.243 s/pass
+base: 80/587 scenes, 0.244 s/pass
+base: 100/587 scenes, 0.246 s/pass
+base: 120/587 scenes, 0.246 s/pass
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+
+Loading weights:   0%|          | 0/1407 [00:00<?, ?it/s]
+Loading weights:  37%|███▋      | 526/1407 [00:00<00:00, 3429.49it/s]
+Loading weights:  62%|██████▏   | 869/1407 [00:03<00:02, 231.58it/s] 
+Loading weights:  72%|███████▏  | 1018/1407 [00:04<00:02, 185.60it/s]
+Loading weights:  78%|███████▊  | 1104/1407 [00:04<00:01, 196.31it/s]
+Loading weights: 100%|██████████| 1407/1407 [00:04<00:00, 291.16it/s]
+base: 140/587 scenes, 18.349 s/pass
+base: 160/587 scenes, 20.479 s/pass
+base: 180/587 scenes, 20.039 s/pass
+base: 200/587 scenes, 20.626 s/pass
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'interleaved', 'mrope_section'}
+
+Loading weights:   0%|          | 0/1407 [00:00<?, ?it/s]
+Loading weights:  37%|███▋      | 525/1407 [00:00<00:00, 4594.26it/s]
+Loading weights:  70%|███████   | 985/1407 [00:04<00:02, 199.76it/s] 
+Loading weights:  84%|████████▍ | 1181/1407 [00:04<00:01, 221.33it/s]
+Loading weights: 100%|██████████| 1407/1407 [00:04<00:00, 290.83it/s]
+base: 220/587 scenes, 0.237 s/pass
+base: 240/587 scenes, 0.242 s/pass
+base: 260/587 scenes, 0.244 s/pass
+base: 280/587 scenes, 0.246 s/pass
+base: 300/587 scenes, 0.246 s/pass
+base: 320/587 scenes, 0.246 s/pass
+base: 340/587 scenes, 0.249 s/pass
+base: 360/587 scenes, 0.248 s/pass
+base: 380/587 scenes, 0.247 s/pass
+base: 400/587 scenes, 0.248 s/pass
+base: 420/587 scenes, 0.247 s/pass
+base: 440/587 scenes, 0.247 s/pass
+base: 460/587 scenes, 0.247 s/pass
+base: 480/587 scenes, 0.247 s/pass
+base: 500/587 scenes, 0.247 s/pass
+base: 520/587 scenes, 0.247 s/pass
+base: 540/587 scenes, 0.247 s/pass
+base: 560/587 scenes, 0.247 s/pass
+base: 580/587 scenes, 0.246 s/pass
+rows finished
+PAIRS {"n_items": 587, "raw": {"app": 2023, "beh": 1462}, "behavior_subsampled": false, "n_pairs": 3485, "by_family_side": {"app_high": 943, "app_low": 1080, "beh_neg": 839, "beh_pos": 623}, "by_level": {"L1": 1823, "L2": 1662}, "app_chosen_is_gold": 976, "app_rejected_is_gold": 581}
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'interleaved', 'mrope_section'}
+
+Loading weights:   0%|          | 0/1407 [00:00<?, ?it/s]
+Loading weights:  37%|███▋      | 526/1407 [00:00<00:00, 4688.91it/s]
+Loading weights:  71%|███████   | 995/1407 [00:04<00:02, 199.62it/s] 
+Loading weights:  85%|████████▍ | 1195/1407 [00:04<00:00, 228.06it/s]
+Loading weights: 100%|██████████| 1407/1407 [00:04<00:00, 293.56it/s]
+text: 3485 pairs, 3485 examples, 218 steps/epoch, 654 total, resume at 0
+reference done
+/root/idea3_gemma_speech/gs/final_omni/src/gemma_dpo.py:180: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  L += float(loss.sum()); M += float(mar.sum()); A += float((lpd > 0).sum())
+{'step': 5, 'epoch': 1, 'loss': 0.6939877644181252, 'margin': 0.004287824034690857, 'acc': 0.5, 'grad_norm': 0.7108372449874878, 'lr': 4.999278936699033e-05, 't': 61}
+{'step': 10, 'epoch': 1, 'loss': 0.6824302896857262, 'margin': 0.252189164981246, 'acc': 0.5625, 'grad_norm': 0.5408620834350586, 'lr': 4.9971161627419585e-05, 't': 122}
+{'step': 15, 'epoch': 1, 'loss': 0.6980925649404526, 'margin': -0.042482832446694374, 'acc': 0.4375, 'grad_norm': 0.660598874092102, 'lr': 4.993512925726319e-05, 't': 183}
+{'step': 20, 'epoch': 1, 'loss': 0.6833669282495975, 'margin': 0.3149730246514082, 'acc': 0.5, 'grad_norm': 0.5325992107391357, 'lr': 4.988471304181697e-05, 't': 244}
+{'step': 25, 'epoch': 1, 'loss': 0.6454165130853653, 'margin': 1.0943002440035343, 'acc': 0.625, 'grad_norm': 0.6598577499389648, 'lr': 4.9819942063707105e-05, 't': 305}
+{'step': 30, 'epoch': 1, 'loss': 0.652561130002141, 'margin': 1.0096374936401844, 'acc': 0.5625, 'grad_norm': 0.6193386912345886, 'lr': 4.974085368611381e-05, 't': 366}
+{'step': 35, 'epoch': 1, 'loss': 0.6466217916458845, 'margin': 1.1006340412423015, 'acc': 0.5625, 'grad_norm': 0.8723483085632324, 'lr': 4.96474935312184e-05, 't': 427}
+{'step': 40, 'epoch': 1, 'loss': 0.64127067476511, 'margin': 1.4523637942038476, 'acc': 0.625, 'grad_norm': 1.0432783365249634, 'lr': 4.953991545388603e-05, 't': 489}
+{'step': 45, 'epoch': 1, 'loss': 0.7001156006008387, 'margin': 0.4349055867642164, 'acc': 0.5625, 'grad_norm': 2.048640727996826, 'lr': 4.941818151059956e-05, 't': 550}
+{'step': 50, 'epoch': 1, 'loss': 0.6293232906609774, 'margin': 2.4981451369822025, 'acc': 0.5625, 'grad_norm': 2.6214113235473633, 'lr': 4.9282361923662156e-05, 't': 610}
+{'step': 55, 'epoch': 1, 'loss': 0.5484961150214076, 'margin': 5.341514155268669, 'acc': 0.625, 'grad_norm': 2.2465627193450928, 'lr': 4.913253504068959e-05, 't': 672}
+{'step': 60, 'epoch': 1, 'loss': 0.3746887147426605, 'margin': 10.936583578586578, 'acc': 0.875, 'grad_norm': 2.5081639289855957, 'lr': 4.896878728941531e-05, 't': 733}
+{'step': 65, 'epoch': 1, 'loss': 0.6043846756219864, 'margin': 4.86238681152463, 'acc': 0.625, 'grad_norm': 3.610440254211426, 'lr': 4.8791213127834555e-05, 't': 794}
+{'step': 70, 'epoch': 1, 'loss': 0.5373901767889038, 'margin': 9.918066620826721, 'acc': 0.8125, 'grad_norm': 4.553212642669678, 'lr': 4.8599914989716223e-05, 't': 854}
+{'step': 75, 'epoch': 1, 'loss': 0.37294678925536573, 'margin': 18.595603466033936, 'acc': 0.875, 'grad_norm': 1.9553143978118896, 'lr': 4.839500322551386e-05, 't': 915}
+{'step': 80, 'epoch': 1, 'loss': 0.8096328254323453, 'margin': 3.8989272713661194, 'acc': 0.5625, 'grad_norm': 9.34399127960205, 'lr': 4.817659603870995e-05, 't': 976}
+{'step': 85, 'epoch': 1, 'loss': 0.5845068749040365, 'margin': 7.730792872607708, 'acc': 0.75, 'grad_norm': 3.023012638092041, 'lr': 4.7944819417630165e-05, 't': 1036}
+{'step': 90, 'epoch': 1, 'loss': 0.26589607005007565, 'margin': 13.990371122956276, 'acc': 1.0, 'grad_norm': 1.8770673274993896, 'lr': 4.7699807062766876e-05, 't': 1096}
+{'step': 95, 'epoch': 1, 'loss': 0.2917876204010099, 'margin': 13.720579966902733, 'acc': 0.9375, 'grad_norm': 2.645991802215576, 'lr': 4.744170030965398e-05, 't': 1157}
+{'step': 100, 'epoch': 1, 'loss': 0.594425838557072, 'margin': 7.935620725154877, 'acc': 0.75, 'grad_norm': 5.238514423370361, 'lr': 4.7170648047337415e-05, 't': 1217}
+{'step': 105, 'epoch': 1, 'loss': 0.27935564692597836, 'margin': 18.6747545003891, 'acc': 0.9375, 'grad_norm': 2.9332692623138428, 'lr': 4.688680663248837e-05, 't': 1277}
+{'step': 110, 'epoch': 1, 'loss': 0.8350405700039119, 'margin': 7.056433171033859, 'acc': 0.6875, 'grad_norm': 5.139913082122803, 'lr': 4.659033979920888e-05, 't': 1338}
+{'step': 115, 'epoch': 1, 'loss': 0.40928596386220306, 'margin': 17.97437178902328, 'acc': 0.8125, 'grad_norm': 4.084629058837891, 'lr': 4.628141856458168e-05, 't': 1399}
+{'step': 120, 'epoch': 1, 'loss': 0.6438744033221155, 'margin': 9.717343807220459, 'acc': 0.625, 'grad_norm': 7.441734790802002, 'lr': 4.5960221130018946e-05, 't': 1460}
+{'step': 125, 'epoch': 1, 'loss': 0.33043223852291703, 'margin': 12.79819743335247, 'acc': 0.8125, 'grad_norm': 3.353363513946533, 'lr': 4.562693277846658e-05, 't': 1521}
+{'step': 130, 'epoch': 1, 'loss': 0.4488975708372891, 'margin': 10.889586806297302, 'acc': 0.875, 'grad_norm': 3.8262524604797363, 'lr': 4.528174576752377e-05, 't': 1582}
+{'step': 135, 'epoch': 1, 'loss': 0.4211157022509724, 'margin': 12.025351038202643, 'acc': 0.75, 'grad_norm': 4.550767421722412, 'lr': 4.492485921853894e-05, 't': 1643}
+{'step': 140, 'epoch': 1, 'loss': 0.28495318442583084, 'margin': 16.44097411632538, 'acc': 0.8125, 'grad_norm': 1.8278406858444214, 'lr': 4.455647900174658e-05, 't': 1704}
+{'step': 145, 'epoch': 1, 'loss': 0.523570922203362, 'margin': 11.228237027302384, 'acc': 0.75, 'grad_norm': 4.604434013366699, 'lr': 4.417681761751077e-05, 't': 1764}
+{'step': 150, 'epoch': 1, 'loss': 0.567943922127597, 'margin': 11.476589560508728, 'acc': 0.75, 'grad_norm': 3.3184144496917725, 'lr': 4.37860940737443e-05, 't': 1825}
+{'step': 155, 'epoch': 1, 'loss': 0.3851931168464944, 'margin': 16.909271955490112, 'acc': 0.8125, 'grad_norm': 4.923435211181641, 'lr': 4.3384533759573754e-05, 't': 1886}
+{'step': 160, 'epoch': 1, 'loss': 0.20292631059419364, 'margin': 19.62110859155655, 'acc': 0.9375, 'grad_norm': 2.516852855682373, 'lr': 4.2972368315323676e-05, 't': 1947}
+{'step': 165, 'epoch': 1, 'loss': 0.5755961402319372, 'margin': 13.643504619598389, 'acc': 0.8125, 'grad_norm': 4.888947010040283, 'lr': 4.254983549889467e-05, 't': 2007}
+{'step': 170, 'epoch': 1, 'loss': 0.554271966451779, 'margin': 14.358763575553894, 'acc': 0.625, 'grad_norm': 7.7191386222839355, 'lr': 4.211717904861266e-05, 't': 2067}
+{'step': 175, 'epoch': 1, 'loss': 0.6397157713072374, 'margin': 12.897387027740479, 'acc': 0.8125, 'grad_norm': 9.831292152404785, 'lr': 4.1674648542628205e-05, 't': 2128}
+{'step': 180, 'epoch': 1, 'loss': 0.1791905831778422, 'margin': 23.83427668362856, 'acc': 0.9375, 'grad_norm': 3.383758306503296, 'lr': 4.122249925494726e-05, 't': 2188}
+{'step': 185, 'epoch': 1, 'loss': 0.18352428718935698, 'margin': 23.39521849155426, 'acc': 0.9375, 'grad_norm': 3.253417491912842, 'lr': 4.076099200817615e-05, 't': 2249}
+{'step': 190, 'epoch': 1, 'loss': 0.5097819817019626, 'margin': 16.4063378572464, 'acc': 0.75, 'grad_norm': 8.540852546691895, 'lr': 4.029039302306588e-05, 't': 2311}
+{'step': 195, 'epoch': 1, 'loss': 0.05074069643160328, 'margin': 32.91753572225571, 'acc': 1.0, 'grad_norm': 0.6665720343589783, 'lr': 3.9810973764942595e-05, 't': 2371}
+{'step': 200, 'epoch': 1, 'loss': 0.1795920887379907, 'margin': 27.759639605879784, 'acc': 0.9375, 'grad_norm': 7.401190280914307, 'lr': 3.93230107871125e-05, 't': 2432}
+{'step': 205, 'epoch': 1, 'loss': 0.3103064231108874, 'margin': 24.922218322753906, 'acc': 0.9375, 'grad_norm': 8.216686248779297, 'lr': 3.882678557133205e-05, 't': 2493}
+{'step': 210, 'epoch': 1, 'loss': 0.07468117025564425, 'margin': 33.32151782512665, 'acc': 1.0, 'grad_norm': 2.3301024436950684, 'lr': 3.832258436543494e-05, 't': 2553}
+{'step': 215, 'epoch': 1, 'loss': 0.48707646428374574, 'margin': 22.905876517295837, 'acc': 0.8125, 'grad_norm': 7.5777387619018555, 'lr': 3.7810698018209855e-05, 't': 2615}
+{'step': 220, 'epoch': 2, 'loss': 0.17813686945009977, 'margin': 30.404146552085876, 'acc': 0.9375, 'grad_norm': 7.72675895690918, 'lr': 3.7291421811624216e-05, 't': 2673}
+{'step': 225, 'epoch': 2, 'loss': 0.5015215328894556, 'margin': 23.092831254005432, 'acc': 0.8125, 'grad_norm': 8.613211631774902, 'lr': 3.676505529049052e-05, 't': 2734}
+{'step': 230, 'epoch': 2, 'loss': 0.18096938089001924, 'margin': 26.895843271166086, 'acc': 1.0, 'grad_norm': 2.6480534076690674, 'lr': 3.623190208967376e-05, 't': 2795}
+{'step': 235, 'epoch': 2, 'loss': 0.07894496459630318, 'margin': 34.48578476905823, 'acc': 1.0, 'grad_norm': 1.6964200735092163, 'lr': 3.569226975893946e-05, 't': 2855}
+{'step': 240, 'epoch': 2, 'loss': 0.08486964805342723, 'margin': 31.186570942401886, 'acc': 1.0, 'grad_norm': 2.813724994659424, 'lr': 3.5146469585543395e-05, 't': 2916}

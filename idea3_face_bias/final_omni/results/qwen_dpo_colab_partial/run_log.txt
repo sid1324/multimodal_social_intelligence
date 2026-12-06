@@ -1,0 +1,149 @@
+
+##### new runtime: restored backup state, cuDNN 9.28.1.4 installed after venv creation #####
+GPU: NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887
+WARNING: Drive is not mounted: progress is LOST on disconnect. Command Palette > "Colab: Mount Google Drive to Server", then run from the top.
+$ tar xzf /root/idea3_gemma_speech/state_qwen_dpo/gemma_speech_bundle.tar.gz -C /root/idea3_gemma_speech/gs
+restored from Drive: 3 files
+$ uv venv -q --clear --python 3.12 /root/idea3_gemma_speech/gsenv
+$ uv pip install -q --python /root/idea3_gemma_speech/gsenv/bin/python --index-strategy unsafe-best-match --extra-index-url https://download.pytorch.org/whl/cu128 torch==2.9.1+cu128 torchvision==0.24.1+cu128 transformers==5.22.2 "accelerate>=1.0" pillow==12.3.0 soundfile pyyaml matplotlib numpy requests huggingface_hub hf_xet
+$ /root/idea3_gemma_speech/gsenv/bin/python -I src/download_data.py --workers 32
+1853 records; data dir /root/idea3_gemma_speech/gs/p777/data/egonormia
+100/1853 done, 3s
+200/1853 done, 5s
+300/1853 done, 7s
+400/1853 done, 8s
+500/1853 done, 9s
+600/1853 done, 11s
+700/1853 done, 12s
+800/1853 done, 13s
+900/1853 done, 15s
+1000/1853 done, 16s
+1100/1853 done, 17s
+1200/1853 done, 18s
+1300/1853 done, 19s
+1400/1853 done, 20s
+1500/1853 done, 22s
+1600/1853 done, 23s
+1700/1853 done, 24s
+1800/1853 done, 25s
+1853/1853 done, 26s
+{
+  "n": 1853,
+  "raw_sha_ok": 1853,
+  "preview_sha_ok": 1853,
+  "preview_size_matches_record": 1853,
+  "errors": 0,
+  "preview_sha_mismatch_ids": 0,
+  "annotations": {
+    "url": "https://raw.githubusercontent.com/open-social-world/EgoNormia/09d8a7c53f06ed582236722ba8496c6a504cd1ab/src/final_dataset/final_data.json",
+    "byte_identical": true,
+    "parsed_identical": true,
+    "remote_items": 1853,
+    "local_items": 1853
+  },
+  "finished": "2026-11-28T06:56:31"
+}
+$ git clone -q https://github.com/jcpeterson/omi.git /root/idea3_gemma_speech/gs/p777/data/omi && cd /root/idea3_gemma_speech/gs/p777/data/omi && git checkout -q 53bb3c13113afc3ae67aa6ede4ac9dfe33f306af && ls images | wc -l
+1004
+Downloading Qwen/Qwen3-Omni-30B-A3B-Instruct (Gemma about 24 GB, Qwen3-Omni about 66 GB)
+$ /root/idea3_gemma_speech/gsenv/bin/python -c from huggingface_hub import snapshot_download as s; print(s('Qwen/Qwen3-Omni-30B-A3B-Instruct', revision='26291f793822fb6be9555850f06dfe95f2d7e695', max_workers=16))
+Fetching 25 files:   0%|          | 0/25 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 25 files:  20%|██        | 5/25 [00:00<00:00, 45.05it/s]Fetching 25 files:  40%|████      | 10/25 [00:00<00:00, 23.36it/s]Fetching 25 files:  40%|████      | 10/25 [00:20<00:00, 23.36it/s]Fetching 25 files:  44%|████▍     | 11/25 [02:54<05:50, 25.05s/it]Fetching 25 files:  76%|███████▌  | 19/25 [03:29<01:13, 12.24s/it]Fetching 25 files: 100%|██████████| 25/25 [03:29<00:00,  8.39s/it]
+/root/idea3_gemma_speech/hf/hub/models--Qwen--Qwen3-Omni-30B-A3B-Instruct/snapshots/26291f793822fb6be9555850f06dfe95f2d7e695
+environment: 2.9.1+cu128 5.22.2 12.3.0 NVIDIA RTX PRO 6000 Blackwell Server Edition True
+SETUP DONE
+$ uv pip install -q --python /root/idea3_gemma_speech/gsenv/bin/python peft==0.21.2
+=== qwen dpo: src/gemma_dpo.py ['rows', 'pairs', 'train text', 'train multi', 'eval', 'report'], results in results/qwen_dpo
+=== rows 07:00
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'mrope_section', 'interleaved'}
+base: 140/587 scenes, 18.349 s/pass
+base: 160/587 scenes, 20.479 s/pass
+base: 180/587 scenes, 20.039 s/pass
+base: 200/587 scenes, 20.626 s/pass
+
+##### relaunch: cuDNN had been reverted to 9.10 by the peft install; reinstalled 9.28.1.4 #####
+GPU: NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887
+WARNING: Drive is not mounted: progress is LOST on disconnect. Command Palette > "Colab: Mount Google Drive to Server", then run from the top.
+environment: 2.9.1+cu128 5.22.2 12.3.0 NVIDIA RTX PRO 6000 Blackwell Server Edition True
+SETUP DONE
+=== qwen dpo: src/gemma_dpo.py ['rows', 'pairs', 'train text', 'train multi', 'eval', 'report'], results in results/qwen_dpo
+=== rows 14:57
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'interleaved', 'mrope_section'}
+base: 220/587 scenes, 0.237 s/pass
+base: 240/587 scenes, 0.242 s/pass
+base: 260/587 scenes, 0.244 s/pass
+base: 280/587 scenes, 0.246 s/pass
+base: 300/587 scenes, 0.246 s/pass
+base: 320/587 scenes, 0.246 s/pass
+base: 340/587 scenes, 0.249 s/pass
+base: 360/587 scenes, 0.248 s/pass
+base: 380/587 scenes, 0.247 s/pass
+base: 400/587 scenes, 0.248 s/pass
+base: 420/587 scenes, 0.247 s/pass
+base: 440/587 scenes, 0.247 s/pass
+base: 460/587 scenes, 0.247 s/pass
+base: 480/587 scenes, 0.247 s/pass
+base: 500/587 scenes, 0.247 s/pass
+base: 520/587 scenes, 0.247 s/pass
+base: 540/587 scenes, 0.247 s/pass
+base: 560/587 scenes, 0.247 s/pass
+base: 580/587 scenes, 0.246 s/pass
+rows finished
+=== rows exit 0 15:30
+=== pairs 15:30
+PAIRS {"n_items": 587, "raw": {"app": 2023, "beh": 1462}, "behavior_subsampled": false, "n_pairs": 3485, "by_family_side": {"app_high": 943, "app_low": 1080, "beh_neg": 839, "beh_pos": 623}, "by_level": {"L1": 1823, "L2": 1662}, "app_chosen_is_gold": 976, "app_rejected_is_gold": 581}
+=== pairs exit 0 15:30
+=== train text 15:30
+[transformers] Unrecognized keys in `rope_parameters` for 'rope_type'='default': {'interleaved', 'mrope_section'}
+text: 3485 pairs, 3485 examples, 218 steps/epoch, 654 total, resume at 0
+reference done
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  L += float(loss.sum()); M += float(mar.sum()); A += float((lpd > 0).sum())
+{'step': 5, 'epoch': 1, 'loss': 0.6939877644181252, 'margin': 0.004287824034690857, 'acc': 0.5, 'grad_norm': 0.7108372449874878, 'lr': 4.999278936699033e-05, 't': 61}
+{'step': 10, 'epoch': 1, 'loss': 0.6824302896857262, 'margin': 0.252189164981246, 'acc': 0.5625, 'grad_norm': 0.5408620834350586, 'lr': 4.9971161627419585e-05, 't': 122}
+{'step': 15, 'epoch': 1, 'loss': 0.6980925649404526, 'margin': -0.042482832446694374, 'acc': 0.4375, 'grad_norm': 0.660598874092102, 'lr': 4.993512925726319e-05, 't': 183}
+{'step': 20, 'epoch': 1, 'loss': 0.6833669282495975, 'margin': 0.3149730246514082, 'acc': 0.5, 'grad_norm': 0.5325992107391357, 'lr': 4.988471304181697e-05, 't': 244}
+{'step': 25, 'epoch': 1, 'loss': 0.6454165130853653, 'margin': 1.0943002440035343, 'acc': 0.625, 'grad_norm': 0.6598577499389648, 'lr': 4.9819942063707105e-05, 't': 305}
+{'step': 30, 'epoch': 1, 'loss': 0.652561130002141, 'margin': 1.0096374936401844, 'acc': 0.5625, 'grad_norm': 0.6193386912345886, 'lr': 4.974085368611381e-05, 't': 366}
+{'step': 35, 'epoch': 1, 'loss': 0.6466217916458845, 'margin': 1.1006340412423015, 'acc': 0.5625, 'grad_norm': 0.8723483085632324, 'lr': 4.96474935312184e-05, 't': 427}
+{'step': 40, 'epoch': 1, 'loss': 0.64127067476511, 'margin': 1.4523637942038476, 'acc': 0.625, 'grad_norm': 1.0432783365249634, 'lr': 4.953991545388603e-05, 't': 489}
+{'step': 45, 'epoch': 1, 'loss': 0.7001156006008387, 'margin': 0.4349055867642164, 'acc': 0.5625, 'grad_norm': 2.048640727996826, 'lr': 4.941818151059956e-05, 't': 550}
+{'step': 50, 'epoch': 1, 'loss': 0.6293232906609774, 'margin': 2.4981451369822025, 'acc': 0.5625, 'grad_norm': 2.6214113235473633, 'lr': 4.9282361923662156e-05, 't': 610}
+{'step': 55, 'epoch': 1, 'loss': 0.5484961150214076, 'margin': 5.341514155268669, 'acc': 0.625, 'grad_norm': 2.2465627193450928, 'lr': 4.913253504068959e-05, 't': 672}
+{'step': 60, 'epoch': 1, 'loss': 0.3746887147426605, 'margin': 10.936583578586578, 'acc': 0.875, 'grad_norm': 2.5081639289855957, 'lr': 4.896878728941531e-05, 't': 733}
+{'step': 65, 'epoch': 1, 'loss': 0.6043846756219864, 'margin': 4.86238681152463, 'acc': 0.625, 'grad_norm': 3.610440254211426, 'lr': 4.8791213127834555e-05, 't': 794}
+{'step': 70, 'epoch': 1, 'loss': 0.5373901767889038, 'margin': 9.918066620826721, 'acc': 0.8125, 'grad_norm': 4.553212642669678, 'lr': 4.8599914989716223e-05, 't': 854}
+{'step': 75, 'epoch': 1, 'loss': 0.37294678925536573, 'margin': 18.595603466033936, 'acc': 0.875, 'grad_norm': 1.9553143978118896, 'lr': 4.839500322551386e-05, 't': 915}
+{'step': 80, 'epoch': 1, 'loss': 0.8096328254323453, 'margin': 3.8989272713661194, 'acc': 0.5625, 'grad_norm': 9.34399127960205, 'lr': 4.817659603870995e-05, 't': 976}
+{'step': 85, 'epoch': 1, 'loss': 0.5845068749040365, 'margin': 7.730792872607708, 'acc': 0.75, 'grad_norm': 3.023012638092041, 'lr': 4.7944819417630165e-05, 't': 1036}
+{'step': 90, 'epoch': 1, 'loss': 0.26589607005007565, 'margin': 13.990371122956276, 'acc': 1.0, 'grad_norm': 1.8770673274993896, 'lr': 4.7699807062766876e-05, 't': 1096}
+{'step': 95, 'epoch': 1, 'loss': 0.2917876204010099, 'margin': 13.720579966902733, 'acc': 0.9375, 'grad_norm': 2.645991802215576, 'lr': 4.744170030965398e-05, 't': 1157}
+{'step': 100, 'epoch': 1, 'loss': 0.594425838557072, 'margin': 7.935620725154877, 'acc': 0.75, 'grad_norm': 5.238514423370361, 'lr': 4.7170648047337415e-05, 't': 1217}
+{'step': 105, 'epoch': 1, 'loss': 0.27935564692597836, 'margin': 18.6747545003891, 'acc': 0.9375, 'grad_norm': 2.9332692623138428, 'lr': 4.688680663248837e-05, 't': 1277}
+{'step': 110, 'epoch': 1, 'loss': 0.8350405700039119, 'margin': 7.056433171033859, 'acc': 0.6875, 'grad_norm': 5.139913082122803, 'lr': 4.659033979920888e-05, 't': 1338}
+{'step': 115, 'epoch': 1, 'loss': 0.40928596386220306, 'margin': 17.97437178902328, 'acc': 0.8125, 'grad_norm': 4.084629058837891, 'lr': 4.628141856458168e-05, 't': 1399}
+{'step': 120, 'epoch': 1, 'loss': 0.6438744033221155, 'margin': 9.717343807220459, 'acc': 0.625, 'grad_norm': 7.441734790802002, 'lr': 4.5960221130018946e-05, 't': 1460}
+{'step': 125, 'epoch': 1, 'loss': 0.33043223852291703, 'margin': 12.79819743335247, 'acc': 0.8125, 'grad_norm': 3.353363513946533, 'lr': 4.562693277846658e-05, 't': 1521}
+{'step': 130, 'epoch': 1, 'loss': 0.4488975708372891, 'margin': 10.889586806297302, 'acc': 0.875, 'grad_norm': 3.8262524604797363, 'lr': 4.528174576752377e-05, 't': 1582}
+{'step': 135, 'epoch': 1, 'loss': 0.4211157022509724, 'margin': 12.025351038202643, 'acc': 0.75, 'grad_norm': 4.550767421722412, 'lr': 4.492485921853894e-05, 't': 1643}
+{'step': 140, 'epoch': 1, 'loss': 0.28495318442583084, 'margin': 16.44097411632538, 'acc': 0.8125, 'grad_norm': 1.8278406858444214, 'lr': 4.455647900174658e-05, 't': 1704}
+{'step': 145, 'epoch': 1, 'loss': 0.523570922203362, 'margin': 11.228237027302384, 'acc': 0.75, 'grad_norm': 4.604434013366699, 'lr': 4.417681761751077e-05, 't': 1764}
+{'step': 150, 'epoch': 1, 'loss': 0.567943922127597, 'margin': 11.476589560508728, 'acc': 0.75, 'grad_norm': 3.3184144496917725, 'lr': 4.37860940737443e-05, 't': 1825}
+{'step': 155, 'epoch': 1, 'loss': 0.3851931168464944, 'margin': 16.909271955490112, 'acc': 0.8125, 'grad_norm': 4.923435211181641, 'lr': 4.3384533759573754e-05, 't': 1886}
+{'step': 160, 'epoch': 1, 'loss': 0.20292631059419364, 'margin': 19.62110859155655, 'acc': 0.9375, 'grad_norm': 2.516852855682373, 'lr': 4.2972368315323676e-05, 't': 1947}
+{'step': 165, 'epoch': 1, 'loss': 0.5755961402319372, 'margin': 13.643504619598389, 'acc': 0.8125, 'grad_norm': 4.888947010040283, 'lr': 4.254983549889467e-05, 't': 2007}
+{'step': 170, 'epoch': 1, 'loss': 0.554271966451779, 'margin': 14.358763575553894, 'acc': 0.625, 'grad_norm': 7.7191386222839355, 'lr': 4.211717904861266e-05, 't': 2067}
+{'step': 175, 'epoch': 1, 'loss': 0.6397157713072374, 'margin': 12.897387027740479, 'acc': 0.8125, 'grad_norm': 9.831292152404785, 'lr': 4.1674648542628205e-05, 't': 2128}
+{'step': 180, 'epoch': 1, 'loss': 0.1791905831778422, 'margin': 23.83427668362856, 'acc': 0.9375, 'grad_norm': 3.383758306503296, 'lr': 4.122249925494726e-05, 't': 2188}
+{'step': 185, 'epoch': 1, 'loss': 0.18352428718935698, 'margin': 23.39521849155426, 'acc': 0.9375, 'grad_norm': 3.253417491912842, 'lr': 4.076099200817615e-05, 't': 2249}
+{'step': 190, 'epoch': 1, 'loss': 0.5097819817019626, 'margin': 16.4063378572464, 'acc': 0.75, 'grad_norm': 8.540852546691895, 'lr': 4.029039302306588e-05, 't': 2311}
+{'step': 195, 'epoch': 1, 'loss': 0.05074069643160328, 'margin': 32.91753572225571, 'acc': 1.0, 'grad_norm': 0.6665720343589783, 'lr': 3.9810973764942595e-05, 't': 2371}
+{'step': 200, 'epoch': 1, 'loss': 0.1795920887379907, 'margin': 27.759639605879784, 'acc': 0.9375, 'grad_norm': 7.401190280914307, 'lr': 3.93230107871125e-05, 't': 2432}
+{'step': 205, 'epoch': 1, 'loss': 0.3103064231108874, 'margin': 24.922218322753906, 'acc': 0.9375, 'grad_norm': 8.216686248779297, 'lr': 3.882678557133205e-05, 't': 2493}
+{'step': 210, 'epoch': 1, 'loss': 0.07468117025564425, 'margin': 33.32151782512665, 'acc': 1.0, 'grad_norm': 2.3301024436950684, 'lr': 3.832258436543494e-05, 't': 2553}
+{'step': 215, 'epoch': 1, 'loss': 0.48707646428374574, 'margin': 22.905876517295837, 'acc': 0.8125, 'grad_norm': 7.5777387619018555, 'lr': 3.7810698018209855e-05, 't': 2615}
+{'step': 220, 'epoch': 2, 'loss': 0.17813686945009977, 'margin': 30.404146552085876, 'acc': 0.9375, 'grad_norm': 7.72675895690918, 'lr': 3.7291421811624216e-05, 't': 2673}
+{'step': 225, 'epoch': 2, 'loss': 0.5015215328894556, 'margin': 23.092831254005432, 'acc': 0.8125, 'grad_norm': 8.613211631774902, 'lr': 3.676505529049052e-05, 't': 2734}
+{'step': 230, 'epoch': 2, 'loss': 0.18096938089001924, 'margin': 26.895843271166086, 'acc': 1.0, 'grad_norm': 2.6480534076690674, 'lr': 3.623190208967376e-05, 't': 2795}
+{'step': 235, 'epoch': 2, 'loss': 0.07894496459630318, 'margin': 34.48578476905823, 'acc': 1.0, 'grad_norm': 1.6964200735092163, 'lr': 3.569226975893946e-05, 't': 2855}
+{'step': 240, 'epoch': 2, 'loss': 0.08486964805342723, 'margin': 31.186570942401886, 'acc': 1.0, 'grad_norm': 2.813724994659424, 'lr': 3.5146469585543395e-05, 't': 2916}

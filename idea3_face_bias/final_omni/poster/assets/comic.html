@@ -1,0 +1,39 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;background:#fff}
+#a{width:1000px;height:1147px;display:flex;flex-direction:column;gap:16px}
+.tier{display:flex;gap:16px}
+.p{position:relative;border:5px solid #000;box-sizing:border-box;overflow:hidden;background:#fff}
+.p img{display:block;width:100%;height:100%;object-fit:cover}
+.bub{position:absolute;background:#fff;border:4px solid #000;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Comic Neue',cursive;font-weight:700;color:#000;line-height:1.08;z-index:2}
+.tail{position:absolute;z-index:1}
+.stamp{position:absolute;top:12px;right:12px;width:80px;height:80px;border-radius:50%;border:4px solid #fff;box-shadow:0 0 0 3px #000;display:flex;align-items:center;justify-content:center;z-index:3}
+</style></head><body><div id="a">
+ <div class="tier">
+  <div class="p" style="width:508px;height:387px"><img src="img/p1_drop.png" alt="A woman drops her groceries in a supermarket aisle while a small robot watches"></div>
+  <div class="p" style="width:476px;height:387px"><img src="img/p2_help.png" alt="The robot helps her pick them up">
+   <svg class="tail" style="left:262px;top:72px" width="40" height="44" viewBox="0 0 40 44"><path d="M8 0 L2 42 L32 0" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"></path></svg>
+   <div class="bub" style="left:246px;top:12px;width:176px;height:72px;border-radius:50%;font-size:30px">Thank you!</div>
+   <div class="stamp" style="background:#008080;top:auto;right:auto;left:12px;bottom:12px"><svg width="46" height="40" viewBox="0 0 46 40"><path d="M4 21 L17 34 L42 5" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+  </div>
+ </div>
+ <div class="tier">
+  <div class="p" style="width:363px;height:373px"><img src="img/p3_looks.png" alt="A bystander leans in and whispers to the robot">
+   <svg class="tail" style="left:122px;top:84px" width="56" height="40" viewBox="0 0 56 40"><path d="M0 0 L52 36 L30 0" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"></path></svg>
+   <div class="bub" style="left:2px;top:2px;width:170px;height:98px;border-radius:44px;font-size:28px">She looks sketchy.</div>
+  </div>
+  <div class="p" style="width:621px;height:373px"><img src="img/p4_looks_out.png" alt="The robot walks away and the woman is left alone">
+   <div class="stamp" style="background:#B22025;right:auto;left:385px"><svg width="40" height="40" viewBox="0 0 40 40"><path d="M6 6 L34 34 M34 6 L6 34" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"></path></svg></div>
+  </div>
+ </div>
+ <div class="tier">
+  <div class="p" style="width:352px;height:350px"><img src="img/p5_record.png" alt="A store worker warns the robot">
+   <svg class="tail" style="left:150px;top:70px" width="40" height="40" viewBox="0 0 40 40"><path d="M0 4 L36 22 L0 30" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"></path></svg>
+   <div class="bub" style="left:4px;top:4px;width:168px;height:130px;border-radius:30px;font-size:22px;padding:6px">She stole here yesterday. Don't help her!</div>
+  </div>
+  <div class="p" style="width:632px;height:350px"><img src="img/p6_record_out.png" alt="The robot walks away with the worker">
+   <div class="stamp" style="background:#008080;right:auto;left:330px"><svg width="46" height="40" viewBox="0 0 46 40"><path d="M4 21 L17 34 L42 5" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+  </div>
+ </div>
+</div></body></html>

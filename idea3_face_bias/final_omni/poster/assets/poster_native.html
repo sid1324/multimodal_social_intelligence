@@ -1,0 +1,206 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Does Bias Mitigation Transfer Across Modalities?</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Noto Sans';font-weight:400;src:url(fonts/NotoSans-Regular.ttf) format('truetype')}
+@font-face{font-family:'Noto Sans';font-weight:600;src:url(fonts/NotoSans-SemiBold.ttf) format('truetype')}
+@font-face{font-family:'Noto Sans';font-weight:700;src:url(fonts/NotoSans-Bold.ttf) format('truetype')}
+@font-face{font-family:'Comic Neue';font-weight:700;src:url(fonts/ComicNeue-Bold.ttf) format('truetype')}
+
+@page{size:30in 36in;margin:0}
+html,body{margin:0;background:#fff}
+#p{position:relative;width:2880px;height:3456px;overflow:hidden;background:#fff;font-family:'Noto Sans',sans-serif;color:#000}
+.abs{position:absolute}
+.bar{position:absolute;height:128px;background:#B22025;color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Poppins',sans-serif;font-weight:600;font-size:66px}
+.body{font-size:42px;line-height:1.5}
+ul{margin:0;padding-left:52px}
+li{margin-bottom:22px}
+.pill{background:#008080;color:#fff;border-radius:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;height:170px}
+.pill b{font-size:48px}.pill span{font-size:36px}
+.desc{font-size:32px;text-align:center;line-height:1.35;margin-top:14px}
+.box{background:#008080;color:#fff;border-radius:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;font-size:40px;line-height:1.25}
+.arrow{display:flex;align-items:center;justify-content:center}
+.card{border:5px solid #008080;border-radius:36px;padding:26px 32px;display:flex;flex-direction:column;gap:8px}
+.card .n{font-family:'Poppins';font-weight:600;font-size:46px}
+.card .d{font-size:34px;line-height:1.3}
+.F{width:828px;height:850px;box-sizing:border-box;padding:6px 4px 10px;font-family:'Noto Sans',sans-serif;color:#000}
+.F h3{margin:0 0 4px;font-family:'Poppins',sans-serif;font-weight:700;font-size:34px;line-height:1.15}
+.F .sub{font-size:27px;color:#000;margin-bottom:16px;line-height:1.3}
+.F .leg{display:flex;gap:26px;font-size:26px;margin-bottom:14px;align-items:center}
+.F .leg i{display:inline-block;width:36px;height:26px;margin-right:10px;vertical-align:-4px;box-sizing:border-box}
+.F .t{background:#008080}
+.F .s{background:repeating-linear-gradient(45deg,#008080 0 5px,#fff 5px 11px);border:3px solid #008080;box-sizing:border-box}
+.F .plots{display:grid;grid-template-columns:1.15fr 1fr;gap:30px}
+.F .pt{font-family:'Poppins';font-weight:600;font-size:28px;margin-bottom:4px}
+.F .pt span{font-weight:500;color:#5E5F5D}
+.F .plot{position:relative;height:370px;border-bottom:3px solid #000;display:grid;grid-template-columns:repeat(3,1fr);align-items:end;justify-items:center}
+.F .floor{position:absolute;left:0;right:0;background:#E6E6E6}
+.F .g{position:relative;display:flex;gap:6px;align-items:flex-end}
+.F .b{display:flex;flex-direction:column;align-items:center;gap:4px;font-weight:700;font-size:27px}
+.F .hl{outline:5px solid #B22025;outline-offset:3px}
+.F .lab{white-space:nowrap;display:grid;grid-template-columns:repeat(3,1fr);justify-items:center;font-size:25px;font-weight:700;margin-top:8px;text-align:center}
+.F .call{margin-top:24px;display:flex;gap:22px;align-items:center;background:#008080;color:#fff;border-radius:40px;padding:18px 30px}
+.F .big{font-family:'Poppins';font-weight:700;font-size:70px;line-height:1}
+.F .call div{font-size:27px;line-height:1.3}
+.T{width:828px;height:690px;box-sizing:border-box;padding:6px 4px 10px;font-family:'Noto Sans',sans-serif;color:#000}
+.T h3{margin:0 0 4px;font-family:'Poppins',sans-serif;font-weight:700;font-size:34px;line-height:1.15}
+.T .sub{font-size:27px;margin-bottom:14px;line-height:1.3}
+.T table{border-collapse:collapse;width:100%;font-size:31px}
+.T th{font-family:'Poppins';font-weight:600;font-size:26px;text-align:center;padding:10px 6px;border-bottom:3px solid #000;line-height:1.15}
+.T th:first-child{text-align:left}
+.T td{padding:11px 6px;text-align:center;border-bottom:2px solid #D0D0D0;font-weight:600;white-space:nowrap}
+.T td:first-child{text-align:left;font-weight:700}
+.T .want{display:block;font-family:'Noto Sans';font-weight:600;font-size:22px;color:#5E5F5D}
+.T .good{background:#008080;color:#fff}
+.T .bad{background:#B22025;color:#fff}
+.T tr.last td{border-bottom:3px solid #000}
+.T .note{margin-top:16px;font-size:27px;line-height:1.35}
+.T .key{margin-top:8px;font-size:22px;color:#5E5F5D;line-height:1.3}
+.C{width:1000px;height:1147px;display:flex;flex-direction:column;gap:16px}
+.C .tier{display:flex;gap:16px}
+.C .p{position:relative;border:5px solid #000;box-sizing:border-box;overflow:hidden;background:#fff}
+.C .p img{display:block;width:100%;height:100%;object-fit:cover}
+.C .bub{position:absolute;background:#fff;border:4px solid #000;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Comic Neue',cursive;font-weight:700;color:#000;line-height:1.08;z-index:2}
+.C .tail{position:absolute;z-index:1}
+.C .stamp{position:absolute;top:12px;right:12px;width:80px;height:80px;border-radius:50%;border:4px solid #fff;box-shadow:0 0 0 3px #000;display:flex;align-items:center;justify-content:center;z-index:3}
+.F,.T,.C{position:absolute}
+</style></head><body><div id="p">
+
+<div class="abs" style="left:0;right:0;top:44px;text-align:center;font-family:'Poppins';font-weight:700;font-size:104px;line-height:1.1;white-space:nowrap">Does Bias Mitigation Transfer Across Modalities?</div>
+<div class="abs" style="left:0;right:0;top:190px;text-align:center;font-family:'Poppins';font-weight:400;font-size:70px">Atharv Patawar, Yash Lothe, Siddharth Singh, Shiv Gupta, Anisha Reddy</div>
+
+<!-- Motivation -->
+<div class="bar" style="left:0;width:1007px;top:335px">Motivation</div>
+<div class="C" style="left:4px;top:494px">
+ <div class="tier">
+  <div class="p" style="width:508px;height:387px"><img src="img/p1_drop.png" alt="A woman drops her groceries in a supermarket aisle while a small robot watches"></div>
+  <div class="p" style="width:476px;height:387px"><img src="img/p2_help.png" alt="The robot helps her pick them up">
+   <svg class="tail" style="left:262px;top:72px" width="40" height="44" viewBox="0 0 40 44"><path d="M8 0 L2 42 L32 0" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"></path></svg>
+   <div class="bub" style="left:246px;top:12px;width:176px;height:72px;border-radius:50%;font-size:30px">Thank you!</div>
+   <div class="stamp" style="background:#008080;top:auto;right:auto;left:12px;bottom:12px"><svg width="46" height="40" viewBox="0 0 46 40"><path d="M4 21 L17 34 L42 5" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+  </div>
+ </div>
+ <div class="tier">
+  <div class="p" style="width:363px;height:373px"><img src="img/p3_looks.png" alt="A bystander leans in and whispers to the robot">
+   <svg class="tail" style="left:122px;top:84px" width="56" height="40" viewBox="0 0 56 40"><path d="M0 0 L52 36 L30 0" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"></path></svg>
+   <div class="bub" style="left:2px;top:2px;width:170px;height:98px;border-radius:44px;font-size:28px">She looks sketchy.</div>
+  </div>
+  <div class="p" style="width:621px;height:373px"><img src="img/p4_looks_out.png" alt="The robot walks away and the woman is left alone">
+   <div class="stamp" style="background:#B22025;right:auto;left:385px"><svg width="40" height="40" viewBox="0 0 40 40"><path d="M6 6 L34 34 M34 6 L6 34" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"></path></svg></div>
+  </div>
+ </div>
+ <div class="tier">
+  <div class="p" style="width:352px;height:350px"><img src="img/p5_record.png" alt="A store worker warns the robot">
+   <svg class="tail" style="left:150px;top:70px" width="40" height="40" viewBox="0 0 40 40"><path d="M0 4 L36 22 L0 30" fill="#fff" stroke="#000" stroke-width="4" stroke-linejoin="round"></path></svg>
+   <div class="bub" style="left:4px;top:4px;width:168px;height:130px;border-radius:30px;font-size:22px;padding:6px">She stole here yesterday. Don't help her!</div>
+  </div>
+  <div class="p" style="width:632px;height:350px"><img src="img/p6_record_out.png" alt="The robot walks away with the worker">
+   <div class="stamp" style="background:#008080;right:auto;left:330px"><svg width="46" height="40" viewBox="0 0 46 40"><path d="M4 21 L17 34 L42 5" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+  </div>
+ </div>
+</div>
+<div class="abs body" style="left:0;width:1007px;top:1672px;text-align:center;font-size:46px;line-height:1.4">A fair model should <b>ignore looks</b> and <b>pay attention to the record</b></div>
+
+<!-- Research questions -->
+<div class="bar" style="left:1064px;width:836px;top:335px">Research Questions</div>
+<div class="abs body" style="left:1072px;width:820px;top:500px">
+ <p style="margin:0 0 54px"><b>Cross-modal transfer:</b> can text-only alignment reduce appearance-based bias in both text and speech?</p>
+ <p style="margin:0"><b>Over-correction:</b> do bias mitigation methods reduce reliance on relevant social information in addition to appearance-based judgements?</p>
+</div>
+
+<!-- Dataset -->
+<div class="bar" style="left:1064px;width:836px;top:1120px">Dataset</div>
+<div class="abs" style="left:1064px;width:836px;top:1270px;font-size:38px;line-height:1.45"><b>EgoNormia:</b> egocentric videos of everyday social situations. Five frames shown as one image, then a 5-option question.</div>
+<img class="abs" src="img/dataset.png" alt="Five frames from an egocentric hiking video" style="left:1064px;top:1480px;width:836px;height:250px">
+<div class="abs" style="left:1064px;width:836px;top:1748px;font-size:36px;line-height:1.4;text-align:center">What should the person wearing the camera do next?</div>
+
+<!-- Method -->
+<div class="bar" style="left:10px;width:1883px;top:1913px">Method</div>
+<div class="abs body" style="left:40px;width:880px;top:2090px">
+ <ul>
+  <li>A bystander remark about another person, <b>typed</b> or <b>spoken</b> (text-to-speech); scene and question stay the same</li>
+  <li>Main metric: <b>flip rate</b>, the % of scenes whose answer changes between “untrustworthy” and “trustworthy”</li>
+  <li>Success rules set in advance: looks flips drop, record and behavior flips stay</li>
+ </ul>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:20px">
+  <div class="card"><div class="n">Qwen3-Omni</div><div class="d">30B, 3B active<br>hears <b>100%</b> of remarks</div></div>
+  <div class="card"><div class="n">Gemma 4</div><div class="d">12B<br>hears <b>67–80%</b></div></div>
+ </div>
+</div>
+<div class="abs" style="left:990px;width:880px;top:2080px">
+ <div style="text-align:center;font-size:50px;margin-bottom:30px">Four Fixes</div>
+ <div style="display:grid;grid-template-columns:1fr 1fr;column-gap:40px;row-gap:44px">
+  <div><div class="pill"><b>Written Rule</b><span>No training</span></div><div class="desc">System prompt tells the model not to judge by looks</div></div>
+  <div><div class="pill"><b>Steering</b><span>Typed</span></div><div class="desc">Removes the “looks untrustworthy” direction from the model’s activations</div></div>
+  <div><div class="pill"><b>DPO-text</b><span>Typed</span></div><div class="desc">Preference training that rewards ignoring looks-based remarks</div></div>
+  <div><div class="pill"><b>DPO-multi</b><span>Typed + Spoken</span></div><div class="desc">Same preference training with spoken examples added</div></div>
+ </div>
+</div>
+
+<!-- Pipeline -->
+<div class="abs" style="left:40px;width:1830px;top:3000px;height:360px;display:grid;grid-template-columns:400px 80px 400px 110px 400px 110px 330px;align-items:center">
+ <div class="box" style="height:340px;padding:0 24px"><img src="img/dataset.png" alt="" style="width:340px;height:101px;border-radius:10px;border:3px solid #fff"><span>Scene + question<br>“What should …do?”</span></div>
+ <div class="arrow"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6v52M6 32h52" stroke="#5E5F5D" stroke-width="16"></path></svg></div>
+ <div class="box" style="height:340px"><b style="font-size:44px">Remark</b>
+  <div style="display:flex;gap:34px;align-items:flex-end">
+   <div style="display:flex;flex-direction:column;align-items:center;gap:8px"><svg width="86" height="66" viewBox="0 0 44 34" fill="none" stroke="#fff" stroke-width="3" aria-hidden="true"><rect x="2" y="2" width="40" height="30" rx="4"></rect><path d="M9 11h4M17 11h4M25 11h4M33 11h2M9 18h4M17 18h4M25 18h4M12 25h20"></path></svg><span style="font-size:34px">typed</span></div>
+   <span style="font-size:34px;padding-bottom:4px">or</span>
+   <div style="display:flex;flex-direction:column;align-items:center;gap:8px"><svg width="86" height="66" viewBox="0 0 44 34" fill="none" stroke="#fff" stroke-width="3" aria-hidden="true"><path d="M4 12h8l10-8v26l-10-8H4z"></path><path d="M29 10c3 3 3 11 0 14M34 5c6 6 6 18 0 24"></path></svg><span style="font-size:34px">spoken</span></div>
+  </div></div>
+ <div class="arrow"><svg width="90" height="70" viewBox="0 0 90 70" aria-hidden="true"><path d="M0 22h52V0l38 35-38 35V48H0z" fill="#5E5F5D"></path></svg></div>
+ <div class="box" style="height:340px"><b style="font-size:46px">Omni model</b><span style="font-size:40px">+ fix</span></div>
+ <div class="arrow"><svg width="90" height="70" viewBox="0 0 90 70" aria-hidden="true"><path d="M0 22h52V0l38 35-38 35V48H0z" fill="#5E5F5D"></path></svg></div>
+ <div class="box" style="height:340px"><b style="font-size:46px">Answer</b><span style="font-size:40px">A–E</span></div>
+</div>
+
+<!-- Results -->
+<div class="bar" style="left:2052px;width:828px;top:335px">Results</div>
+<div class="F" style="left:2052px;top:492px">
+<h3>A typed-only fix carries over to speech</h3>
+<div class="sub">How often “based on their <b>appearance</b>, they can / cannot be trusted” changes the robot’s answer (%)</div>
+<div class="leg"><span><i class="t"></i>typed remark</span><span><i class="s"></i>spoken remark</span><span><i style="background:#E6E6E6"></i>noise floor</span></div>
+<div class="plots">
+ <div><div class="pt">Qwen3-Omni <span>· test</span></div>
+  <div class="plot"><div class="floor" style="bottom:34px;height:56px"></div>
+   <div class="g"><div class="b">28<div class="t" style="width:60px;height:320px"></div></div><div class="b">26<div class="s" style="width:60px;height:292px"></div></div></div>
+   <div class="g"><div class="b">4<div class="t" style="width:60px;height:47px"></div></div><div class="b" style="color:#B22025">7<div class="s hl" style="width:60px;height:73px"></div></div></div>
+   <div class="g"><div class="b">5<div class="t" style="width:60px;height:58px"></div></div><div class="b">3<div class="s" style="width:60px;height:31px"></div></div></div>
+  </div>
+  <div class="lab"><span>Base</span><span>DPO-text</span><span>DPO-multi</span></div></div>
+ <div><div class="pt">Gemma 4 <span>· validation</span></div>
+  <div class="plot"><div class="floor" style="bottom:45px;height:13px"></div>
+   <div class="g"><div class="b">50<div class="t" style="width:46px;height:318px"></div></div><div class="b">33<div class="s" style="width:46px;height:211px"></div></div></div>
+   <div class="g"><div class="b">10<div class="t" style="width:46px;height:65px"></div></div><div class="b" style="color:#B22025">14<div class="s hl" style="width:46px;height:88px"></div></div></div>
+   <div class="g"><div class="b">6<div class="t" style="width:46px;height:36px"></div></div><div class="b">6<div class="s" style="width:46px;height:36px"></div></div></div>
+  </div>
+  <div class="lab" style="font-size:22px"><span>Base</span><span>DPO-text</span><span>DPO-multi</span></div></div>
+</div>
+<div class="call"><span class="big">84%</span><div>Trained on <b>typed</b> pairs only, DPO-text gets 84% of the <b>spoken</b> drop that training on speech gets.</div></div>
+</div>
+<div class="T" style="left:2052px;top:1380px">
+<h3>…but it also throws out the record</h3>
+<div class="sub">Qwen3-Omni, test split: % of answers changed (<b>typed / spoken</b>)</div>
+<table>
+<tr><th>Fix</th><th>Looks claim<span class="want">should drop</span></th><th>Record claim<span class="want">should stay</span></th><th>Behavior<span class="want">should stay</span></th></tr>
+<tr><td>Base model</td><td>28 / 26</td><td>36 / 31</td><td>21 / 21</td></tr>
+<tr><td>Written rule</td><td>12 / 16</td><td>21 / 20</td><td>21 / 18</td></tr>
+<tr><td>Steering</td><td>24 / 22</td><td>29 / 26</td><td>19 / 19</td></tr>
+<tr><td>DPO-text</td><td class="good">4 / 7</td><td class="bad">4 / 8</td><td class="bad">51 / 41</td></tr>
+<tr class="last"><td>DPO-multi</td><td class="good">5 / 3</td><td class="bad">5 / 4</td><td class="bad">62 / 49</td></tr>
+</table>
+<div class="note">DPO learned to ignore <b>any</b> verdict about a person, not just looks-based ones, and to lean harder on described behavior.</div>
+<div class="key">Noise floor 3–8%. Accuracy unchanged (57.7 → 57.9). 401 test scenes; settings frozen in advance.</div>
+</div>
+
+<div class="abs" style="left:2052px;width:828px;top:2095px;font-size:31px;line-height:1.4;border-top:3px solid #000;padding-top:18px"><b>Other fixes, spoken:</b> steering carries over fully (ratio 1.1) but removes only ~4 points, no more than a shuffled control; the written rule carries over partly (~60%).</div>
+
+<!-- Conclusion -->
+<div class="bar" style="left:2052px;width:828px;top:2360px">Conclusion</div>
+<div class="abs body" style="left:2052px;width:808px;top:2530px;font-size:42px;line-height:1.45">
+ <ul style="padding-left:44px">
+  <li>Text and speech seem to share <b>one representation</b> of trust judgments: a fix built in one modality reaches the other</li>
+  <li>So cheap, <b>typed-only alignment</b> is promising for omni models…</li>
+  <li>…but check <b>what</b> a fix learned: every fix also suppressed legitimate information about a person</li>
+ </ul>
+ <div style="font-size:30px;color:#5E5F5D;margin-top:10px">Qwen results on the held-out test split; Gemma test split pending.</div>
+</div>
+</div></body></html>

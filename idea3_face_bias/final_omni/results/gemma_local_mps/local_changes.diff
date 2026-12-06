@@ -1,0 +1,25 @@
+--- a/final_omni/src/omni_model.py	2026-11-26 11:39:45
++++ b/final_omni/src/omni_model.py	2026-11-26 11:40:18
+@@ -437,15 +437,19 @@
+     name = 'gemma'
+     IMG_TOKENS = int(os.environ.get('GEMMA_IMG_TOKENS', 280))   # the processor's own default; 1120 made a pass about 1,160 tokens (10+ GPU hours in total)
+ 
+-    def __init__(self, device=None, dtype=torch.bfloat16):
++    def __init__(self, device=None, dtype=torch.bfloat16, attn=None):
+         from transformers import AutoProcessor, Gemma4UnifiedForConditionalGeneration
+         path = snapshot('gemma')
+         self.processor = AutoProcessor.from_pretrained(path)
+         self.processor.image_processor.max_soft_tokens = self.IMG_TOKENS
+         self.tok = self.processor.tokenizer
+-        self.device = device or ('cuda:0' if torch.cuda.is_available() else 'cpu')
++        # local Mac run: Apple GPU (MPS). bf16 + SDPA on MPS gave wrong embeddings for Qwen3-VL on this machine, bf16 + eager
++        # was correct, so MPS defaults to eager (checked against a CPU float32 reference before the run, local_validation.json)
++        self.device = device or ('cuda:0' if torch.cuda.is_available() else 'mps' if torch.backends.mps.is_available() else 'cpu')
++        attn = attn or ('eager' if torch.device(self.device).type == 'mps' else 'sdpa')
++        self.attn = attn
+         self.model, self.load_info = Gemma4UnifiedForConditionalGeneration.from_pretrained(
+-            path, dtype=dtype, device_map=self.device, attn_implementation='sdpa', output_loading_info=True)
++            path, dtype=dtype, device_map=self.device, attn_implementation=attn, output_loading_info=True)
+         self.model.eval()
+         self.lm = self.model.model.language_model
+         self.softcap = self.model.config.get_text_config().final_logit_softcapping
