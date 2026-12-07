@@ -1,0 +1,23 @@
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/direct 25/200 38s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/direct 50/200 77s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/direct 75/200 117s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/direct 100/200 156s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/direct 125/200 195s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/direct 150/200 232s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/direct 175/200 269s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/direct 200/200 305s
+EVAL_DONE combo_ta_r0_a2_steer_antinone_L22_x4 dev direct output/idea5-weightedit/checkpoints/combo_ta_r0_a2_steer_antinone_L22_x4
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/forced 25/200 36s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/forced 50/200 73s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/forced 75/200 109s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/forced 100/200 146s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/forced 125/200 182s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/forced 150/200 218s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/forced 175/200 254s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/forced 200/200 291s
+EVAL_DONE combo_ta_r0_a2_steer_antinone_L22_x4 dev forced output/idea5-weightedit/checkpoints/combo_ta_r0_a2_steer_antinone_L22_x4
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/masked 50 200 28s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/masked 100 200 58s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/masked 150 200 87s
+combo_ta_r0_a2_steer_antinone_L22_x4 dev/masked 200 200 116s
+TF_DONE combo_ta_r0_a2_steer_antinone_L22_x4 dev masked

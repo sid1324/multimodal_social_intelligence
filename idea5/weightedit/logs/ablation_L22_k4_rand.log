@@ -1,0 +1,41 @@
+{
+ "method": "weight orthogonalization of the abstention subspace at its top-k writers",
+ "layer_of_direction": 22,
+ "k": 4,
+ "control": "rand",
+ "components": [
+  "mlp.22",
+  "attn.22",
+  "attn.21",
+  "mlp.21"
+ ],
+ "bf16_rounding_if_not_float32": [
+  {
+   "tensor": "language_model.model.layers.22.mlp.down_proj.weight",
+   "delta_fro": 4.067814826965332,
+   "weight_fro": 183.65567016601562,
+   "bf16_realized_fro": 4.078672409057617,
+   "bf16_cosine": 0.9972594293807493,
+   "bf16_entries_changed": 0.8742107152938843
+  },
+  {
+   "tensor": "language_model.model.layers.22.self_attn.o_proj.weight",
+   "delta_fro": 2.156928300857544,
+   "weight_fro": 100.8253173828125,
+   "bf16_realized_fro": 2.163027048110962,
+   "bf16_cosine": 0.9970707404942827,
+   "bf16_entries_changed": 0.8704554438591003
+  }
+ ],
+ "tf_dev": {
+  "n": 200,
+  "joint": 0.475,
+  "action": 0.49,
+  "justification": 0.5,
+  "none_a": 0.15,
+  "none_j": 0.15,
+  "lp_gold": -14.4937065,
+  "min_mass": 0.9999977350234985
+ }
+}
+ABLATION_DONE abl_L22_k4_rand

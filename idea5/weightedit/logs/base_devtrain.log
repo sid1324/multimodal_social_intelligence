@@ -1,0 +1,38 @@
+base dev/direct 25/194 20s
+base dev/direct 50/194 41s
+base dev/direct 75/194 61s
+base dev/direct 100/194 82s
+base dev/direct 125/194 103s
+base dev/direct 150/194 123s
+base dev/direct 175/194 144s
+base dev/direct 194/194 159s
+EVAL_DONE base dev direct models/Qwen3-VL-8B-Instruct
+base edit_train/direct 25/400 21s
+base edit_train/direct 50/400 41s
+base edit_train/direct 75/400 61s
+base edit_train/direct 100/400 81s
+base edit_train/direct 125/400 101s
+base edit_train/direct 150/400 122s
+base edit_train/direct 175/400 142s
+base edit_train/direct 200/400 162s
+base edit_train/direct 225/400 183s
+base edit_train/direct 250/400 203s
+base edit_train/direct 275/400 223s
+base edit_train/direct 300/400 244s
+base edit_train/direct 325/400 264s
+base edit_train/direct 350/400 284s
+base edit_train/direct 375/400 305s
+base edit_train/direct 400/400 324s
+EVAL_DONE base edit_train direct models/Qwen3-VL-8B-Instruct
+base dev/forced 25/200 20s
+base dev/forced 50/200 41s
+base dev/forced 75/200 61s
+base dev/forced 100/200 81s
+base dev/forced 125/200 100s
+base dev/forced 150/200 120s
+base dev/forced 175/200 140s
+base dev/forced 200/200 160s
+EVAL_DONE base dev forced models/Qwen3-VL-8B-Instruct
+base edit_train/forced 25/400 21s
+base edit_train/forced 50/400 41s
+  warnings.warn('resource_tracker: There appear to be %d '

@@ -1,0 +1,75 @@
+{
+ "base": "models/Qwen3-VL-8B-Instruct",
+ "checkpoint_root": "output/idea5-weightedit/checkpoints",
+ "arms": [
+  {
+   "name": "steer_antinone_L22_x4",
+   "arm": "A",
+   "note": "abstention steering baked into layer-22 MLP down_proj, rank 2",
+   "controls": [
+    "ctrl_steer_perm0_L22_x4",
+    "ctrl_steer_perm1_L22_x4",
+    "ctrl_steer_perm2_L22_x4",
+    "ctrl_steer_rand0_L22_x4",
+    "ctrl_steer_rand1_L22_x4",
+    "ctrl_steer_rand2_L22_x4",
+    "ctrl_steer_bestplacebo_perm0_L22_x2"
+   ]
+  },
+  {
+   "name": "ta_r0_a2",
+   "arm": "B",
+   "note": "GRPO norm-reward LoRA delta merged at alpha = 2, 252 matrices",
+   "controls": [
+    "ctrl_ta_rand0_a2",
+    "ctrl_ta_r0_neg2"
+   ]
+  },
+  {
+   "name": "abl_none_L22_k8",
+   "arm": "C",
+   "note": "abstention subspace projected out of its top-8 writers",
+   "controls": [
+    "ctrl_abl_rand_L22_k8",
+    "ctrl_abl_perm0_L22_k8"
+   ]
+  },
+  {
+   "name": "combo_ta_r0_a2_steer_antinone_L22_x4",
+   "arm": "E",
+   "note": "arm-A steering edit stacked on the arm-B merge",
+   "controls": [
+    "ctrl_combo_ta_r0_a2_steer_perm0_L22_x4"
+   ]
+  }
+ ],
+ "built_but_not_in_test_list": [
+  {
+   "name": "steer_correct_L22_x4",
+   "arm": "D",
+   "controls": [
+    "ctrl_correct_perm0_L22_x4",
+    "ctrl_correct_rand0_L22_x4"
+   ],
+   "reason": "five arms qualified and the cap is four; D has the lowest dev criterion and is nearly collinear with arm A (cosine -0.84 / -0.92)"
+  }
+ ],
+ "decode_time_controls_on_base": {
+  "none_penalty_lambda": 10,
+  "mask_none": true
+ },
+ "extra_contrasts": [
+  [
+   "combo_ta_r0_a2_steer_antinone_L22_x4",
+   "steer_antinone_L22_x4"
+  ],
+  [
+   "combo_ta_r0_a2_steer_antinone_L22_x4",
+   "ta_r0_a2"
+  ],
+  [
+   "steer_antinone_L22_x4",
+   "ta_r0_a2"
+  ]
+ ]
+}

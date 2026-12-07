@@ -1,0 +1,9 @@
+base dev/social 25/200 18s
+base dev/social 50/200 37s
+base dev/social 75/200 55s
+base dev/social 100/200 74s
+base dev/social 125/200 92s
+base dev/social 150/200 110s
+base dev/social 175/200 128s
+base dev/social 200/200 147s
+EVAL_DONE base dev social models/Qwen3-VL-8B-Instruct

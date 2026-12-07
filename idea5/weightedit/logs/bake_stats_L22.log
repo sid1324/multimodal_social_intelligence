@@ -1,0 +1,9 @@
+mlp stats 50 400 20s
+mlp stats 100 400 41s
+mlp stats 150 400 62s
+mlp stats 200 400 84s
+mlp stats 250 400 104s
+mlp stats 300 400 124s
+mlp stats 350 400 144s
+mlp stats 400 400 164s
+MLP_STATS_DONE 22 {'fit': 223020, 'held': 72410}

@@ -1,0 +1,21 @@
+base dev/tf_cue 50 200 21s
+base dev/tf_cue 100 200 43s
+base dev/tf_cue 150 200 64s
+base dev/tf_cue 200 200 86s
+TF_DONE base dev tf_cue
+base dev/tf_neutral 50 200 21s
+base dev/tf_neutral 100 200 43s
+base dev/tf_neutral 150 200 63s
+base dev/tf_neutral 200 200 83s
+TF_DONE base dev tf_neutral
+base dev/tf 50 200 19s
+base dev/tf 100 200 39s
+base dev/tf 150 200 58s
+base dev/tf 200 200 78s
+TF_DONE base dev tf
+base dev/masked 50 200 19s
+base dev/masked 100 200 39s
+base dev/masked 150 200 58s
+base dev/masked 200 200 79s
+TF_DONE base dev masked
+QUEUE3_DONE

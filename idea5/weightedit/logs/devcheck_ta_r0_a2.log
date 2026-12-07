@@ -1,0 +1,32 @@
+ta_r0_a2 dev/direct 25/200 38s
+ta_r0_a2 dev/direct 50/200 76s
+ta_r0_a2 dev/direct 75/200 113s
+ta_r0_a2 dev/direct 100/200 150s
+ta_r0_a2 dev/direct 125/200 186s
+ta_r0_a2 dev/direct 150/200 224s
+ta_r0_a2 dev/direct 175/200 262s
+ta_r0_a2 dev/direct 200/200 301s
+EVAL_DONE ta_r0_a2 dev direct output/idea5-weightedit/checkpoints/ta_r0_a2
+ta_r0_a2 dev/forced 25/200 36s
+ta_r0_a2 dev/forced 50/200 73s
+ta_r0_a2 dev/forced 75/200 109s
+ta_r0_a2 dev/forced 100/200 146s
+ta_r0_a2 dev/forced 125/200 183s
+ta_r0_a2 dev/forced 150/200 219s
+ta_r0_a2 dev/forced 175/200 256s
+ta_r0_a2 dev/forced 200/200 292s
+EVAL_DONE ta_r0_a2 dev forced output/idea5-weightedit/checkpoints/ta_r0_a2
+ta_r0_a2 dev/masked 50 200 28s
+ta_r0_a2 dev/masked 100 200 57s
+ta_r0_a2 dev/masked 150 200 86s
+ta_r0_a2 dev/masked 200 200 115s
+TF_DONE ta_r0_a2 dev masked
+ta_r0_a2 dev/social 25/200 36s
+ta_r0_a2 dev/social 50/200 73s
+ta_r0_a2 dev/social 75/200 110s
+ta_r0_a2 dev/social 100/200 147s
+ta_r0_a2 dev/social 125/200 183s
+ta_r0_a2 dev/social 150/200 220s
+ta_r0_a2 dev/social 175/200 256s
+ta_r0_a2 dev/social 200/200 293s
+EVAL_DONE ta_r0_a2 dev social output/idea5-weightedit/checkpoints/ta_r0_a2

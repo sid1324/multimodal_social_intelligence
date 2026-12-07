@@ -1,0 +1,9 @@
+ctrl_steer_perm0_L22_x4 dev/direct 25/200 18s
+ctrl_steer_perm0_L22_x4 dev/direct 50/200 36s
+ctrl_steer_perm0_L22_x4 dev/direct 75/200 55s
+ctrl_steer_perm0_L22_x4 dev/direct 100/200 73s
+ctrl_steer_perm0_L22_x4 dev/direct 125/200 91s
+ctrl_steer_perm0_L22_x4 dev/direct 150/200 109s
+ctrl_steer_perm0_L22_x4 dev/direct 175/200 127s
+ctrl_steer_perm0_L22_x4 dev/direct 200/200 145s
+EVAL_DONE ctrl_steer_perm0_L22_x4 dev direct output/idea5-weightedit/checkpoints/ctrl_steer_perm0_L22_x4

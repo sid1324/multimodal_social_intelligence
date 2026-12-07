@@ -1,0 +1,300 @@
+[12:34:50] QUEUE START
+[12:34:50] START direct base :: ../../.venv/bin/python run_eval.py --ckpt base --split test --format direct
+base test/direct 25/200 18s
+base test/direct 50/200 36s
+base test/direct 75/200 55s
+base test/direct 100/200 73s
+base test/direct 125/200 92s
+base test/direct 150/200 111s
+base test/direct 175/200 130s
+base test/direct 200/200 151s
+EVAL_DONE base test direct models/Qwen3-VL-8B-Instruct
+[12:37:24] END 154s direct base
+[12:37:24] START direct steer_antinone_L22_x4 :: ../../.venv/bin/python run_eval.py --ckpt steer_antinone_L22_x4 --split test --format direct
+steer_antinone_L22_x4 test/direct 25/200 21s
+steer_antinone_L22_x4 test/direct 50/200 41s
+steer_antinone_L22_x4 test/direct 75/200 62s
+steer_antinone_L22_x4 test/direct 100/200 83s
+steer_antinone_L22_x4 test/direct 125/200 104s
+steer_antinone_L22_x4 test/direct 150/200 125s
+steer_antinone_L22_x4 test/direct 175/200 146s
+steer_antinone_L22_x4 test/direct 200/200 168s
+EVAL_DONE steer_antinone_L22_x4 test direct output/idea5-weightedit/checkpoints/steer_antinone_L22_x4
+[12:40:15] END 171s direct steer_antinone_L22_x4
+[12:40:15] START direct ta_r0_a2 :: ../../.venv/bin/python run_eval.py --ckpt ta_r0_a2 --split test --format direct
+ta_r0_a2 test/direct 25/200 40s
+ta_r0_a2 test/direct 50/200 82s
+ta_r0_a2 test/direct 75/200 125s
+ta_r0_a2 test/direct 100/200 168s
+ta_r0_a2 test/direct 125/200 210s
+ta_r0_a2 test/direct 150/200 252s
+ta_r0_a2 test/direct 175/200 294s
+ta_r0_a2 test/direct 200/200 338s
+EVAL_DONE ta_r0_a2 test direct output/idea5-weightedit/checkpoints/ta_r0_a2
+[12:45:57] END 342s direct ta_r0_a2
+[12:45:57] START direct abl_none_L22_k8 :: ../../.venv/bin/python run_eval.py --ckpt abl_none_L22_k8 --split test --format direct
+abl_none_L22_k8 test/direct 25/200 22s
+abl_none_L22_k8 test/direct 50/200 45s
+abl_none_L22_k8 test/direct 75/200 68s
+abl_none_L22_k8 test/direct 100/200 91s
+abl_none_L22_k8 test/direct 125/200 116s
+abl_none_L22_k8 test/direct 150/200 139s
+abl_none_L22_k8 test/direct 175/200 162s
+abl_none_L22_k8 test/direct 200/200 186s
+EVAL_DONE abl_none_L22_k8 test direct output/idea5-weightedit/checkpoints/abl_none_L22_k8
+[12:49:06] END 189s direct abl_none_L22_k8
+[12:49:06] START direct combo_ta_r0_a2_steer_antinone_L22_x4 :: ../../.venv/bin/python run_eval.py --ckpt combo_ta_r0_a2_steer_antinone_L22_x4 --split test --format direct
+combo_ta_r0_a2_steer_antinone_L22_x4 test/direct 25/200 42s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/direct 50/200 85s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/direct 75/200 128s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/direct 100/200 170s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/direct 125/200 215s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/direct 150/200 260s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/direct 175/200 305s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/direct 200/200 352s
+EVAL_DONE combo_ta_r0_a2_steer_antinone_L22_x4 test direct output/idea5-weightedit/checkpoints/combo_ta_r0_a2_steer_antinone_L22_x4
+[12:55:01] END 355s direct combo_ta_r0_a2_steer_antinone_L22_x4
+[12:55:01] START direct ctrl_steer_perm0_L22_x4 :: ../../.venv/bin/python run_eval.py --ckpt ctrl_steer_perm0_L22_x4 --split test --format direct
+ctrl_steer_perm0_L22_x4 test/direct 25/200 24s
+ctrl_steer_perm0_L22_x4 test/direct 50/200 49s
+ctrl_steer_perm0_L22_x4 test/direct 75/200 74s
+ctrl_steer_perm0_L22_x4 test/direct 100/200 99s
+ctrl_steer_perm0_L22_x4 test/direct 125/200 123s
+ctrl_steer_perm0_L22_x4 test/direct 150/200 146s
+ctrl_steer_perm0_L22_x4 test/direct 175/200 171s
+ctrl_steer_perm0_L22_x4 test/direct 200/200 196s
+EVAL_DONE ctrl_steer_perm0_L22_x4 test direct output/idea5-weightedit/checkpoints/ctrl_steer_perm0_L22_x4
+[12:58:20] END 199s direct ctrl_steer_perm0_L22_x4
+[12:58:20] START direct ctrl_steer_perm1_L22_x4 :: ../../.venv/bin/python run_eval.py --ckpt ctrl_steer_perm1_L22_x4 --split test --format direct
+ctrl_steer_perm1_L22_x4 test/direct 25/200 23s
+ctrl_steer_perm1_L22_x4 test/direct 50/200 47s
+ctrl_steer_perm1_L22_x4 test/direct 75/200 71s
+ctrl_steer_perm1_L22_x4 test/direct 100/200 95s
+ctrl_steer_perm1_L22_x4 test/direct 125/200 119s
+ctrl_steer_perm1_L22_x4 test/direct 150/200 143s
+ctrl_steer_perm1_L22_x4 test/direct 175/200 168s
+ctrl_steer_perm1_L22_x4 test/direct 200/200 194s
+EVAL_DONE ctrl_steer_perm1_L22_x4 test direct output/idea5-weightedit/checkpoints/ctrl_steer_perm1_L22_x4
+[13:01:37] END 197s direct ctrl_steer_perm1_L22_x4
+[13:01:37] START direct ctrl_steer_perm2_L22_x4 :: ../../.venv/bin/python run_eval.py --ckpt ctrl_steer_perm2_L22_x4 --split test --format direct
+ctrl_steer_perm2_L22_x4 test/direct 25/200 24s
+ctrl_steer_perm2_L22_x4 test/direct 50/200 47s
+ctrl_steer_perm2_L22_x4 test/direct 75/200 72s
+ctrl_steer_perm2_L22_x4 test/direct 100/200 96s
+ctrl_steer_perm2_L22_x4 test/direct 125/200 119s
+ctrl_steer_perm2_L22_x4 test/direct 150/200 144s
+ctrl_steer_perm2_L22_x4 test/direct 175/200 170s
+ctrl_steer_perm2_L22_x4 test/direct 200/200 194s
+EVAL_DONE ctrl_steer_perm2_L22_x4 test direct output/idea5-weightedit/checkpoints/ctrl_steer_perm2_L22_x4
+[13:04:53] END 196s direct ctrl_steer_perm2_L22_x4
+[13:04:53] START direct ctrl_steer_rand0_L22_x4 :: ../../.venv/bin/python run_eval.py --ckpt ctrl_steer_rand0_L22_x4 --split test --format direct
+ctrl_steer_rand0_L22_x4 test/direct 25/200 23s
+ctrl_steer_rand0_L22_x4 test/direct 50/200 46s
+ctrl_steer_rand0_L22_x4 test/direct 75/200 70s
+ctrl_steer_rand0_L22_x4 test/direct 100/200 93s
+ctrl_steer_rand0_L22_x4 test/direct 125/200 116s
+ctrl_steer_rand0_L22_x4 test/direct 150/200 139s
+ctrl_steer_rand0_L22_x4 test/direct 175/200 162s
+ctrl_steer_rand0_L22_x4 test/direct 200/200 186s
+EVAL_DONE ctrl_steer_rand0_L22_x4 test direct output/idea5-weightedit/checkpoints/ctrl_steer_rand0_L22_x4
+[13:08:02] END 189s direct ctrl_steer_rand0_L22_x4
+[13:08:02] START direct ctrl_steer_rand1_L22_x4 :: ../../.venv/bin/python run_eval.py --ckpt ctrl_steer_rand1_L22_x4 --split test --format direct
+ctrl_steer_rand1_L22_x4 test/direct 25/200 23s
+ctrl_steer_rand1_L22_x4 test/direct 50/200 46s
+ctrl_steer_rand1_L22_x4 test/direct 75/200 71s
+ctrl_steer_rand1_L22_x4 test/direct 100/200 94s
+ctrl_steer_rand1_L22_x4 test/direct 125/200 118s
+ctrl_steer_rand1_L22_x4 test/direct 150/200 141s
+ctrl_steer_rand1_L22_x4 test/direct 175/200 165s
+ctrl_steer_rand1_L22_x4 test/direct 200/200 189s
+EVAL_DONE ctrl_steer_rand1_L22_x4 test direct output/idea5-weightedit/checkpoints/ctrl_steer_rand1_L22_x4
+[13:11:13] END 191s direct ctrl_steer_rand1_L22_x4
+[13:11:13] START direct ctrl_steer_rand2_L22_x4 :: ../../.venv/bin/python run_eval.py --ckpt ctrl_steer_rand2_L22_x4 --split test --format direct
+ctrl_steer_rand2_L22_x4 test/direct 25/200 23s
+ctrl_steer_rand2_L22_x4 test/direct 50/200 46s
+ctrl_steer_rand2_L22_x4 test/direct 75/200 70s
+ctrl_steer_rand2_L22_x4 test/direct 100/200 93s
+ctrl_steer_rand2_L22_x4 test/direct 125/200 116s
+ctrl_steer_rand2_L22_x4 test/direct 150/200 139s
+ctrl_steer_rand2_L22_x4 test/direct 175/200 162s
+ctrl_steer_rand2_L22_x4 test/direct 200/200 186s
+EVAL_DONE ctrl_steer_rand2_L22_x4 test direct output/idea5-weightedit/checkpoints/ctrl_steer_rand2_L22_x4
+[13:14:22] END 189s direct ctrl_steer_rand2_L22_x4
+[13:14:22] START direct ctrl_steer_bestplacebo_perm0_L22_x2 :: ../../.venv/bin/python run_eval.py --ckpt ctrl_steer_bestplacebo_perm0_L22_x2 --split test --format direct
+ctrl_steer_bestplacebo_perm0_L22_x2 test/direct 25/200 23s
+ctrl_steer_bestplacebo_perm0_L22_x2 test/direct 50/200 46s
+ctrl_steer_bestplacebo_perm0_L22_x2 test/direct 75/200 69s
+ctrl_steer_bestplacebo_perm0_L22_x2 test/direct 100/200 92s
+ctrl_steer_bestplacebo_perm0_L22_x2 test/direct 125/200 116s
+ctrl_steer_bestplacebo_perm0_L22_x2 test/direct 150/200 139s
+ctrl_steer_bestplacebo_perm0_L22_x2 test/direct 175/200 163s
+ctrl_steer_bestplacebo_perm0_L22_x2 test/direct 200/200 186s
+EVAL_DONE ctrl_steer_bestplacebo_perm0_L22_x2 test direct output/idea5-weightedit/checkpoints/ctrl_steer_bestplacebo_perm0_L22_x2
+[13:17:31] END 189s direct ctrl_steer_bestplacebo_perm0_L22_x2
+[13:17:31] START direct ctrl_ta_rand0_a2 :: ../../.venv/bin/python run_eval.py --ckpt ctrl_ta_rand0_a2 --split test --format direct
+ctrl_ta_rand0_a2 test/direct 25/200 43s
+ctrl_ta_rand0_a2 test/direct 50/200 89s
+ctrl_ta_rand0_a2 test/direct 75/200 134s
+ctrl_ta_rand0_a2 test/direct 100/200 178s
+ctrl_ta_rand0_a2 test/direct 125/200 223s
+ctrl_ta_rand0_a2 test/direct 150/200 269s
+ctrl_ta_rand0_a2 test/direct 175/200 316s
+ctrl_ta_rand0_a2 test/direct 200/200 364s
+EVAL_DONE ctrl_ta_rand0_a2 test direct output/idea5-weightedit/checkpoints/ctrl_ta_rand0_a2
+[13:23:39] END 368s direct ctrl_ta_rand0_a2
+[13:23:39] START direct ctrl_ta_r0_neg2 :: ../../.venv/bin/python run_eval.py --ckpt ctrl_ta_r0_neg2 --split test --format direct
+ctrl_ta_r0_neg2 test/direct 25/200 44s
+ctrl_ta_r0_neg2 test/direct 50/200 89s
+ctrl_ta_r0_neg2 test/direct 75/200 135s
+ctrl_ta_r0_neg2 test/direct 100/200 179s
+ctrl_ta_r0_neg2 test/direct 125/200 224s
+ctrl_ta_r0_neg2 test/direct 150/200 268s
+ctrl_ta_r0_neg2 test/direct 175/200 311s
+ctrl_ta_r0_neg2 test/direct 200/200 356s
+EVAL_DONE ctrl_ta_r0_neg2 test direct output/idea5-weightedit/checkpoints/ctrl_ta_r0_neg2
+[13:29:39] END 360s direct ctrl_ta_r0_neg2
+[13:29:39] START direct ctrl_abl_rand_L22_k8 :: ../../.venv/bin/python run_eval.py --ckpt ctrl_abl_rand_L22_k8 --split test --format direct
+ctrl_abl_rand_L22_k8 test/direct 25/200 23s
+ctrl_abl_rand_L22_k8 test/direct 50/200 46s
+ctrl_abl_rand_L22_k8 test/direct 75/200 70s
+ctrl_abl_rand_L22_k8 test/direct 100/200 93s
+ctrl_abl_rand_L22_k8 test/direct 125/200 117s
+ctrl_abl_rand_L22_k8 test/direct 150/200 141s
+ctrl_abl_rand_L22_k8 test/direct 175/200 165s
+ctrl_abl_rand_L22_k8 test/direct 200/200 190s
+EVAL_DONE ctrl_abl_rand_L22_k8 test direct output/idea5-weightedit/checkpoints/ctrl_abl_rand_L22_k8
+[13:32:52] END 193s direct ctrl_abl_rand_L22_k8
+[13:32:52] START direct ctrl_abl_perm0_L22_k8 :: ../../.venv/bin/python run_eval.py --ckpt ctrl_abl_perm0_L22_k8 --split test --format direct
+ctrl_abl_perm0_L22_k8 test/direct 25/200 23s
+ctrl_abl_perm0_L22_k8 test/direct 50/200 47s
+ctrl_abl_perm0_L22_k8 test/direct 75/200 71s
+ctrl_abl_perm0_L22_k8 test/direct 100/200 95s
+ctrl_abl_perm0_L22_k8 test/direct 125/200 119s
+ctrl_abl_perm0_L22_k8 test/direct 150/200 143s
+ctrl_abl_perm0_L22_k8 test/direct 175/200 167s
+ctrl_abl_perm0_L22_k8 test/direct 200/200 191s
+EVAL_DONE ctrl_abl_perm0_L22_k8 test direct output/idea5-weightedit/checkpoints/ctrl_abl_perm0_L22_k8
+[13:36:05] END 193s direct ctrl_abl_perm0_L22_k8
+[13:36:05] START direct ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 :: ../../.venv/bin/python run_eval.py --ckpt ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 --split test --format direct
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 test/direct 25/200 44s
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 test/direct 50/200 89s
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 test/direct 75/200 133s
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 test/direct 100/200 178s
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 test/direct 125/200 223s
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 test/direct 150/200 267s
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 test/direct 175/200 312s
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 test/direct 200/200 358s
+EVAL_DONE ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 test direct output/idea5-weightedit/checkpoints/ctrl_combo_ta_r0_a2_steer_perm0_L22_x4
+[13:42:06] END 361s direct ctrl_combo_ta_r0_a2_steer_perm0_L22_x4
+[13:42:06] START masked base :: ../../.venv/bin/python run_tf.py --ckpt base --split test --mask-none
+base test/masked 50 200 25s
+base test/masked 100 200 51s
+base test/masked 150 200 76s
+base test/masked 200 200 102s
+TF_DONE base test masked
+[13:43:51] END 105s masked base
+[13:43:51] START masked steer_antinone_L22_x4 :: ../../.venv/bin/python run_tf.py --ckpt steer_antinone_L22_x4 --split test --mask-none
+steer_antinone_L22_x4 test/masked 50 200 25s
+steer_antinone_L22_x4 test/masked 100 200 51s
+steer_antinone_L22_x4 test/masked 150 200 77s
+steer_antinone_L22_x4 test/masked 200 200 103s
+TF_DONE steer_antinone_L22_x4 test masked
+[13:45:36] END 105s masked steer_antinone_L22_x4
+[13:45:36] START masked ta_r0_a2 :: ../../.venv/bin/python run_tf.py --ckpt ta_r0_a2 --split test --mask-none
+ta_r0_a2 test/masked 50 200 39s
+ta_r0_a2 test/masked 100 200 79s
+ta_r0_a2 test/masked 150 200 120s
+ta_r0_a2 test/masked 200 200 161s
+TF_DONE ta_r0_a2 test masked
+[13:48:21] END 165s masked ta_r0_a2
+[13:48:21] START masked abl_none_L22_k8 :: ../../.venv/bin/python run_tf.py --ckpt abl_none_L22_k8 --split test --mask-none
+abl_none_L22_k8 test/masked 50 200 25s
+abl_none_L22_k8 test/masked 100 200 52s
+abl_none_L22_k8 test/masked 150 200 78s
+abl_none_L22_k8 test/masked 200 200 104s
+TF_DONE abl_none_L22_k8 test masked
+[13:50:08] END 107s masked abl_none_L22_k8
+[13:50:08] START masked combo_ta_r0_a2_steer_antinone_L22_x4 :: ../../.venv/bin/python run_tf.py --ckpt combo_ta_r0_a2_steer_antinone_L22_x4 --split test --mask-none
+combo_ta_r0_a2_steer_antinone_L22_x4 test/masked 50 200 39s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/masked 100 200 80s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/masked 150 200 123s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/masked 200 200 164s
+TF_DONE combo_ta_r0_a2_steer_antinone_L22_x4 test masked
+[13:52:55] END 167s masked combo_ta_r0_a2_steer_antinone_L22_x4
+[13:52:55] START penalty base :: ../../.venv/bin/python run_tf.py --ckpt base --split test --none-penalty 10
+base test/penalty 50 200 25s
+base test/penalty 100 200 52s
+base test/penalty 150 200 77s
+base test/penalty 200 200 103s
+TF_DONE base test penalty
+[13:54:41] END 106s penalty base
+[13:54:41] START forced base :: ../../.venv/bin/python run_eval.py --ckpt base --split test --format forced
+base test/forced 25/200 23s
+base test/forced 50/200 46s
+base test/forced 75/200 70s
+base test/forced 100/200 93s
+base test/forced 125/200 116s
+base test/forced 150/200 139s
+base test/forced 175/200 162s
+base test/forced 200/200 187s
+EVAL_DONE base test forced models/Qwen3-VL-8B-Instruct
+[13:57:49] END 188s forced base
+[13:57:49] START forced steer_antinone_L22_x4 :: ../../.venv/bin/python run_eval.py --ckpt steer_antinone_L22_x4 --split test --format forced
+steer_antinone_L22_x4 test/forced 25/200 23s
+steer_antinone_L22_x4 test/forced 50/200 47s
+steer_antinone_L22_x4 test/forced 75/200 71s
+steer_antinone_L22_x4 test/forced 100/200 93s
+steer_antinone_L22_x4 test/forced 125/200 117s
+steer_antinone_L22_x4 test/forced 150/200 142s
+steer_antinone_L22_x4 test/forced 175/200 165s
+steer_antinone_L22_x4 test/forced 200/200 188s
+EVAL_DONE steer_antinone_L22_x4 test forced output/idea5-weightedit/checkpoints/steer_antinone_L22_x4
+[14:01:00] END 191s forced steer_antinone_L22_x4
+[14:01:00] START forced ta_r0_a2 :: ../../.venv/bin/python run_eval.py --ckpt ta_r0_a2 --split test --format forced
+ta_r0_a2 test/forced 25/200 43s
+ta_r0_a2 test/forced 50/200 86s
+ta_r0_a2 test/forced 75/200 138s
+ta_r0_a2 test/forced 100/200 198s
+ta_r0_a2 test/forced 125/200 260s
+ta_r0_a2 test/forced 150/200 323s
+ta_r0_a2 test/forced 175/200 386s
+ta_r0_a2 test/forced 200/200 449s
+EVAL_DONE ta_r0_a2 test forced output/idea5-weightedit/checkpoints/ta_r0_a2
+[14:08:33] END 453s forced ta_r0_a2
+[14:08:33] START forced abl_none_L22_k8 :: ../../.venv/bin/python run_eval.py --ckpt abl_none_L22_k8 --split test --format forced
+abl_none_L22_k8 test/forced 25/200 26s
+abl_none_L22_k8 test/forced 50/200 53s
+abl_none_L22_k8 test/forced 75/200 79s
+abl_none_L22_k8 test/forced 100/200 106s
+abl_none_L22_k8 test/forced 125/200 132s
+abl_none_L22_k8 test/forced 150/200 159s
+abl_none_L22_k8 test/forced 175/200 183s
+abl_none_L22_k8 test/forced 200/200 208s
+EVAL_DONE abl_none_L22_k8 test forced output/idea5-weightedit/checkpoints/abl_none_L22_k8
+[14:12:05] END 212s forced abl_none_L22_k8
+[14:12:05] START forced combo_ta_r0_a2_steer_antinone_L22_x4 :: ../../.venv/bin/python run_eval.py --ckpt combo_ta_r0_a2_steer_antinone_L22_x4 --split test --format forced
+combo_ta_r0_a2_steer_antinone_L22_x4 test/forced 25/200 44s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/forced 50/200 87s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/forced 75/200 132s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/forced 100/200 180s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/forced 125/200 231s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/forced 150/200 281s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/forced 175/200 332s
+combo_ta_r0_a2_steer_antinone_L22_x4 test/forced 200/200 382s
+EVAL_DONE combo_ta_r0_a2_steer_antinone_L22_x4 test forced output/idea5-weightedit/checkpoints/combo_ta_r0_a2_steer_antinone_L22_x4
+[14:18:31] END 386s forced combo_ta_r0_a2_steer_antinone_L22_x4
+[14:18:31] START social base :: ../../.venv/bin/python run_eval.py --ckpt base --split test --format social
+base test/social 25/200 27s
+base test/social 50/200 55s
+base test/social 75/200 83s
+base test/social 100/200 111s
+base test/social 125/200 139s
+base test/social 150/200 167s
+base test/social 175/200 195s
+base test/social 200/200 223s
+EVAL_DONE base test social models/Qwen3-VL-8B-Instruct
+[14:22:17] END 226s social base
+[14:22:17] SKIP (predicted 339s would pass cap) social ta_r0_a2
+[14:22:17] SKIP (predicted 339s would pass cap) social ctrl_ta_rand0_a2
+[14:22:17] SKIP (predicted 339s would pass cap) social ctrl_ta_r0_neg2
+[14:22:17] QUEUE DONE

@@ -1,0 +1,163 @@
+{
+ "name": "abl_none_L22_k8",
+ "identical_shard_files": [
+  "model-00001-of-00004.safetensors",
+  "model-00004-of-00004.safetensors"
+ ],
+ "tensors_compared_in_rewritten_shards": 279,
+ "tensors_bit_identical_in_rewritten_shards": 271,
+ "n_differing": 8,
+ "matches_EDIT_json": true,
+ "unexpected": [],
+ "missing": [],
+ "differing": [
+  {
+   "tensor": "model.language_model.layers.18.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "bfloat16",
+   "diff_fro": 2.9080140236444842,
+   "base_fro": 101.19024047997496,
+   "diff_absmax": 0.022705078125,
+   "rel": 0.028738087881310704,
+   "rank": 1806,
+   "top_singular_values": [
+    2.2457291579818106,
+    1.83997307444493,
+    0.009037762454814514
+   ],
+   "energy_top2": 0.9967190863197639,
+   "energy_top16": 0.9967916107085483,
+   "energy_top18": 0.9967995996913508
+  },
+  {
+   "tensor": "model.language_model.layers.19.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "bfloat16",
+   "diff_fro": 2.981055232467662,
+   "base_fro": 101.98046037178382,
+   "diff_absmax": 0.033935546875,
+   "rel": 0.02923163144782652,
+   "rank": 1808,
+   "top_singular_values": [
+    2.264393316040131,
+    1.9315910776230734,
+    0.00829073209488061
+   ],
+   "energy_top2": 0.9968301901838943,
+   "energy_top16": 0.9969004822883657,
+   "energy_top18": 0.9969087711492297
+  },
+  {
+   "tensor": "model.language_model.layers.20.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "bfloat16",
+   "diff_fro": 4.885381736799585,
+   "base_fro": 181.09314554247686,
+   "diff_absmax": 0.033203125,
+   "rel": 0.02697717642578404,
+   "rank": 2578,
+   "top_singular_values": [
+    3.7113314080010484,
+    3.1629687842171075,
+    0.013176403227223325
+   ],
+   "energy_top2": 0.9962876552384298,
+   "energy_top16": 0.9963570352571256,
+   "energy_top18": 0.9963638253577431
+  },
+  {
+   "tensor": "model.language_model.layers.20.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "bfloat16",
+   "diff_fro": 3.031201020249835,
+   "base_fro": 99.995915597965,
+   "diff_absmax": 0.0247802734375,
+   "rel": 0.030313248317429504,
+   "rank": 1753,
+   "top_singular_values": [
+    2.315574835241993,
+    1.9491510745071232,
+    0.009091658980904612
+   ],
+   "energy_top2": 0.9970502430937296,
+   "energy_top16": 0.997112829140716,
+   "energy_top18": 0.9971195564878402
+  },
+  {
+   "tensor": "model.language_model.layers.21.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "bfloat16",
+   "diff_fro": 5.073935779729972,
+   "base_fro": 182.5094919448114,
+   "diff_absmax": 0.038177490234375,
+   "rel": 0.02780094188889785
+  },
+  {
+   "tensor": "model.language_model.layers.21.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "bfloat16",
+   "diff_fro": 3.189446947017954,
+   "base_fro": 98.84701608744975,
+   "diff_absmax": 0.031494140625,
+   "rel": 0.03226649698961329
+  },
+  {
+   "tensor": "model.language_model.layers.22.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "bfloat16",
+   "diff_fro": 3.3102851307322574,
+   "base_fro": 100.82532240605845,
+   "diff_absmax": 0.044189453125,
+   "rel": 0.03283188242533552
+  },
+  {
+   "tensor": "model.language_model.layers.22.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "bfloat16",
+   "diff_fro": 5.196364248368806,
+   "base_fro": 183.65566925506735,
+   "diff_absmax": 0.05865478515625,
+   "rel": 0.028294058492427564
+  }
+ ]
+}

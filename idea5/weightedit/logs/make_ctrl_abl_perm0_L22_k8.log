@@ -1,0 +1,46 @@
+{
+ "method": "weight orthogonalization of the abstention subspace at its top-k writers",
+ "layer_of_direction": 22,
+ "k": 8,
+ "control": "perm0",
+ "components": [
+  "mlp.22",
+  "attn.22",
+  "attn.21",
+  "mlp.21",
+  "attn.20",
+  "attn.19",
+  "mlp.20",
+  "attn.18"
+ ],
+ "bf16_rounding_if_not_float32": [
+  {
+   "tensor": "language_model.model.layers.22.mlp.down_proj.weight",
+   "delta_fro": 4.65853214263916,
+   "weight_fro": 183.65567016601562,
+   "bf16_realized_fro": 4.667996883392334,
+   "bf16_cosine": 0.9979174128832515,
+   "bf16_entries_changed": 0.8658005595207214
+  },
+  {
+   "tensor": "language_model.model.layers.22.self_attn.o_proj.weight",
+   "delta_fro": 3.4400649070739746,
+   "weight_fro": 100.8253173828125,
+   "bf16_realized_fro": 3.44393253326416,
+   "bf16_cosine": 0.9988400893585593,
+   "bf16_entries_changed": 0.8892029523849487
+  }
+ ],
+ "tf_dev": {
+  "n": 200,
+  "joint": 0.48,
+  "action": 0.505,
+  "justification": 0.505,
+  "none_a": 0.135,
+  "none_j": 0.13,
+  "lp_gold": -14.604706499999999,
+  "min_mass": 0.9999980926513672
+ }
+}
+SAVED output/idea5-weightedit/checkpoints/ctrl_abl_perm0_L22_k8
+ABLATION_DONE ctrl_abl_perm0_L22_k8

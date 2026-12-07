@@ -1,0 +1,23 @@
+steer_antinone_L22_x4 dev/direct 25/200 21s
+steer_antinone_L22_x4 dev/direct 50/200 42s
+steer_antinone_L22_x4 dev/direct 75/200 62s
+steer_antinone_L22_x4 dev/direct 100/200 83s
+steer_antinone_L22_x4 dev/direct 125/200 102s
+steer_antinone_L22_x4 dev/direct 150/200 123s
+steer_antinone_L22_x4 dev/direct 175/200 143s
+steer_antinone_L22_x4 dev/direct 200/200 163s
+EVAL_DONE steer_antinone_L22_x4 dev direct output/idea5-weightedit/checkpoints/steer_antinone_L22_x4
+steer_antinone_L22_x4 dev/forced 25/200 18s
+steer_antinone_L22_x4 dev/forced 50/200 37s
+steer_antinone_L22_x4 dev/forced 75/200 55s
+steer_antinone_L22_x4 dev/forced 100/200 74s
+steer_antinone_L22_x4 dev/forced 125/200 92s
+steer_antinone_L22_x4 dev/forced 150/200 111s
+steer_antinone_L22_x4 dev/forced 175/200 129s
+steer_antinone_L22_x4 dev/forced 200/200 148s
+EVAL_DONE steer_antinone_L22_x4 dev forced output/idea5-weightedit/checkpoints/steer_antinone_L22_x4
+steer_antinone_L22_x4 dev/masked 50 200 19s
+steer_antinone_L22_x4 dev/masked 100 200 39s
+steer_antinone_L22_x4 dev/masked 150 200 59s
+steer_antinone_L22_x4 dev/masked 200 200 79s
+TF_DONE steer_antinone_L22_x4 dev masked

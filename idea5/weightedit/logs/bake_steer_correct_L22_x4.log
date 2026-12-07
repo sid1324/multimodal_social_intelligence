@@ -1,0 +1,45 @@
+{
+ "method": "keyed rank-2 steering edit (ROME-style closed form)",
+ "direction": "correct",
+ "norm_matched_to": null,
+ "layer": 22,
+ "scale": 4.0,
+ "tensor": "model.language_model.layers.22.mlp.down_proj.weight",
+ "steer_norm_A": 30.340600967407227,
+ "steer_norm_J": 52.24176025390625,
+ "readout_norm_A": 0.13802826404571533,
+ "readout_norm_J": 0.1966879516839981,
+ "bf16_rounding_if_not_float32": [
+  {
+   "tensor": "language_model.model.layers.22.mlp.down_proj.weight",
+   "delta_fro": 10.363728523254395,
+   "weight_fro": 183.65567016601562,
+   "bf16_realized_fro": 10.368062019348145,
+   "bf16_cosine": 0.999570523059625,
+   "bf16_entries_changed": 0.9230732917785645
+  }
+ ],
+ "verify_dev": {
+  "n": 200,
+  "joint": 0.54,
+  "action": 0.56,
+  "justification": 0.55,
+  "none_a": 0.07,
+  "none_j": 0.08,
+  "lp_gold": -13.500529523011242,
+  "mass": 1.0000000101327897,
+  "readout_A_at_A": [
+   0.9987820982933044,
+   0.014767007902264595
+  ],
+  "readout_J_at_J": [
+   0.9917113780975342,
+   0.03565284237265587
+  ],
+  "readout_J_at_A": 0.002206451492384076,
+  "readout_A_at_J": 0.0019427224760875106,
+  "prompt_leak_rms": 0.013987355660647153
+ }
+}
+SAVED output/idea5-weightedit/checkpoints/steer_correct_L22_x4
+BAKE_DONE steer_correct_L22_x4

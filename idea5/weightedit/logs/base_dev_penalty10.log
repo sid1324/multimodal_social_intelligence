@@ -1,0 +1,5 @@
+base dev/penalty 50 200 22s
+base dev/penalty 100 200 44s
+base dev/penalty 150 200 66s
+base dev/penalty 200 200 87s
+TF_DONE base dev penalty

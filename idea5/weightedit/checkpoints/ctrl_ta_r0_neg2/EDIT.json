@@ -1,0 +1,2290 @@
+{
+ "method": "task arithmetic: merged LoRA delta scaled by alpha (ExPO-style)",
+ "recipe": "r0",
+ "adapters": {
+  "r0": "output/idea5-midterm/rl_pilot/matched40/adapter_weights/R0_s0"
+ },
+ "alpha": -2.0,
+ "lora_scale": 2.0,
+ "rank": 16,
+ "n_matrices": 252,
+ "delta_fro_min_median_max": [
+  0.020779127266047085,
+  0.04845365049415083,
+  0.09908478474390818
+ ],
+ "delta_fro_total": 0.9045384360470865,
+ "base": "models/Qwen3-VL-8B-Instruct",
+ "edited_tensors": [
+  {
+   "tensor": "model.language_model.layers.9.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.023424683138728142,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.9.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.043872393667697906,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.9.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04440602660179138,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.9.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.022704731673002243,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.8.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04301399737596512,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.8.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.021833857521414757,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.8.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.04553554952144623,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.7.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.022475918754935265,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.7.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04390256851911545,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.7.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.045064471662044525,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.7.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07937479764223099,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.6.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08097603172063828,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.6.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.05019284412264824,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.5.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.022091392427682877,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.5.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07896571606397629,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.5.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.045382410287857056,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.4.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.022021589800715446,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.4.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04294611141085625,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.4.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.043960992246866226,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.4.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.021359220147132874,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.6.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04552523419260979,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.4.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07578898221254349,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.4.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.04758471995592117,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.5.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.021707754582166672,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.5.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04448898881673813,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.1.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.044926803559064865,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.3.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02173854410648346,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.3.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.044518616050481796,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.9.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07733035087585449,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.3.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.0704646110534668,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.3.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.04389030486345291,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.6.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08010098338127136,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.8.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07740793377161026,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.8.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.0449327751994133,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.8.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.023382291197776794,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.7.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07814857363700867,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.8.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07816386222839355,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.5.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04442731663584709,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.2.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.043964702636003494,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.3.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04379581660032272,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.2.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07360576838254929,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.2.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.06927280873060226,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.2.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.04469357430934906,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.3.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.0738246887922287,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.1.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04448143020272255,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.6.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.022424232214689255,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.5.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07811902463436127,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.4.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07471834123134613,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.2.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02130284532904625,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.2.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04362949728965759,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.1.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.04412761330604553,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.3.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.021869119256734848,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.7.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.04608258232474327,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.6.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04492906108498573,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.0.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04313176870346069,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.0.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.0223888847976923,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.1.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.022120816633105278,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.1.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07078847289085388,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.0.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02134731598198414,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.7.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.022732650861144066,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.1.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08374211937189102,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.0.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.04577838256955147,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.0.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04523906111717224,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.0.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.0756494328379631,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.2.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02177169732749462,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.1.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.0216476209461689,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.6.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02225962094962597,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.0.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07490908354520798,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.9.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07561026513576508,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.18.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02561069279909134,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.15.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08358831703662872,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.16.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02578667178750038,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.12.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.024002132937312126,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.21.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05261894315481186,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.20.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08949814736843109,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.14.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.046121060848236084,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.13.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.023358188569545746,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.21.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.027061058208346367,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.21.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04724670946598053,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.11.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04366700351238251,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.18.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05434637889266014,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.21.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.09076691418886185,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.21.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08915426582098007,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.12.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07727719098329544,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.21.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.0560162216424942,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.16.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02285647764801979,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.20.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.048906441777944565,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.15.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04837791621685028,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.20.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.09279326349496841,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.16.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04905165359377861,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.20.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.0540255531668663,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.13.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.020941995084285736,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.22.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.055342111736536026,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.16.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08798505365848541,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.14.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08409974724054337,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.19.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04833994433283806,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.19.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.023427864536643028,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.12.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04626718908548355,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.19.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08883974701166153,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.22.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02758496254682541,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.19.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.05434310808777809,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.14.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.046942081302404404,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.18.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08906317502260208,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.12.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07787763327360153,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.18.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08704515546560287,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.18.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.053375352174043655,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.10.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.046053752303123474,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.17.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08734477311372757,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.20.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02547299861907959,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.14.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.023642420768737793,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.16.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04573488235473633,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.10.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02210911177098751,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.19.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.0569644458591938,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.15.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08398231863975525,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.17.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02707819454371929,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.17.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05291438102722168,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.17.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.09027642011642456,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.19.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08649521321058273,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.16.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08407476544380188,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.16.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.052004292607307434,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.15.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.0436815582215786,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.15.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.022065259516239166,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.11.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04548634588718414,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.22.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02291031926870346,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.18.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.028205780312418938,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.17.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04610088840126991,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.14.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.022615725174546242,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.10.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.0764021947979927,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.13.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07998266071081161,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.14.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04791900888085365,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.11.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07771778106689453,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.13.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.042759496718645096,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.15.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.023951692506670952,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.20.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.027477363124489784,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.12.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.020779123529791832,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.20.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.053859319537878036,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.12.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.0461590439081192,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.10.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07811634242534637,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.11.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.021918170154094696,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.15.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.050901107490062714,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.9.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.04547671973705292,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.13.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.047774363309144974,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.14.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.0816105380654335,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.10.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.045580629259347916,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.19.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.029922224581241608,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.11.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.046451255679130554,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.10.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.022387593984603882,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.13.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04643964767456055,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.11.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.07905151695013046,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.21.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02386951632797718,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.13.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08075358718633652,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.10.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.04488817974925041,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.11.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.022054919973015785,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.17.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.054053887724876404,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.17.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.023633049800992012,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.12.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04339238256216049,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.18.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04698840528726578,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.22.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.0513366274535656,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.35.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.056240350008010864,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.34.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.046090420335531235,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.34.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05523286759853363,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.34.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.024352429434657097,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.34.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.086334228515625,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.34.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08123756945133209,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.33.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.05507049337029457,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.32.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02763635292649269,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.26.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02593676559627056,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.31.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.027828212827444077,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.31.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.0495428703725338,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.31.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08934278041124344,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.32.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.0816476121544838,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.31.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.05324912071228027,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.31.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.025955844670534134,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.30.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.052396610379219055,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.30.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.09788957983255386,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.32.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05222204327583313,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.29.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.0491626150906086,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.29.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.025706607848405838,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.30.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.05429615080356598,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.29.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.056766752153635025,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.28.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.053559329360723495,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.30.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08622679859399796,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.28.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08915837854146957,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.28.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.05364460498094559,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.28.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02716863341629505,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.27.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.026390448212623596,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.27.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05216109752655029,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.27.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.023935196921229362,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.32.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04736586660146713,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.27.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.053186215460300446,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.26.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.026992719620466232,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.26.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05065798759460449,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.26.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.0493062399327755,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.31.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08527617156505585,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.26.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08767421543598175,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.25.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02629188820719719,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.25.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05412556976079941,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.25.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02551993727684021,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.33.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.027995044365525246,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.28.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02493670955300331,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.25.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.0909336656332016,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.25.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08577476441860199,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.25.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.04974884167313576,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.27.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.09314252436161041,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.24.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05414808541536331,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.24.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05294251814484596,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.24.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.027363769710063934,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.30.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.024676278233528137,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.25.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.049829285591840744,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.35.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05059568211436272,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.24.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08607605844736099,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.24.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.050494976341724396,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.23.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.027263395488262177,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.23.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05257425457239151,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.34.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.054781850427389145,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.23.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05212823674082756,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.23.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02705305628478527,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.32.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.0964573472738266,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.23.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08838555216789246,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.23.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.05413678660988808,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.22.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.0921136885881424,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.22.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08852116763591766,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.31.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05472811684012413,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.22.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.052797459065914154,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.34.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.026237936690449715,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.33.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.023572517558932304,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.24.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.027218101546168327,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.27.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.0870160236954689,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.30.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.028349021449685097,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.24.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.0899495854973793,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.32.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.055192504078149796,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.26.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08968542516231537,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.29.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.09201816469430923,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.23.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.09129579365253448,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.27.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04852921888232231,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.29.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05306824669241905,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.30.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04974003881216049,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.29.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.029346376657485962,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.33.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08089161664247513,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.33.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.04867270588874817,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.29.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.08761511743068695,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.33.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.09091644734144211,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.28.self_attn.q_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.048126574605703354,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.33.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 0.05466049537062645,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.32.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.024168305099010468,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.26.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.05161118507385254,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.28.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.09825736284255981,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.35.self_attn.k_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02271762117743492,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.35.mlp.gate_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.093278668820858,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.35.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 0.06018838286399841,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.35.self_attn.v_proj.weight",
+   "shape": [
+    1024,
+    4096
+   ],
+   "delta_fro": 0.02715768665075302,
+   "rank": null
+  },
+  {
+   "tensor": "model.language_model.layers.35.mlp.up_proj.weight",
+   "shape": [
+    12288,
+    4096
+   ],
+   "delta_fro": 0.09908393770456314,
+   "rank": null
+  }
+ ],
+ "n_edited": 252,
+ "dtype_note": "edited tensors float32, all other tensors unchanged bf16"
+}

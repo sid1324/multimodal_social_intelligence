@@ -1,0 +1,97 @@
+OpenAI Codex v0.169.0
+--------
+workdir: <scratch>/scratchpad/advisor_empty
+model: gpt-6-sol
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a213fd-4cc2-7de2-bd6b-6b27b3c9f1a1
+--------
+user
+You are advising on a short, self-contained research sprint. Answer from your own knowledge only: do not run commands, read files, or browse. Be concrete and critical; I want disagreement where you see problems. Keep the reply under about 900 words.
+
+CONTEXT
+- Course project (multimodal ML). Benchmark: EgoNormia social-norm reasoning. Each item: a strip of 5 egocentric video frames, 5 candidate next actions and 5 justifications; one option in each list is "None of these actions/justifications is appropriate". Metric: joint accuracy (action AND justification both right), n = 200 held-out test items from videos disjoint from all train items.
+- Model to edit: Qwen3-VL-8B-Instruct (36 decoder layers, hidden 4096, SwiGLU MLP 12288, no biases in any Linear, weights bf16). Runs locally in MLX on an Apple M5 Max (about 1 s per item with greedy decoding, prompt "Reply with only this JSON: {"action": <1-5>, "justification": <1-5>}").
+- Goal: change the weights by direct, reasoned edits (not ordinary gradient fine-tuning) and measure honestly whether test accuracy improves over the unedited base without wrecking general ability. A null result is acceptable.
+- Motivation: the MIT CSAIL "weight-space programming" blog post (Nov 2026), where a frontier LLM removed a "looping" direction from the MLP outputs of two layers of Qwen3.5-0.8B and MATH-500 went 7.9% -> 48.1% (a failure-mode fix; no random-direction control or fine-tuning baseline was reported, and a second model without the failure mode did not improve).
+- What I measured on a 200-item dev split carved from train (base model): joint 0.48, action 0.495, justification 0.505, zero parse failures. The model picks the "None of these" option in about 15% of answers, but "None" is the gold answer in only about 2-3% of train items (and in no test item, which is known from earlier project work). Earlier project work with a 32B model showed that removing the "None" option from the prompt adds about +11 points, so over-abstention is the known dominant failure mode.
+- Assets: 400 "edit-train" items for deriving edits; the 200-item dev split for choosing hyperparameters; one existing LoRA (rank 16, all attention+MLP projections of the LLM) trained with GRPO on a norm-correctness reward for 40 steps in a think-then-JSON prompt format, which gave +2.0 points (not significant) on test in that format. A 90-step version gave +8 but its weights are lost.
+- Compute budget for everything left: about 5 hours on the one local GPU. No cloud.
+
+PLAN (please critique)
+A. Abstention direction. At the decision position (the token right before the answer digit, obtained by teacher-forcing '{"action": '), take residual-stream activations for all 36 layers on the 400 edit-train items. Direction d_L = mean(h | model picked "None") - mean(h | model picked a real option), balanced by which digit was picked so that digit identity cancels. Sweep layer and scale on dev with activation steering at the generated-token positions only (prompt KV cache reused, so ~150 configs are affordable). Then bake the best one into weights as a rank-1 edit of that layer's MLP down_proj: W += alpha * d * u^T, with u a ridge-regression read-out over MLP hidden activations that is ~1 at assistant-turn positions and ~0 at prompt positions (ROME-style keyed rank-1 update, since there are no biases to edit). Variant: Arditi-style weight orthogonalization (project d out of every o_proj and down_proj).
+B. Task arithmetic / ExPO: merge the one GRPO LoRA delta into the weights with a scale alpha in {0.5, 1, 2, 3, 4} chosen on dev (dev items come from videos that LoRA never trained on). Control: the sign-flipped delta at the same |alpha|.
+C. A "correctness" direction (base right vs wrong, same position) as a sceptical arm, run through the same sweep.
+Controls: for each steering edit, a random direction with the same norm, layer and scale, pushed through the identical baking code; a gain only counts if it beats its control. Edited matrices are stored in float32 because the deltas are below bf16 resolution.
+Evaluation: pre-register base + at most 4 edited checkpoints + their controls before touching test. Report joint/action/justification accuracy, parse failures, share of "None" picks, and a forced-choice variant (the "None" options removed from the prompt), which tells whether a gain is anything beyond abstention suppression. Paired stats over the 200 items: exact McNemar and item-bootstrap 95% CI per contrast, with a note on multiple comparisons. Collateral damage: 200 MMBench-dev items and perplexity on ~2k tokens of WikiText, base vs edited.
+
+QUESTIONS
+1. Method choice: are A, B, C the right 2-3 methods for this budget? Is there a direct weight-editing method you would run instead (name it and say why it would beat these here)?
+2. For A, what would you change in how the direction is extracted, where it is applied, or how it is baked into weights? Any reason to prefer orthogonalization over additive steering here, or the reverse?
+3. Evaluation design: what is wrong or missing? In particular the dev-selection procedure (n = 200, noisy), the controls, and how to make the claim "improved social reasoning" vs "suppressed abstention" falsifiable.
+4. What is your honest prior on the outcome (size and sign of the test delta for A and B)?
+
+2026-11-25T18:34:58.995182Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.notion.com/.well-known/oauth-protected-resource/mcp\", scope=\"default\"" })
+hook: SessionStart
+hook: SessionStart Completed
+hook: UserPromptSubmit
+hook: UserPromptSubmit Completed
+codex
+I would run **A and B, and drop C**. A tests a specific, observed failure mode. B is the strongest available weight change with some task training behind it. A “right versus wrong” direction is likely to mix visual difficulty, candidate quality, and model confidence; there is no clear reason that moving along it makes an answer more correct. I do not know a different direct weight-editing method I would expect to beat B within five hours. A covariance-regularized, ROME-style update using successful causal steering as its target is worth trying, but that is a better way to *implement A*, not a third arm.
+
+### A: isolate the behavior before baking it
+
+Separate action-None from justification-None. They occur at different answer positions and need not share a direction. Also, at a digit position, “picked None” is entangled with **which digit denotes None on that item**. Balance or match on the None slot, not merely the emitted digit, and check whether a direction learned on some edit-train items works on held-out edit-train items. Otherwise it may encode option position or hard examples.
+
+Apply steering at each relevant digit position separately. Use the sign that *reduces* None selections, then check whether those changed selections become correct. Joint accuracy alone cannot tell you that. Keep the layer and scale search small and specified in advance; roughly 150 correlated configurations on 200 dev items can produce an impressive winner by chance.
+
+The proposed bake is the largest technical risk. A direction measured in the residual stream is not automatically an appropriate `down_proj` output update. And a read-out trained to distinguish assistant from prompt positions may fail to produce the desired magnitude specifically at the two digit positions. Verify the **baked model’s actual activation shift and dev predictions** against the steered model before treating steering gains as weight-edit gains. If that match is poor, report the steering result as a diagnostic, not an edited-checkpoint result.
+
+I would favor a **single-layer additive update** over orthogonalizing every `o_proj` and `down_proj`. The latter removes the direction from many contexts, including potentially useful ones, and a direction measured at one layer has no justified meaning at all 36 layers. Orthogonalization is a useful single-layer ablation if time permits, but it has a higher collateral-damage prior.
+
+### B: test the prompt it was trained for
+
+The LoRA was trained with think-then-JSON, while the proposed benchmark uses immediate JSON. Evaluate the merged delta in **both** prompt formats on dev, with each format’s own unedited base. Choose the test format before seeing test results. An extrapolation scale of 3 or 4 is especially speculative after only 40 GRPO steps; I would prioritize 0.5, 1, and 2. A sign flip is informative, but it is not a sufficient control for selecting the best of several positive scales.
+
+### Evaluation and claim
+
+Freeze the selection rule as well as the checkpoint list before test. Record the full dev sweep, then use one chosen bake per method; do not use test to resolve a close dev tie. A few random directions are weak controls unless they undergo the **same selection procedure**. A shuffled-label abstention direction, matched for None-slot frequency, is a more relevant placebo.
+
+Because test has **no gold None answers**, suppressing None can improve its score without improving social reasoning. The forced-choice prompt is useful, but prompt changes can themselves alter performance. Add a cleaner comparison: keep the original prompt and **mask the None digit at decoding** for both base and edited models. Then ask whether the edit still improves paired joint accuracy. Also report gains and losses on items where the base already chose real options, and how many formerly-None answers become jointly correct. A social-reasoning claim would need a gain that survives the masked-None comparison; otherwise call it improved benchmark accuracy through abstention suppression.
+
+Exact McNemar and a paired bootstrap are appropriate. Report the paired discordant counts and intervals for each contrast; with 200 items, +2 points is only **four net items**. MMBench and a 2k-token perplexity check are useful smoke tests, but too small to establish preserved general ability.
+
+My prior for **A baked into weights** is a test change around **−3 to +3 points**, centered near zero; a larger steering gain may fail to survive baking. For **B at scale 1**, I would expect roughly **−2 to +3 points** in its trained prompt format, with a weaker prior for immediate JSON. The lost 90-step result suggests the approach can work, but does not establish that this 40-step delta extrapolates safely.
+hook: Stop
+hook: Stop Completed
+tokens used
+20,190
+I would run **A and B, and drop C**. A tests a specific, observed failure mode. B is the strongest available weight change with some task training behind it. A “right versus wrong” direction is likely to mix visual difficulty, candidate quality, and model confidence; there is no clear reason that moving along it makes an answer more correct. I do not know a different direct weight-editing method I would expect to beat B within five hours. A covariance-regularized, ROME-style update using successful causal steering as its target is worth trying, but that is a better way to *implement A*, not a third arm.
+
+### A: isolate the behavior before baking it
+
+Separate action-None from justification-None. They occur at different answer positions and need not share a direction. Also, at a digit position, “picked None” is entangled with **which digit denotes None on that item**. Balance or match on the None slot, not merely the emitted digit, and check whether a direction learned on some edit-train items works on held-out edit-train items. Otherwise it may encode option position or hard examples.
+
+Apply steering at each relevant digit position separately. Use the sign that *reduces* None selections, then check whether those changed selections become correct. Joint accuracy alone cannot tell you that. Keep the layer and scale search small and specified in advance; roughly 150 correlated configurations on 200 dev items can produce an impressive winner by chance.
+
+The proposed bake is the largest technical risk. A direction measured in the residual stream is not automatically an appropriate `down_proj` output update. And a read-out trained to distinguish assistant from prompt positions may fail to produce the desired magnitude specifically at the two digit positions. Verify the **baked model’s actual activation shift and dev predictions** against the steered model before treating steering gains as weight-edit gains. If that match is poor, report the steering result as a diagnostic, not an edited-checkpoint result.
+
+I would favor a **single-layer additive update** over orthogonalizing every `o_proj` and `down_proj`. The latter removes the direction from many contexts, including potentially useful ones, and a direction measured at one layer has no justified meaning at all 36 layers. Orthogonalization is a useful single-layer ablation if time permits, but it has a higher collateral-damage prior.
+
+### B: test the prompt it was trained for
+
+The LoRA was trained with think-then-JSON, while the proposed benchmark uses immediate JSON. Evaluate the merged delta in **both** prompt formats on dev, with each format’s own unedited base. Choose the test format before seeing test results. An extrapolation scale of 3 or 4 is especially speculative after only 40 GRPO steps; I would prioritize 0.5, 1, and 2. A sign flip is informative, but it is not a sufficient control for selecting the best of several positive scales.
+
+### Evaluation and claim
+
+Freeze the selection rule as well as the checkpoint list before test. Record the full dev sweep, then use one chosen bake per method; do not use test to resolve a close dev tie. A few random directions are weak controls unless they undergo the **same selection procedure**. A shuffled-label abstention direction, matched for None-slot frequency, is a more relevant placebo.
+
+Because test has **no gold None answers**, suppressing None can improve its score without improving social reasoning. The forced-choice prompt is useful, but prompt changes can themselves alter performance. Add a cleaner comparison: keep the original prompt and **mask the None digit at decoding** for both base and edited models. Then ask whether the edit still improves paired joint accuracy. Also report gains and losses on items where the base already chose real options, and how many formerly-None answers become jointly correct. A social-reasoning claim would need a gain that survives the masked-None comparison; otherwise call it improved benchmark accuracy through abstention suppression.
+
+Exact McNemar and a paired bootstrap are appropriate. Report the paired discordant counts and intervals for each contrast; with 200 items, +2 points is only **four net items**. MMBench and a 2k-token perplexity check are useful smoke tests, but too small to establish preserved general ability.
+
+My prior for **A baked into weights** is a test change around **−3 to +3 points**, centered near zero; a larger steering gain may fail to survive baking. For **B at scale 1**, I would expect roughly **−2 to +3 points** in its trained prompt format, with a weaker prior for immediate JSON. The lost 90-step result suggests the approach can work, but does not establish that this 40-step delta extrapolates safely.
+GPT_EXIT=0

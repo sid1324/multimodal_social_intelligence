@@ -1,0 +1,46 @@
+{
+ "method": "weight orthogonalization of the abstention subspace at its top-k writers",
+ "layer_of_direction": 22,
+ "k": 8,
+ "control": null,
+ "components": [
+  "mlp.22",
+  "attn.22",
+  "attn.21",
+  "mlp.21",
+  "attn.20",
+  "attn.19",
+  "mlp.20",
+  "attn.18"
+ ],
+ "bf16_rounding_if_not_float32": [
+  {
+   "tensor": "language_model.model.layers.22.mlp.down_proj.weight",
+   "delta_fro": 5.187846660614014,
+   "weight_fro": 183.65567016601562,
+   "bf16_realized_fro": 5.196364402770996,
+   "bf16_cosine": 0.9983111780583482,
+   "bf16_entries_changed": 0.8779873251914978
+  },
+  {
+   "tensor": "language_model.model.layers.22.self_attn.o_proj.weight",
+   "delta_fro": 3.3062338829040527,
+   "weight_fro": 100.8253173828125,
+   "bf16_realized_fro": 3.3102850914001465,
+   "bf16_cosine": 0.9987413547369635,
+   "bf16_entries_changed": 0.8935756087303162
+  }
+ ],
+ "tf_dev": {
+  "n": 200,
+  "joint": 0.475,
+  "action": 0.495,
+  "justification": 0.505,
+  "none_a": 0.12,
+  "none_j": 0.115,
+  "lp_gold": -13.0094955,
+  "min_mass": 0.9999977946281433
+ }
+}
+SAVED output/idea5-weightedit/checkpoints/abl_none_L22_k8
+ABLATION_DONE abl_none_L22_k8

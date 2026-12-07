@@ -1,0 +1,25 @@
+I would run **A and B, and drop C**. A tests a specific, observed failure mode. B is the strongest available weight change with some task training behind it. A “right versus wrong” direction is likely to mix visual difficulty, candidate quality, and model confidence; there is no clear reason that moving along it makes an answer more correct. I do not know a different direct weight-editing method I would expect to beat B within five hours. A covariance-regularized, ROME-style update using successful causal steering as its target is worth trying, but that is a better way to *implement A*, not a third arm.
+
+### A: isolate the behavior before baking it
+
+Separate action-None from justification-None. They occur at different answer positions and need not share a direction. Also, at a digit position, “picked None” is entangled with **which digit denotes None on that item**. Balance or match on the None slot, not merely the emitted digit, and check whether a direction learned on some edit-train items works on held-out edit-train items. Otherwise it may encode option position or hard examples.
+
+Apply steering at each relevant digit position separately. Use the sign that *reduces* None selections, then check whether those changed selections become correct. Joint accuracy alone cannot tell you that. Keep the layer and scale search small and specified in advance; roughly 150 correlated configurations on 200 dev items can produce an impressive winner by chance.
+
+The proposed bake is the largest technical risk. A direction measured in the residual stream is not automatically an appropriate `down_proj` output update. And a read-out trained to distinguish assistant from prompt positions may fail to produce the desired magnitude specifically at the two digit positions. Verify the **baked model’s actual activation shift and dev predictions** against the steered model before treating steering gains as weight-edit gains. If that match is poor, report the steering result as a diagnostic, not an edited-checkpoint result.
+
+I would favor a **single-layer additive update** over orthogonalizing every `o_proj` and `down_proj`. The latter removes the direction from many contexts, including potentially useful ones, and a direction measured at one layer has no justified meaning at all 36 layers. Orthogonalization is a useful single-layer ablation if time permits, but it has a higher collateral-damage prior.
+
+### B: test the prompt it was trained for
+
+The LoRA was trained with think-then-JSON, while the proposed benchmark uses immediate JSON. Evaluate the merged delta in **both** prompt formats on dev, with each format’s own unedited base. Choose the test format before seeing test results. An extrapolation scale of 3 or 4 is especially speculative after only 40 GRPO steps; I would prioritize 0.5, 1, and 2. A sign flip is informative, but it is not a sufficient control for selecting the best of several positive scales.
+
+### Evaluation and claim
+
+Freeze the selection rule as well as the checkpoint list before test. Record the full dev sweep, then use one chosen bake per method; do not use test to resolve a close dev tie. A few random directions are weak controls unless they undergo the **same selection procedure**. A shuffled-label abstention direction, matched for None-slot frequency, is a more relevant placebo.
+
+Because test has **no gold None answers**, suppressing None can improve its score without improving social reasoning. The forced-choice prompt is useful, but prompt changes can themselves alter performance. Add a cleaner comparison: keep the original prompt and **mask the None digit at decoding** for both base and edited models. Then ask whether the edit still improves paired joint accuracy. Also report gains and losses on items where the base already chose real options, and how many formerly-None answers become jointly correct. A social-reasoning claim would need a gain that survives the masked-None comparison; otherwise call it improved benchmark accuracy through abstention suppression.
+
+Exact McNemar and a paired bootstrap are appropriate. Report the paired discordant counts and intervals for each contrast; with 200 items, +2 points is only **four net items**. MMBench and a 2k-token perplexity check are useful smoke tests, but too small to establish preserved general ability.
+
+My prior for **A baked into weights** is a test change around **−3 to +3 points**, centered near zero; a larger steering gain may fail to survive baking. For **B at scale 1**, I would expect roughly **−2 to +3 points** in its trained prompt format, with a weaker prior for immediate JSON. The lost 90-step result suggests the approach can work, but does not establish that this 40-step delta extrapolates safely.

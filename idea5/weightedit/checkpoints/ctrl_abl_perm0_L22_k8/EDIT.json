@@ -1,0 +1,145 @@
+{
+ "method": "weight orthogonalization of the abstention subspace at its top-k writers",
+ "layer_of_direction": 22,
+ "k": 8,
+ "control": "perm0",
+ "components": [
+  "mlp.22",
+  "attn.22",
+  "attn.21",
+  "mlp.21",
+  "attn.20",
+  "attn.19",
+  "mlp.20",
+  "attn.18"
+ ],
+ "bf16_rounding_if_not_float32": [
+  {
+   "tensor": "language_model.model.layers.22.mlp.down_proj.weight",
+   "delta_fro": 4.65853214263916,
+   "weight_fro": 183.65567016601562,
+   "bf16_realized_fro": 4.667996883392334,
+   "bf16_cosine": 0.9979174128832515,
+   "bf16_entries_changed": 0.8658005595207214
+  },
+  {
+   "tensor": "language_model.model.layers.22.self_attn.o_proj.weight",
+   "delta_fro": 3.4400649070739746,
+   "weight_fro": 100.8253173828125,
+   "bf16_realized_fro": 3.44393253326416,
+   "bf16_cosine": 0.9988400893585593,
+   "bf16_entries_changed": 0.8892029523849487
+  }
+ ],
+ "tf_dev": {
+  "n": 200,
+  "joint": 0.48,
+  "action": 0.505,
+  "justification": 0.505,
+  "none_a": 0.135,
+  "none_j": 0.13,
+  "lp_gold": -14.604706499999999,
+  "min_mass": 0.9999980926513672
+ },
+ "base": "models/Qwen3-VL-8B-Instruct",
+ "edited_tensors": [
+  {
+   "tensor": "model.language_model.layers.22.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 3.4400527477264404,
+   "rank": 2,
+   "stored_dtype": "bfloat16",
+   "bf16_cosine_realised_vs_intended": 0.998840073205059,
+   "delta_fro_realised": 3.4439325611814664
+  },
+  {
+   "tensor": "model.language_model.layers.21.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 3.489586114883423,
+   "rank": 2,
+   "stored_dtype": "bfloat16",
+   "bf16_cosine_realised_vs_intended": 0.9989135483965751,
+   "delta_fro_realised": 3.493218695263713
+  },
+  {
+   "tensor": "model.language_model.layers.21.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 4.430424690246582,
+   "rank": 2,
+   "stored_dtype": "bfloat16",
+   "bf16_cosine_realised_vs_intended": 0.9977232214814614,
+   "delta_fro_realised": 4.440296209647298
+  },
+  {
+   "tensor": "model.language_model.layers.20.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 3.328326463699341,
+   "rank": 2,
+   "stored_dtype": "bfloat16",
+   "bf16_cosine_realised_vs_intended": 0.9987810190647327,
+   "delta_fro_realised": 3.332322199064774
+  },
+  {
+   "tensor": "model.language_model.layers.19.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 3.162407398223877,
+   "rank": 2,
+   "stored_dtype": "bfloat16",
+   "bf16_cosine_realised_vs_intended": 0.9985930271802593,
+   "delta_fro_realised": 3.166806049875455
+  },
+  {
+   "tensor": "model.language_model.layers.20.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 4.400362968444824,
+   "rank": 2,
+   "stored_dtype": "bfloat16",
+   "bf16_cosine_realised_vs_intended": 0.9977261616831941,
+   "delta_fro_realised": 4.410149085235728
+  },
+  {
+   "tensor": "model.language_model.layers.18.self_attn.o_proj.weight",
+   "shape": [
+    4096,
+    4096
+   ],
+   "delta_fro": 3.2333824634552,
+   "rank": 2,
+   "stored_dtype": "bfloat16",
+   "bf16_cosine_realised_vs_intended": 0.9986760504671519,
+   "delta_fro_realised": 3.237536850713316
+  },
+  {
+   "tensor": "model.language_model.layers.22.mlp.down_proj.weight",
+   "shape": [
+    4096,
+    12288
+   ],
+   "delta_fro": 4.658458232879639,
+   "rank": 2,
+   "stored_dtype": "bfloat16",
+   "bf16_cosine_realised_vs_intended": 0.9979173917131354,
+   "delta_fro_realised": 4.667996964469767
+  }
+ ],
+ "n_edited": 8,
+ "dtype_note": "edited tensors stored in bf16 (rounded from the float32 edit; cosine with the intended update recorded per tensor); every tensor of this checkpoint is bf16, like the base"
+}

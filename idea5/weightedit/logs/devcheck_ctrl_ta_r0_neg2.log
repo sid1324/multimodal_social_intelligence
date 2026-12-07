@@ -1,0 +1,9 @@
+ctrl_ta_r0_neg2 dev/direct 25/200 38s
+ctrl_ta_r0_neg2 dev/direct 50/200 76s
+ctrl_ta_r0_neg2 dev/direct 75/200 115s
+ctrl_ta_r0_neg2 dev/direct 100/200 153s
+ctrl_ta_r0_neg2 dev/direct 125/200 190s
+ctrl_ta_r0_neg2 dev/direct 150/200 229s
+ctrl_ta_r0_neg2 dev/direct 175/200 268s
+ctrl_ta_r0_neg2 dev/direct 200/200 306s
+EVAL_DONE ctrl_ta_r0_neg2 dev direct output/idea5-weightedit/checkpoints/ctrl_ta_r0_neg2

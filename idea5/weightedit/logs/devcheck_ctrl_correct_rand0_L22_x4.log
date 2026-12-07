@@ -1,0 +1,9 @@
+ctrl_correct_rand0_L22_x4 dev/direct 25/200 20s
+ctrl_correct_rand0_L22_x4 dev/direct 50/200 40s
+ctrl_correct_rand0_L22_x4 dev/direct 75/200 61s
+ctrl_correct_rand0_L22_x4 dev/direct 100/200 81s
+ctrl_correct_rand0_L22_x4 dev/direct 125/200 101s
+ctrl_correct_rand0_L22_x4 dev/direct 150/200 123s
+ctrl_correct_rand0_L22_x4 dev/direct 175/200 143s
+ctrl_correct_rand0_L22_x4 dev/direct 200/200 164s
+EVAL_DONE ctrl_correct_rand0_L22_x4 dev direct output/idea5-weightedit/checkpoints/ctrl_correct_rand0_L22_x4

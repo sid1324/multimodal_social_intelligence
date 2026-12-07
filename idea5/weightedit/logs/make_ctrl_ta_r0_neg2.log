@@ -1,0 +1,2 @@
+{"method": "task arithmetic: merged LoRA delta scaled by alpha (ExPO-style)", "recipe": "r0", "adapters": {"r0": "output/idea5-midterm/rl_pilot/matched40/adapter_weights/R0_s0"}, "alpha": -2.0, "lora_scale": 2.0, "rank": 16, "n_matrices": 252, "delta_fro_min_median_max": [0.020779127266047085, 0.04845365049415083, 0.09908478474390818], "delta_fro_total": 0.9045384360470865}
+SAVED output/idea5-weightedit/checkpoints/ctrl_ta_r0_neg2

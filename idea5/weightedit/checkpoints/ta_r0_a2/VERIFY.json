@@ -1,0 +1,3576 @@
+{
+ "name": "ta_r0_a2",
+ "identical_shard_files": [],
+ "tensors_compared_in_rewritten_shards": 750,
+ "tensors_bit_identical_in_rewritten_shards": 498,
+ "n_differing": 252,
+ "matches_EDIT_json": true,
+ "unexpected": [],
+ "missing": [],
+ "differing": [
+  {
+   "tensor": "model.language_model.layers.0.mlp.down_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04577872859301463,
+   "base_fro": 180.91102060572018,
+   "diff_absmax": 4.2129307985305786e-05,
+   "rel": 0.0002530455493520507,
+   "rank": 16,
+   "top_singular_values": [
+    0.022211819161370917,
+    0.015797258403916277,
+    0.013903270911299413
+   ],
+   "energy_top2": 0.35449783962425835,
+   "energy_top16": 0.9999999900937766,
+   "energy_top18": 0.9999999901455138
+  },
+  {
+   "tensor": "model.language_model.layers.0.mlp.gate_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07490972246040611,
+   "base_fro": 174.84739696982186,
+   "diff_absmax": 7.934775203466415e-05,
+   "rel": 0.00042842915455776164,
+   "rank": 16,
+   "top_singular_values": [
+    0.026785598674394978,
+    0.026226523466996866,
+    0.022092549527667326
+   ],
+   "energy_top2": 0.2504334338855303,
+   "energy_top16": 0.9999999965469022,
+   "energy_top18": 0.9999999965527451
+  },
+  {
+   "tensor": "model.language_model.layers.0.mlp.up_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.075650053226896,
+   "base_fro": 164.74715131387924,
+   "diff_absmax": 7.713958621025085e-05,
+   "rel": 0.0004591888395251591,
+   "rank": 16,
+   "top_singular_values": [
+    0.027211040907628346,
+    0.02643821902138491,
+    0.02390062864487165
+   ],
+   "energy_top2": 0.2515180219138536,
+   "energy_top16": 0.9999999969967762,
+   "energy_top18": 0.9999999970004956
+  },
+  {
+   "tensor": "model.language_model.layers.0.self_attn.k_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.021347319410795706,
+   "base_fro": 56.59517246166443,
+   "diff_absmax": 6.348639726638794e-05,
+   "rel": 0.00037719329197654847,
+   "rank": 16,
+   "top_singular_values": [
+    0.008454305768137323,
+    0.0075924631267941765,
+    0.006620811284744599
+   ],
+   "energy_top2": 0.2833410194942459,
+   "energy_top16": 0.9999999956023123,
+   "energy_top18": 0.9999999956345876
+  },
+  {
+   "tensor": "model.language_model.layers.0.self_attn.o_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04523913259121056,
+   "base_fro": 97.29351622071843,
+   "diff_absmax": 7.608719170093536e-05,
+   "rel": 0.00046497582108741785
+  },
+  {
+   "tensor": "model.language_model.layers.0.self_attn.q_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04313183012454781,
+   "base_fro": 102.5888428528024,
+   "diff_absmax": 9.674392640590668e-05,
+   "rel": 0.00042043392756105726
+  },
+  {
+   "tensor": "model.language_model.layers.0.self_attn.v_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02238888956612003,
+   "base_fro": 49.97861487711906,
+   "diff_absmax": 6.862357258796692e-05,
+   "rel": 0.0004479693889309844
+  },
+  {
+   "tensor": "model.language_model.layers.1.mlp.down_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04412796288907048,
+   "base_fro": 115.21751160718287,
+   "diff_absmax": 5.13661652803421e-05,
+   "rel": 0.0003829970138525319
+  },
+  {
+   "tensor": "model.language_model.layers.1.mlp.gate_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0707890650535416,
+   "base_fro": 147.55082589687723,
+   "diff_absmax": 0.00011159852147102356,
+   "rel": 0.0004797605477519715
+  },
+  {
+   "tensor": "model.language_model.layers.1.mlp.up_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08374289307802443,
+   "base_fro": 100.69650453228488,
+   "diff_absmax": 0.00010978244245052338,
+   "rel": 0.0008316365445552795
+  },
+  {
+   "tensor": "model.language_model.layers.1.self_attn.k_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.022120820247456298,
+   "base_fro": 49.52596487204564,
+   "diff_absmax": 9.458325803279877e-05,
+   "rel": 0.0004466509699428822
+  },
+  {
+   "tensor": "model.language_model.layers.1.self_attn.o_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.044481490983203274,
+   "base_fro": 99.33508680971467,
+   "diff_absmax": 7.913541048765182e-05,
+   "rel": 0.00044779234016688974
+  },
+  {
+   "tensor": "model.language_model.layers.1.self_attn.q_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.044926871513587756,
+   "base_fro": 90.67705128777853,
+   "diff_absmax": 9.24374908208847e-05,
+   "rel": 0.000495460217062032
+  },
+  {
+   "tensor": "model.language_model.layers.1.self_attn.v_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02164762249666609,
+   "base_fro": 52.755390915921964,
+   "diff_absmax": 8.750706911087036e-05,
+   "rel": 0.0004103395334737758
+  },
+  {
+   "tensor": "model.language_model.layers.2.mlp.down_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04469392484903644,
+   "base_fro": 112.80812503368401,
+   "diff_absmax": 5.140039138495922e-05,
+   "rel": 0.00039619419998064
+  },
+  {
+   "tensor": "model.language_model.layers.2.mlp.gate_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.06927348115743405,
+   "base_fro": 123.11699662533678,
+   "diff_absmax": 0.00010227411985397339,
+   "rel": 0.000562663832421477
+  },
+  {
+   "tensor": "model.language_model.layers.2.mlp.up_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07360642024532929,
+   "base_fro": 110.39604328127193,
+   "diff_absmax": 9.415298700332642e-05,
+   "rel": 0.000666748717232479
+  },
+  {
+   "tensor": "model.language_model.layers.2.self_attn.k_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0213028500483449,
+   "base_fro": 51.99174351259347,
+   "diff_absmax": 6.787292659282684e-05,
+   "rel": 0.0004097352504284629
+  },
+  {
+   "tensor": "model.language_model.layers.2.self_attn.o_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.043964765840774765,
+   "base_fro": 100.95820400389657,
+   "diff_absmax": 7.519684731960297e-05,
+   "rel": 0.00043547492028560557
+  },
+  {
+   "tensor": "model.language_model.layers.2.self_attn.q_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04362956084484645,
+   "base_fro": 98.2711904427076,
+   "diff_absmax": 9.366124868392944e-05,
+   "rel": 0.0004439710219067979
+  },
+  {
+   "tensor": "model.language_model.layers.2.self_attn.v_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.021771701909370632,
+   "base_fro": 54.37577205350115,
+   "diff_absmax": 8.114345837384462e-05,
+   "rel": 0.00040039343051440486
+  },
+  {
+   "tensor": "model.language_model.layers.3.mlp.down_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.043890633459542396,
+   "base_fro": 130.90757527689814,
+   "diff_absmax": 4.269089549779892e-05,
+   "rel": 0.0003352795540418811
+  },
+  {
+   "tensor": "model.language_model.layers.3.mlp.gate_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07046527643044716,
+   "base_fro": 164.4970607891016,
+   "diff_absmax": 0.00011259689927101135,
+   "rel": 0.00042836799692603193
+  },
+  {
+   "tensor": "model.language_model.layers.3.mlp.up_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07382536265937321,
+   "base_fro": 120.42812540011603,
+   "diff_absmax": 0.00010774470865726471,
+   "rel": 0.000613024261683825
+  },
+  {
+   "tensor": "model.language_model.layers.3.self_attn.k_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.021869120985297537,
+   "base_fro": 50.717199332118774,
+   "diff_absmax": 6.812810897827148e-05,
+   "rel": 0.0004311973309505678
+  },
+  {
+   "tensor": "model.language_model.layers.3.self_attn.o_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.043795881121671536,
+   "base_fro": 102.16617458525879,
+   "diff_absmax": 7.39708193577826e-05,
+   "rel": 0.0004286730055173339
+  },
+  {
+   "tensor": "model.language_model.layers.3.self_attn.q_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04451868353052152,
+   "base_fro": 97.43725019643486,
+   "diff_absmax": 7.924716919660568e-05,
+   "rel": 0.0004568959349814494
+  },
+  {
+   "tensor": "model.language_model.layers.3.self_attn.v_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02173854998454716,
+   "base_fro": 55.24839643425444,
+   "diff_absmax": 8.273124694824219e-05,
+   "rel": 0.00039346933825339206
+  },
+  {
+   "tensor": "model.language_model.layers.4.mlp.down_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.047585108281994845,
+   "base_fro": 156.5474808826025,
+   "diff_absmax": 4.5515596866607666e-05,
+   "rel": 0.0003039659789714514
+  },
+  {
+   "tensor": "model.language_model.layers.4.mlp.gate_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07578965897535526,
+   "base_fro": 222.27322914158202,
+   "diff_absmax": 0.00012115808203816414,
+   "rel": 0.00034097520096349214
+  },
+  {
+   "tensor": "model.language_model.layers.4.mlp.up_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07471909542968816,
+   "base_fro": 148.18759686801343,
+   "diff_absmax": 0.00011936947703361511,
+   "rel": 0.0005042196311222887
+  },
+  {
+   "tensor": "model.language_model.layers.4.self_attn.k_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.021359223718745178,
+   "base_fro": 52.369456036813766,
+   "diff_absmax": 6.141141057014465e-05,
+   "rel": 0.00040785651284463303
+  },
+  {
+   "tensor": "model.language_model.layers.4.self_attn.o_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.043961059560468474,
+   "base_fro": 104.35455845475664,
+   "diff_absmax": 7.28406012058258e-05,
+   "rel": 0.0004212663079737717
+  },
+  {
+   "tensor": "model.language_model.layers.4.self_attn.q_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.042946176401635366,
+   "base_fro": 100.35320940898563,
+   "diff_absmax": 7.935846224427223e-05,
+   "rel": 0.00042795020363135453
+  },
+  {
+   "tensor": "model.language_model.layers.4.self_attn.v_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.022021597305879728,
+   "base_fro": 55.69470603233373,
+   "diff_absmax": 8.959323167800903e-05,
+   "rel": 0.0003953983937556834
+  },
+  {
+   "tensor": "model.language_model.layers.5.mlp.down_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.045382746936990244,
+   "base_fro": 167.68594357031495,
+   "diff_absmax": 4.008086398243904e-05,
+   "rel": 0.00027064133087553705
+  },
+  {
+   "tensor": "model.language_model.layers.5.mlp.gate_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07896639966285322,
+   "base_fro": 228.32725538136276,
+   "diff_absmax": 0.00010105129331350327,
+   "rel": 0.00034584745273164995
+  },
+  {
+   "tensor": "model.language_model.layers.5.mlp.up_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07811968306946529,
+   "base_fro": 166.45361697064862,
+   "diff_absmax": 0.00010415725409984589,
+   "rel": 0.0004693180267944578
+  },
+  {
+   "tensor": "model.language_model.layers.5.self_attn.k_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.022091394510558096,
+   "base_fro": 51.219575857669746,
+   "diff_absmax": 7.269904017448425e-05,
+   "rel": 0.00043130764245190593
+  },
+  {
+   "tensor": "model.language_model.layers.5.self_attn.o_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.044427385173834516,
+   "base_fro": 101.06412595266367,
+   "diff_absmax": 8.51806253194809e-05,
+   "rel": 0.00043959599665111015
+  },
+  {
+   "tensor": "model.language_model.layers.5.self_attn.q_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.044489059978800975,
+   "base_fro": 100.28551304131187,
+   "diff_absmax": 7.663480937480927e-05,
+   "rel": 0.0004436239954266778
+  },
+  {
+   "tensor": "model.language_model.layers.5.self_attn.v_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.021707758241845863,
+   "base_fro": 54.68015674244129,
+   "diff_absmax": 9.28584486246109e-05,
+   "rel": 0.0003969951721992208
+  },
+  {
+   "tensor": "model.language_model.layers.6.mlp.down_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.050193470117681105,
+   "base_fro": 172.73870455706168,
+   "diff_absmax": 7.944926619529724e-05,
+   "rel": 0.000290574542899275
+  },
+  {
+   "tensor": "model.language_model.layers.6.mlp.gate_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08010167906569778,
+   "base_fro": 216.4820326706381,
+   "diff_absmax": 0.00010048970580101013,
+   "rel": 0.00037001536837732275
+  },
+  {
+   "tensor": "model.language_model.layers.6.mlp.up_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08097676313979689,
+   "base_fro": 172.01512400100722,
+   "diff_absmax": 0.00013697892427444458,
+   "rel": 0.00047075374104501845
+  },
+  {
+   "tensor": "model.language_model.layers.6.self_attn.k_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.022259624158316175,
+   "base_fro": 51.64514540854757,
+   "diff_absmax": 7.508322596549988e-05,
+   "rel": 0.0004310109688379748
+  },
+  {
+   "tensor": "model.language_model.layers.6.self_attn.o_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.044929125503051934,
+   "base_fro": 105.1494703172791,
+   "diff_absmax": 7.193535566329956e-05,
+   "rel": 0.00042728817717752
+  },
+  {
+   "tensor": "model.language_model.layers.6.self_attn.q_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0455253040019928,
+   "base_fro": 102.96127963758089,
+   "diff_absmax": 8.108792826533318e-05,
+   "rel": 0.00044215946190878587
+  },
+  {
+   "tensor": "model.language_model.layers.6.self_attn.v_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.022424237296909396,
+   "base_fro": 55.518785411521485,
+   "diff_absmax": 8.858088403940201e-05,
+   "rel": 0.0004039036000282497
+  },
+  {
+   "tensor": "model.language_model.layers.7.mlp.down_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04608292987468614,
+   "base_fro": 173.72039103522297,
+   "diff_absmax": 4.050508141517639e-05,
+   "rel": 0.0002652707008087641
+  },
+  {
+   "tensor": "model.language_model.layers.7.mlp.gate_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07937553202972272,
+   "base_fro": 213.1048621742143,
+   "diff_absmax": 0.00013763783499598503,
+   "rel": 0.0003724717081529225
+  },
+  {
+   "tensor": "model.language_model.layers.7.mlp.up_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07814926679573637,
+   "base_fro": 173.6729419642603,
+   "diff_absmax": 0.00011569960042834282,
+   "rel": 0.0004499795184664892
+  },
+  {
+   "tensor": "model.language_model.layers.7.self_attn.k_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.022732654700626024,
+   "base_fro": 51.74814292085873,
+   "diff_absmax": 8.842628449201584e-05,
+   "rel": 0.0004392941160302567
+  },
+  {
+   "tensor": "model.language_model.layers.7.self_attn.o_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04506453929591659,
+   "base_fro": 103.83820326692799,
+   "diff_absmax": 7.663760334253311e-05,
+   "rel": 0.0004339880494664669
+  },
+  {
+   "tensor": "model.language_model.layers.7.self_attn.q_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04390263950942734,
+   "base_fro": 100.28897291628532,
+   "diff_absmax": 9.129755198955536e-05,
+   "rel": 0.0004377613832586998
+  },
+  {
+   "tensor": "model.language_model.layers.7.self_attn.v_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.022475923851479236,
+   "base_fro": 59.48722621063989,
+   "diff_absmax": 0.00010380055755376816,
+   "rel": 0.0003778277335018722
+  },
+  {
+   "tensor": "model.language_model.layers.8.mlp.down_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.045535895324568317,
+   "base_fro": 181.29257667997726,
+   "diff_absmax": 3.962963819503784e-05,
+   "rel": 0.00025117352380593915
+  },
+  {
+   "tensor": "model.language_model.layers.8.mlp.gate_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07740856461313886,
+   "base_fro": 194.5381811253458,
+   "diff_absmax": 9.497255086898804e-05,
+   "rel": 0.0003979093675357363
+  },
+  {
+   "tensor": "model.language_model.layers.8.mlp.up_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07816448268393794,
+   "base_fro": 180.47829836616498,
+   "diff_absmax": 8.320435881614685e-05,
+   "rel": 0.000433096296848684
+  },
+  {
+   "tensor": "model.language_model.layers.8.self_attn.k_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.021833860022812096,
+   "base_fro": 52.92137865588273,
+   "diff_absmax": 8.902139961719513e-05,
+   "rel": 0.0004125716407500478
+  },
+  {
+   "tensor": "model.language_model.layers.8.self_attn.o_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.044932846985628556,
+   "base_fro": 106.43198932713739,
+   "diff_absmax": 7.582828402519226e-05,
+   "rel": 0.00042217426611767606
+  },
+  {
+   "tensor": "model.language_model.layers.8.self_attn.q_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.043014060408392965,
+   "base_fro": 102.05760062866305,
+   "diff_absmax": 8.57766717672348e-05,
+   "rel": 0.0004214684662722944
+  },
+  {
+   "tensor": "model.language_model.layers.8.self_attn.v_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.023382296936423484,
+   "base_fro": 59.07259774110058,
+   "diff_absmax": 0.0001134779304265976,
+   "rel": 0.0003958230690802163
+  },
+  {
+   "tensor": "model.language_model.layers.9.mlp.gate_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07733099432157782,
+   "base_fro": 206.5576973709177,
+   "diff_absmax": 8.742976933717728e-05,
+   "rel": 0.00037437963003002396
+  },
+  {
+   "tensor": "model.language_model.layers.9.self_attn.k_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.022704738166790615,
+   "base_fro": 51.20186810084965,
+   "diff_absmax": 9.361933916807175e-05,
+   "rel": 0.0004434357379709325
+  },
+  {
+   "tensor": "model.language_model.layers.9.self_attn.o_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0444060908857246,
+   "base_fro": 104.98849758875527,
+   "diff_absmax": 7.293559610843658e-05,
+   "rel": 0.00042296148535876074
+  },
+  {
+   "tensor": "model.language_model.layers.9.self_attn.q_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04387246339212646,
+   "base_fro": 99.7988791416383,
+   "diff_absmax": 7.756799459457397e-05,
+   "rel": 0.00043960877887076283
+  },
+  {
+   "tensor": "model.language_model.layers.9.self_attn.v_proj.weight",
+   "shard": "model-00001-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02342468967690538,
+   "base_fro": 59.85972907961636,
+   "diff_absmax": 0.00011876889038830996,
+   "rel": 0.00039132635641817557
+  },
+  {
+   "tensor": "model.language_model.layers.10.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04488851824682801,
+   "base_fro": 177.8330162030234,
+   "diff_absmax": 4.114583134651184e-05,
+   "rel": 0.00025241948433006925
+  },
+  {
+   "tensor": "model.language_model.layers.10.mlp.gate_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07640280976924356,
+   "base_fro": 203.85025237109457,
+   "diff_absmax": 8.809752762317657e-05,
+   "rel": 0.0003747987009118723
+  },
+  {
+   "tensor": "model.language_model.layers.10.mlp.up_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07811697397487918,
+   "base_fro": 177.79798293943543,
+   "diff_absmax": 8.839182555675507e-05,
+   "rel": 0.00043935804379450534
+  },
+  {
+   "tensor": "model.language_model.layers.10.self_attn.k_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.022109117031560044,
+   "base_fro": 52.51736188673092,
+   "diff_absmax": 9.406358003616333e-05,
+   "rel": 0.00042098681725949666
+  },
+  {
+   "tensor": "model.language_model.layers.10.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04605382370442785,
+   "base_fro": 106.6585183708317,
+   "diff_absmax": 9.101629257202148e-05,
+   "rel": 0.0004317875816004431
+  },
+  {
+   "tensor": "model.language_model.layers.10.self_attn.q_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04558070805718022,
+   "base_fro": 102.36817782240323,
+   "diff_absmax": 0.00010746903717517853,
+   "rel": 0.00044526247342467504
+  },
+  {
+   "tensor": "model.language_model.layers.10.self_attn.v_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.022387598611161092,
+   "base_fro": 58.95328353047753,
+   "diff_absmax": 8.971244096755981e-05,
+   "rel": 0.0003797515129006717
+  },
+  {
+   "tensor": "model.language_model.layers.11.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04645161624862392,
+   "base_fro": 180.61462381240102,
+   "diff_absmax": 5.302950739860535e-05,
+   "rel": 0.0002571863521797206
+  },
+  {
+   "tensor": "model.language_model.layers.11.mlp.gate_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0777184068342408,
+   "base_fro": 198.67056141584428,
+   "diff_absmax": 9.51569527387619e-05,
+   "rel": 0.00039119236529243855
+  },
+  {
+   "tensor": "model.language_model.layers.11.mlp.up_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07905216925229706,
+   "base_fro": 181.37117392913632,
+   "diff_absmax": 9.642913937568665e-05,
+   "rel": 0.0004358585079411991
+  },
+  {
+   "tensor": "model.language_model.layers.11.self_attn.k_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02205492585322304,
+   "base_fro": 53.013317091384856,
+   "diff_absmax": 9.107217192649841e-05,
+   "rel": 0.0004160261433029092
+  },
+  {
+   "tensor": "model.language_model.layers.11.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0454864157024719,
+   "base_fro": 106.05877071407534,
+   "diff_absmax": 8.643884211778641e-05,
+   "rel": 0.0004288793411070083
+  },
+  {
+   "tensor": "model.language_model.layers.11.self_attn.q_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04366707126033956,
+   "base_fro": 102.67260896657704,
+   "diff_absmax": 8.41636210680008e-05,
+   "rel": 0.0004253039997703231
+  },
+  {
+   "tensor": "model.language_model.layers.11.self_attn.v_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.021918173655974756,
+   "base_fro": 59.66483167360184,
+   "diff_absmax": 7.870979607105255e-05,
+   "rel": 0.00036735499022068395
+  },
+  {
+   "tensor": "model.language_model.layers.12.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0461593965585678,
+   "base_fro": 181.9897039948306,
+   "diff_absmax": 4.6143075451254845e-05,
+   "rel": 0.00025363740665174637
+  },
+  {
+   "tensor": "model.language_model.layers.12.mlp.gate_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0778782806040481,
+   "base_fro": 194.53394728936303,
+   "diff_absmax": 0.0001021060161292553,
+   "rel": 0.00040033259844466447
+  },
+  {
+   "tensor": "model.language_model.layers.12.mlp.up_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07727781351766827,
+   "base_fro": 184.15104413611266,
+   "diff_absmax": 7.970817387104034e-05,
+   "rel": 0.0004196436348226701
+  },
+  {
+   "tensor": "model.language_model.layers.12.self_attn.k_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.020779126456506068,
+   "base_fro": 52.1878124755985,
+   "diff_absmax": 7.959362119436264e-05,
+   "rel": 0.0003981605181520452
+  },
+  {
+   "tensor": "model.language_model.layers.12.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0462672620583636,
+   "base_fro": 105.57336188483823,
+   "diff_absmax": 8.45128670334816e-05,
+   "rel": 0.00043824750138044254
+  },
+  {
+   "tensor": "model.language_model.layers.12.self_attn.q_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.043392451396189295,
+   "base_fro": 102.6000709661979,
+   "diff_absmax": 0.00010416907025501132,
+   "rel": 0.00042292808365098646
+  },
+  {
+   "tensor": "model.language_model.layers.12.self_attn.v_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.024002135766621743,
+   "base_fro": 59.40102253021277,
+   "diff_absmax": 0.00010028108954429626,
+   "rel": 0.00040406940393010384
+  },
+  {
+   "tensor": "model.language_model.layers.13.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04777476315593246,
+   "base_fro": 182.5937632989103,
+   "diff_absmax": 5.744118243455887e-05,
+   "rel": 0.00026164509834722036
+  },
+  {
+   "tensor": "model.language_model.layers.13.mlp.gate_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08075424752783318,
+   "base_fro": 188.70653820445224,
+   "diff_absmax": 9.935593698173761e-05,
+   "rel": 0.00042793560994871724
+  },
+  {
+   "tensor": "model.language_model.layers.13.mlp.up_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07998331270920754,
+   "base_fro": 186.0732916969208,
+   "diff_absmax": 8.781999349594116e-05,
+   "rel": 0.0004298484321945874
+  },
+  {
+   "tensor": "model.language_model.layers.13.self_attn.k_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.020942000076314495,
+   "base_fro": 51.91604691537463,
+   "diff_absmax": 9.761378169059753e-05,
+   "rel": 0.00040338202387502363
+  },
+  {
+   "tensor": "model.language_model.layers.13.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04643971692984156,
+   "base_fro": 102.52185249781961,
+   "diff_absmax": 8.137524127960205e-05,
+   "rel": 0.0004529738372687834
+  },
+  {
+   "tensor": "model.language_model.layers.13.self_attn.q_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04275955957700947,
+   "base_fro": 102.88982123084249,
+   "diff_absmax": 7.974496111273766e-05,
+   "rel": 0.00041558590602538406
+  },
+  {
+   "tensor": "model.language_model.layers.13.self_attn.v_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.023358193826121938,
+   "base_fro": 58.32489279620981,
+   "diff_absmax": 0.00011406093835830688,
+   "rel": 0.00040048412789607133
+  },
+  {
+   "tensor": "model.language_model.layers.14.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04694244862226847,
+   "base_fro": 181.20703184976077,
+   "diff_absmax": 4.521757364273071e-05,
+   "rel": 0.0002590542328467064
+  },
+  {
+   "tensor": "model.language_model.layers.14.mlp.gate_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0816111790884457,
+   "base_fro": 185.95890556736825,
+   "diff_absmax": 9.350478649139404e-05,
+   "rel": 0.0004388667423022664
+  },
+  {
+   "tensor": "model.language_model.layers.14.mlp.up_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08410041777235472,
+   "base_fro": 184.1700972507411,
+   "diff_absmax": 0.00010161846876144409,
+   "rel": 0.00045664534594807194
+  },
+  {
+   "tensor": "model.language_model.layers.14.self_attn.k_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.022615730581011205,
+   "base_fro": 52.258563729617954,
+   "diff_absmax": 8.712895214557648e-05,
+   "rel": 0.00043276601894425123
+  },
+  {
+   "tensor": "model.language_model.layers.14.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0479190892324294,
+   "base_fro": 102.25391229157597,
+   "diff_absmax": 9.048357605934143e-05,
+   "rel": 0.00046862841879133794
+  },
+  {
+   "tensor": "model.language_model.layers.14.self_attn.q_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04612113795434725,
+   "base_fro": 102.69291384630614,
+   "diff_absmax": 0.00011316314339637756,
+   "rel": 0.00044911704446690234
+  },
+  {
+   "tensor": "model.language_model.layers.14.self_attn.v_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.023642427411507544,
+   "base_fro": 56.77755013290994,
+   "diff_absmax": 8.655781857669353e-05,
+   "rel": 0.00041640450065498155
+  },
+  {
+   "tensor": "model.language_model.layers.15.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05090153245415977,
+   "base_fro": 180.47562601984822,
+   "diff_absmax": 5.572568625211716e-05,
+   "rel": 0.0002820410355499294
+  },
+  {
+   "tensor": "model.language_model.layers.15.mlp.gate_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08358900336354332,
+   "base_fro": 179.52047679262623,
+   "diff_absmax": 0.00010694935917854309,
+   "rel": 0.00046562378207195534
+  },
+  {
+   "tensor": "model.language_model.layers.15.mlp.up_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08398300708014399,
+   "base_fro": 182.45173081324938,
+   "diff_absmax": 9.80030745267868e-05,
+   "rel": 0.0004603026055483452
+  },
+  {
+   "tensor": "model.language_model.layers.15.self_attn.k_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02206526223411856,
+   "base_fro": 51.91822041331813,
+   "diff_absmax": 8.909404277801514e-05,
+   "rel": 0.0004250003574555947
+  },
+  {
+   "tensor": "model.language_model.layers.15.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.048377994680963654,
+   "base_fro": 99.31594882338054,
+   "diff_absmax": 8.158199489116669e-05,
+   "rel": 0.0004871120424675912
+  },
+  {
+   "tensor": "model.language_model.layers.15.self_attn.q_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04368162607851886,
+   "base_fro": 103.28094220902024,
+   "diff_absmax": 8.156150579452515e-05,
+   "rel": 0.0004229398487681868
+  },
+  {
+   "tensor": "model.language_model.layers.15.self_attn.v_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.023951696355513512,
+   "base_fro": 55.99600511337188,
+   "diff_absmax": 9.075552225112915e-05,
+   "rel": 0.000427739377247
+  },
+  {
+   "tensor": "model.language_model.layers.16.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.052004727313339105,
+   "base_fro": 178.82340972675723,
+   "diff_absmax": 5.4445117712020874e-05,
+   "rel": 0.00029081610395866237
+  },
+  {
+   "tensor": "model.language_model.layers.16.mlp.gate_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08407544868053511,
+   "base_fro": 182.8063345426812,
+   "diff_absmax": 0.0001115771010518074,
+   "rel": 0.00045991540113127406
+  },
+  {
+   "tensor": "model.language_model.layers.16.mlp.up_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0879857877608013,
+   "base_fro": 182.36050973324603,
+   "diff_absmax": 9.828805923461914e-05,
+   "rel": 0.00048248268163707963
+  },
+  {
+   "tensor": "model.language_model.layers.16.self_attn.k_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02285648161187504,
+   "base_fro": 50.19956331022821,
+   "diff_absmax": 7.858645403757691e-05,
+   "rel": 0.0004553123594048877
+  },
+  {
+   "tensor": "model.language_model.layers.16.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.049051726693626445,
+   "base_fro": 101.65565603205555,
+   "diff_absmax": 7.715076208114624e-05,
+   "rel": 0.00048252825871448546
+  },
+  {
+   "tensor": "model.language_model.layers.16.self_attn.q_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.045734961157795906,
+   "base_fro": 99.82231227800132,
+   "diff_absmax": 8.360110223293304e-05,
+   "rel": 0.00045816371224126514
+  },
+  {
+   "tensor": "model.language_model.layers.16.self_attn.v_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02578667867627299,
+   "base_fro": 55.86784472944964,
+   "diff_absmax": 0.0001042485237121582,
+   "rel": 0.0004615656609119207
+  },
+  {
+   "tensor": "model.language_model.layers.17.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.054054328512667754,
+   "base_fro": 179.7036940197928,
+   "diff_absmax": 5.2199698984622955e-05,
+   "rel": 0.00030079698031535253
+  },
+  {
+   "tensor": "model.language_model.layers.17.mlp.gate_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08734548450087529,
+   "base_fro": 180.72748742051175,
+   "diff_absmax": 0.00012496579438447952,
+   "rel": 0.0004832993904111676
+  },
+  {
+   "tensor": "model.language_model.layers.17.mlp.up_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.09027715034637494,
+   "base_fro": 183.42480258687763,
+   "diff_absmax": 0.0001064687967300415,
+   "rel": 0.0004921752624136854
+  },
+  {
+   "tensor": "model.language_model.layers.17.self_attn.k_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.023633055137170848,
+   "base_fro": 49.19350787110179,
+   "diff_absmax": 8.292077109217644e-05,
+   "rel": 0.00048041004107889285
+  },
+  {
+   "tensor": "model.language_model.layers.17.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05291446218237943,
+   "base_fro": 101.0758022262044,
+   "diff_absmax": 9.037647396326065e-05,
+   "rel": 0.0005235126609626958
+  },
+  {
+   "tensor": "model.language_model.layers.17.self_attn.q_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04610095770379228,
+   "base_fro": 101.4890154123504,
+   "diff_absmax": 9.037298150360584e-05,
+   "rel": 0.00045424578725573254
+  },
+  {
+   "tensor": "model.language_model.layers.17.self_attn.v_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.027078199713116164,
+   "base_fro": 54.6777918435934,
+   "diff_absmax": 0.00010995380580425262,
+   "rel": 0.0004952321372189598
+  },
+  {
+   "tensor": "model.language_model.layers.18.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.053375783252537855,
+   "base_fro": 179.62302868397677,
+   "diff_absmax": 5.624815821647644e-05,
+   "rel": 0.0002971544553256897
+  },
+  {
+   "tensor": "model.language_model.layers.18.mlp.gate_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08704583515557314,
+   "base_fro": 179.44507171808905,
+   "diff_absmax": 9.553367272019386e-05,
+   "rel": 0.0004850834537953958
+  },
+  {
+   "tensor": "model.language_model.layers.18.mlp.up_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08906390162100138,
+   "base_fro": 183.4500794729036,
+   "diff_absmax": 0.00010435841977596283,
+   "rel": 0.00048549393860664156
+  },
+  {
+   "tensor": "model.language_model.layers.18.self_attn.k_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.025610699651116977,
+   "base_fro": 49.92238781478671,
+   "diff_absmax": 0.0001051565632224083,
+   "rel": 0.0005130103100463324
+  },
+  {
+   "tensor": "model.language_model.layers.18.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05434646327624903,
+   "base_fro": 101.19024047997496,
+   "diff_absmax": 0.00010021775960922241,
+   "rel": 0.0005370721822427521
+  },
+  {
+   "tensor": "model.language_model.layers.18.self_attn.q_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.046988483362844474,
+   "base_fro": 99.96282403703889,
+   "diff_absmax": 9.403005242347717e-05,
+   "rel": 0.00047005958280484344
+  },
+  {
+   "tensor": "model.language_model.layers.18.self_attn.v_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.028205784929820676,
+   "base_fro": 55.90461748478117,
+   "diff_absmax": 9.29362140595913e-05,
+   "rel": 0.0005045340832087635
+  },
+  {
+   "tensor": "model.language_model.layers.19.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0543435573895387,
+   "base_fro": 179.83018874647112,
+   "diff_absmax": 5.661696195602417e-05,
+   "rel": 0.00030219374048566196
+  },
+  {
+   "tensor": "model.language_model.layers.19.mlp.gate_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08649589988403529,
+   "base_fro": 178.8050012037634,
+   "diff_absmax": 9.727058932185173e-05,
+   "rel": 0.00048374429854714136
+  },
+  {
+   "tensor": "model.language_model.layers.19.mlp.up_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08884045356508224,
+   "base_fro": 184.57673634178568,
+   "diff_absmax": 0.0001009628176689148,
+   "rel": 0.00048131988530003046
+  },
+  {
+   "tensor": "model.language_model.layers.19.self_attn.k_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.023427868448756807,
+   "base_fro": 48.365038900548264,
+   "diff_absmax": 9.560957551002502e-05,
+   "rel": 0.0004843967663694204
+  },
+  {
+   "tensor": "model.language_model.layers.19.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05696453414649421,
+   "base_fro": 101.98046037178382,
+   "diff_absmax": 0.0001060953363776207,
+   "rel": 0.0005585828298756659
+  },
+  {
+   "tensor": "model.language_model.layers.19.self_attn.q_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04834002560189054,
+   "base_fro": 100.73524983473936,
+   "diff_absmax": 0.00010142440441995859,
+   "rel": 0.0004798719979470393
+  },
+  {
+   "tensor": "model.language_model.layers.19.self_attn.v_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.029922228805866913,
+   "base_fro": 54.864353873768756,
+   "diff_absmax": 0.00011625513434410095,
+   "rel": 0.0005453856045532153
+  },
+  {
+   "tensor": "model.language_model.layers.20.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.054026013655017316,
+   "base_fro": 181.09314554247686,
+   "diff_absmax": 5.916878581047058e-05,
+   "rel": 0.0002983327364113021
+  },
+  {
+   "tensor": "model.language_model.layers.20.mlp.gate_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08949890758288206,
+   "base_fro": 177.07449851344506,
+   "diff_absmax": 0.00012053572572767735,
+   "rel": 0.0005054308120832346
+  },
+  {
+   "tensor": "model.language_model.layers.20.mlp.up_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.09279400957516688,
+   "base_fro": 184.90159357767325,
+   "diff_absmax": 0.00010069739073514938,
+   "rel": 0.0005018561916081382
+  },
+  {
+   "tensor": "model.language_model.layers.20.self_attn.k_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.025473004331455117,
+   "base_fro": 48.19073577686573,
+   "diff_absmax": 9.242817759513855e-05,
+   "rel": 0.0005285871635038118
+  },
+  {
+   "tensor": "model.language_model.layers.20.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05385941373845457,
+   "base_fro": 99.995915597965,
+   "diff_absmax": 0.00010663270950317383,
+   "rel": 0.0005386161366329912
+  },
+  {
+   "tensor": "model.language_model.layers.20.self_attn.q_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04890652650133162,
+   "base_fro": 103.8379425185744,
+   "diff_absmax": 0.00011244416236877441,
+   "rel": 0.00047098897874043764
+  },
+  {
+   "tensor": "model.language_model.layers.20.self_attn.v_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02747737101026663,
+   "base_fro": 54.96881584936211,
+   "diff_absmax": 0.00012490875087678432,
+   "rel": 0.0004998719835181877
+  },
+  {
+   "tensor": "model.language_model.layers.21.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05601670426223984,
+   "base_fro": 182.5094919448114,
+   "diff_absmax": 6.845220923423767e-05,
+   "rel": 0.0003069248819079426
+  },
+  {
+   "tensor": "model.language_model.layers.21.mlp.gate_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08915499223974645,
+   "base_fro": 174.64238963020978,
+   "diff_absmax": 0.00011488888412714005,
+   "rel": 0.0005105002996610643
+  },
+  {
+   "tensor": "model.language_model.layers.21.mlp.up_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.09076767554726013,
+   "base_fro": 184.5844106332523,
+   "diff_absmax": 0.00011922791600227356,
+   "rel": 0.000491740744713295
+  },
+  {
+   "tensor": "model.language_model.layers.21.self_attn.k_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.023869520352708985,
+   "base_fro": 48.202260709858685,
+   "diff_absmax": 9.254179894924164e-05,
+   "rel": 0.000495195038597578
+  },
+  {
+   "tensor": "model.language_model.layers.21.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.052619022126462044,
+   "base_fro": 98.84701608744975,
+   "diff_absmax": 9.570643305778503e-05,
+   "rel": 0.0005323278760373516
+  },
+  {
+   "tensor": "model.language_model.layers.21.self_attn.q_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04724679180646731,
+   "base_fro": 102.61915388617285,
+   "diff_absmax": 9.37487930059433e-05,
+   "rel": 0.00046040909535148154
+  },
+  {
+   "tensor": "model.language_model.layers.21.self_attn.v_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.027061062529321542,
+   "base_fro": 54.42188614826646,
+   "diff_absmax": 9.756162762641907e-05,
+   "rel": 0.0004972459509322526
+  },
+  {
+   "tensor": "model.language_model.layers.22.self_attn.k_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02291032515299009,
+   "base_fro": 46.669822338684554,
+   "diff_absmax": 9.131990373134613e-05,
+   "rel": 0.0004909023434186025
+  },
+  {
+   "tensor": "model.language_model.layers.22.self_attn.o_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.055342215360825786,
+   "base_fro": 100.82532240605845,
+   "diff_absmax": 0.00011277664452791214,
+   "rel": 0.0005488920247429861
+  },
+  {
+   "tensor": "model.language_model.layers.22.self_attn.q_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.051336727872236726,
+   "base_fro": 100.88903754125451,
+   "diff_absmax": 0.0001102350652217865,
+   "rel": 0.0005088434692544731
+  },
+  {
+   "tensor": "model.language_model.layers.22.self_attn.v_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.027584967069334616,
+   "base_fro": 54.49015914640677,
+   "diff_absmax": 9.604205843061209e-05,
+   "rel": 0.0005062375941170957
+  },
+  {
+   "tensor": "model.language_model.layers.9.mlp.down_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.045477061335413016,
+   "base_fro": 174.78029192421863,
+   "diff_absmax": 4.556030035018921e-05,
+   "rel": 0.00026019559090295483
+  },
+  {
+   "tensor": "model.language_model.layers.9.mlp.up_proj.weight",
+   "shard": "model-00002-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.07561088945326419,
+   "base_fro": 175.0334425728597,
+   "diff_absmax": 7.72867351770401e-05,
+   "rel": 0.00043197967395168085
+  },
+  {
+   "tensor": "model.language_model.layers.22.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0527979116116918,
+   "base_fro": 183.65566925506735,
+   "diff_absmax": 6.525521166622639e-05,
+   "rel": 0.0002874831570724029
+  },
+  {
+   "tensor": "model.language_model.layers.22.mlp.gate_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08852192082780479,
+   "base_fro": 178.52449255567743,
+   "diff_absmax": 0.00011516772792674601,
+   "rel": 0.0004958530874983273
+  },
+  {
+   "tensor": "model.language_model.layers.22.mlp.up_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.09211444928611383,
+   "base_fro": 187.75167585964988,
+   "diff_absmax": 9.977445006370544e-05,
+   "rel": 0.0004906185197248103
+  },
+  {
+   "tensor": "model.language_model.layers.23.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.054137273104847734,
+   "base_fro": 185.37453332548563,
+   "diff_absmax": 7.161591202020645e-05,
+   "rel": 0.00029204266699240744
+  },
+  {
+   "tensor": "model.language_model.layers.23.mlp.gate_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08838629838490719,
+   "base_fro": 182.1722236963642,
+   "diff_absmax": 0.00011699274182319641,
+   "rel": 0.00048517988413110207
+  },
+  {
+   "tensor": "model.language_model.layers.23.mlp.up_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.09129658172753612,
+   "base_fro": 188.33816765642513,
+   "diff_absmax": 0.00011196918785572052,
+   "rel": 0.0004847481679554375
+  },
+  {
+   "tensor": "model.language_model.layers.23.self_attn.k_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.027053061874082563,
+   "base_fro": 48.59106496390088,
+   "diff_absmax": 0.00011238642036914825,
+   "rel": 0.0005567497212539124
+  },
+  {
+   "tensor": "model.language_model.layers.23.self_attn.o_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05212832711502585,
+   "base_fro": 104.20923965824119,
+   "diff_absmax": 0.00010508857667446136,
+   "rel": 0.0005002274969665167
+  },
+  {
+   "tensor": "model.language_model.layers.23.self_attn.q_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05257436232100411,
+   "base_fro": 105.98815699622023,
+   "diff_absmax": 0.0001230575144290924,
+   "rel": 0.0004960399709835414
+  },
+  {
+   "tensor": "model.language_model.layers.23.self_attn.v_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02726340161021112,
+   "base_fro": 55.28955208067453,
+   "diff_absmax": 0.00010254234075546265,
+   "rel": 0.0004931022333194222
+  },
+  {
+   "tensor": "model.language_model.layers.24.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05049541259331639,
+   "base_fro": 187.0617934721815,
+   "diff_absmax": 5.1620008889585733e-05,
+   "rel": 0.00026993974373941686
+  },
+  {
+   "tensor": "model.language_model.layers.24.mlp.gate_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08607676407456252,
+   "base_fro": 184.7188681451974,
+   "diff_absmax": 9.918957948684692e-05,
+   "rel": 0.0004659879358231141
+  },
+  {
+   "tensor": "model.language_model.layers.24.mlp.up_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08995030641144283,
+   "base_fro": 188.704988748008,
+   "diff_absmax": 0.00010207109153270721,
+   "rel": 0.00047667158673563346
+  },
+  {
+   "tensor": "model.language_model.layers.24.self_attn.k_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.027363775419105982,
+   "base_fro": 48.43182056338247,
+   "diff_absmax": 0.00011780764907598495,
+   "rel": 0.0005649958044276934
+  },
+  {
+   "tensor": "model.language_model.layers.24.self_attn.o_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05294259973241452,
+   "base_fro": 105.19685841678002,
+   "diff_absmax": 9.708106517791748e-05,
+   "rel": 0.0005032716806300521
+  },
+  {
+   "tensor": "model.language_model.layers.24.self_attn.q_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05414817127858413,
+   "base_fro": 106.8000627597334,
+   "diff_absmax": 0.0001247902400791645,
+   "rel": 0.0005070050511150028
+  },
+  {
+   "tensor": "model.language_model.layers.24.self_attn.v_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.027218106605079697,
+   "base_fro": 54.222490659677085,
+   "diff_absmax": 0.00010442361235618591,
+   "rel": 0.0005019707924505324
+  },
+  {
+   "tensor": "model.language_model.layers.25.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.049749262834134084,
+   "base_fro": 187.97095736790783,
+   "diff_absmax": 5.5577605962753296e-05,
+   "rel": 0.0002646646244226011
+  },
+  {
+   "tensor": "model.language_model.layers.25.mlp.gate_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08577547080390911,
+   "base_fro": 186.68293144669735,
+   "diff_absmax": 0.0001093689352273941,
+   "rel": 0.00045947141572715315
+  },
+  {
+   "tensor": "model.language_model.layers.25.mlp.up_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.09093440364122975,
+   "base_fro": 189.3602650745798,
+   "diff_absmax": 0.00010604877024888992,
+   "rel": 0.0004802190343650771
+  },
+  {
+   "tensor": "model.language_model.layers.25.self_attn.k_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.025519941773993724,
+   "base_fro": 49.39115854996291,
+   "diff_absmax": 0.00010288649355061352,
+   "rel": 0.000516690487188681
+  },
+  {
+   "tensor": "model.language_model.layers.25.self_attn.o_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05412566553842738,
+   "base_fro": 103.3918075558846,
+   "diff_absmax": 0.00011398456990718842,
+   "rel": 0.0005235005250214991
+  },
+  {
+   "tensor": "model.language_model.layers.25.self_attn.q_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.049829361690315044,
+   "base_fro": 101.15050348376401,
+   "diff_absmax": 0.00011929497122764587,
+   "rel": 0.000492625938320844
+  },
+  {
+   "tensor": "model.language_model.layers.25.self_attn.v_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.026291892421367667,
+   "base_fro": 56.63817681320892,
+   "diff_absmax": 0.00010479241609573364,
+   "rel": 0.0004642079583189546
+  },
+  {
+   "tensor": "model.language_model.layers.26.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05161162821709578,
+   "base_fro": 189.90551666843547,
+   "diff_absmax": 5.231425166130066e-05,
+   "rel": 0.00027177529711897117
+  },
+  {
+   "tensor": "model.language_model.layers.26.mlp.gate_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08767497606715563,
+   "base_fro": 187.61199638120823,
+   "diff_absmax": 0.00010417401790618896,
+   "rel": 0.00046732073512510957
+  },
+  {
+   "tensor": "model.language_model.layers.26.mlp.up_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08968616593708731,
+   "base_fro": 191.2610973344877,
+   "diff_absmax": 9.572319686412811e-05,
+   "rel": 0.0004689200636564336
+  },
+  {
+   "tensor": "model.language_model.layers.26.self_attn.k_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.025936771315011178,
+   "base_fro": 48.51929578214739,
+   "diff_absmax": 9.617605246603489e-05,
+   "rel": 0.0005345661122425973
+  },
+  {
+   "tensor": "model.language_model.layers.26.self_attn.o_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04930632283738566,
+   "base_fro": 104.75474393451645,
+   "diff_absmax": 8.825957775115967e-05,
+   "rel": 0.0004706834362385314
+  },
+  {
+   "tensor": "model.language_model.layers.26.self_attn.q_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05065807313664122,
+   "base_fro": 102.02599736517028,
+   "diff_absmax": 9.362027049064636e-05,
+   "rel": 0.0004965212244417118
+  },
+  {
+   "tensor": "model.language_model.layers.26.self_attn.v_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.026992726610571328,
+   "base_fro": 56.000437537491,
+   "diff_absmax": 0.0001124190166592598,
+   "rel": 0.0004820092091691305
+  },
+  {
+   "tensor": "model.language_model.layers.27.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.053186663471690404,
+   "base_fro": 191.55971395656528,
+   "diff_absmax": 5.564093589782715e-05,
+   "rel": 0.0002776505684475499
+  },
+  {
+   "tensor": "model.language_model.layers.27.mlp.gate_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08701672876604485,
+   "base_fro": 187.4933058143792,
+   "diff_absmax": 0.00011104205623269081,
+   "rel": 0.0004641057897405284
+  },
+  {
+   "tensor": "model.language_model.layers.27.mlp.up_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0931433188035561,
+   "base_fro": 193.08025636703434,
+   "diff_absmax": 9.621493518352509e-05,
+   "rel": 0.0004824072670925818
+  },
+  {
+   "tensor": "model.language_model.layers.27.self_attn.k_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.023935202050579175,
+   "base_fro": 47.22202388774485,
+   "diff_absmax": 8.21184366941452e-05,
+   "rel": 0.0005068652310938094
+  },
+  {
+   "tensor": "model.language_model.layers.27.self_attn.o_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05216118248217641,
+   "base_fro": 102.9026982019507,
+   "diff_absmax": 0.00010758917778730392,
+   "rel": 0.000506898102708716
+  },
+  {
+   "tensor": "model.language_model.layers.27.self_attn.q_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04852930632152633,
+   "base_fro": 101.6573275923177,
+   "diff_absmax": 0.0001066550612449646,
+   "rel": 0.00047738129135310573
+  },
+  {
+   "tensor": "model.language_model.layers.27.self_attn.v_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.026390453328407913,
+   "base_fro": 55.118685442131074,
+   "diff_absmax": 9.95788723230362e-05,
+   "rel": 0.00047879322804451067
+  },
+  {
+   "tensor": "model.language_model.layers.28.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05364504402510109,
+   "base_fro": 193.43662759255346,
+   "diff_absmax": 5.366280674934387e-05,
+   "rel": 0.0002773261956266974
+  },
+  {
+   "tensor": "model.language_model.layers.28.mlp.gate_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08915910331644947,
+   "base_fro": 186.4538392741708,
+   "diff_absmax": 9.204447269439697e-05,
+   "rel": 0.0004781832525601448
+  },
+  {
+   "tensor": "model.language_model.layers.28.mlp.up_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.09825816762462433,
+   "base_fro": 194.9202848145428,
+   "diff_absmax": 0.00010156305506825447,
+   "rel": 0.0005040941106674054
+  },
+  {
+   "tensor": "model.language_model.layers.28.self_attn.k_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.024936714159000013,
+   "base_fro": 48.33161605160306,
+   "diff_absmax": 9.070709347724915e-05,
+   "rel": 0.0005159503487815386
+  },
+  {
+   "tensor": "model.language_model.layers.28.self_attn.o_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.053559422802579144,
+   "base_fro": 102.5201704683042,
+   "diff_absmax": 0.00012471526861190796,
+   "rel": 0.0005224281481187931
+  },
+  {
+   "tensor": "model.language_model.layers.28.self_attn.q_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0481266597760319,
+   "base_fro": 103.96665228872936,
+   "diff_absmax": 9.232945740222931e-05,
+   "rel": 0.0004629047749116486
+  },
+  {
+   "tensor": "model.language_model.layers.28.self_attn.v_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.027168638668359255,
+   "base_fro": 57.44224782784984,
+   "diff_absmax": 0.00011917762458324432,
+   "rel": 0.00047297311118084465
+  },
+  {
+   "tensor": "model.language_model.layers.29.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05676723107912421,
+   "base_fro": 195.6538332458203,
+   "diff_absmax": 6.512925028800964e-05,
+   "rel": 0.0002901411648183842
+  },
+  {
+   "tensor": "model.language_model.layers.29.mlp.gate_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08761584759604996,
+   "base_fro": 186.38455461364828,
+   "diff_absmax": 0.00011583417654037476,
+   "rel": 0.0004700810524652463
+  },
+  {
+   "tensor": "model.language_model.layers.29.mlp.up_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.09201889614369545,
+   "base_fro": 196.9365955181314,
+   "diff_absmax": 0.00010223081335425377,
+   "rel": 0.0004672513805857049
+  },
+  {
+   "tensor": "model.language_model.layers.29.self_attn.k_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02570661376931223,
+   "base_fro": 47.293900358360794,
+   "diff_absmax": 8.577574044466019e-05,
+   "rel": 0.0005435503008744281
+  },
+  {
+   "tensor": "model.language_model.layers.29.self_attn.o_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05306833184443385,
+   "base_fro": 105.38662419433048,
+   "diff_absmax": 8.974276715889573e-05,
+   "rel": 0.000503558513712111
+  },
+  {
+   "tensor": "model.language_model.layers.29.self_attn.q_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.049162695134298426,
+   "base_fro": 106.16807125662203,
+   "diff_absmax": 0.00010704994201660156,
+   "rel": 0.000463064785414306
+  },
+  {
+   "tensor": "model.language_model.layers.29.self_attn.v_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.029346382506750108,
+   "base_fro": 54.90100134066893,
+   "diff_absmax": 0.00010586902499198914,
+   "rel": 0.0005345327369286293
+  },
+  {
+   "tensor": "model.language_model.layers.30.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.054296602047170246,
+   "base_fro": 197.4371824981865,
+   "diff_absmax": 5.527585744857788e-05,
+   "rel": 0.0002750069736619594
+  },
+  {
+   "tensor": "model.language_model.layers.30.mlp.gate_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08622748771935683,
+   "base_fro": 185.42425242084718,
+   "diff_absmax": 0.00010120682418346405,
+   "rel": 0.0004650280995802591
+  },
+  {
+   "tensor": "model.language_model.layers.30.mlp.up_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.09789037149331148,
+   "base_fro": 198.55491007830346,
+   "diff_absmax": 0.0001030992716550827,
+   "rel": 0.0004930141060460644
+  },
+  {
+   "tensor": "model.language_model.layers.30.self_attn.k_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.024676281280183236,
+   "base_fro": 49.02823152656449,
+   "diff_absmax": 0.00010697729885578156,
+   "rel": 0.000503307594662335
+  },
+  {
+   "tensor": "model.language_model.layers.30.self_attn.o_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05239668813808738,
+   "base_fro": 104.89457215720098,
+   "diff_absmax": 8.017488289624453e-05,
+   "rel": 0.0004995176305172657
+  },
+  {
+   "tensor": "model.language_model.layers.30.self_attn.q_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.049740124475428596,
+   "base_fro": 99.98222013671051,
+   "diff_absmax": 9.069032967090607e-05,
+   "rel": 0.0004974896977424239
+  },
+  {
+   "tensor": "model.language_model.layers.30.self_attn.v_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.028349030952017754,
+   "base_fro": 58.465048840152036,
+   "diff_absmax": 0.00011535175144672394,
+   "rel": 0.00048488851911380755
+  },
+  {
+   "tensor": "model.language_model.layers.31.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.053249568217536986,
+   "base_fro": 199.83104831504428,
+   "diff_absmax": 5.670776590704918e-05,
+   "rel": 0.0002664729463540931
+  },
+  {
+   "tensor": "model.language_model.layers.31.mlp.gate_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08527685485972722,
+   "base_fro": 183.86396233112131,
+   "diff_absmax": 9.511038661003113e-05,
+   "rel": 0.0004638040743740299
+  },
+  {
+   "tensor": "model.language_model.layers.31.mlp.up_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0893435198068313,
+   "base_fro": 200.20871915251,
+   "diff_absmax": 8.71904194355011e-05,
+   "rel": 0.0004462518924501656
+  },
+  {
+   "tensor": "model.language_model.layers.31.self_attn.k_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02595585098118759,
+   "base_fro": 47.452915968285794,
+   "diff_absmax": 9.26777720451355e-05,
+   "rel": 0.0005469811591459345
+  },
+  {
+   "tensor": "model.language_model.layers.31.self_attn.o_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05472820589990752,
+   "base_fro": 107.42080264420876,
+   "diff_absmax": 9.319791570305824e-05,
+   "rel": 0.0005094749299274391
+  },
+  {
+   "tensor": "model.language_model.layers.31.self_attn.q_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.049542965548732706,
+   "base_fro": 100.70308417651036,
+   "diff_absmax": 0.00012123887427151203,
+   "rel": 0.000491970687430931
+  },
+  {
+   "tensor": "model.language_model.layers.31.self_attn.v_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.027828219344543277,
+   "base_fro": 59.89718986714911,
+   "diff_absmax": 0.00010631245095282793,
+   "rel": 0.00046459974844004817
+  },
+  {
+   "tensor": "model.language_model.layers.32.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.055192987649523614,
+   "base_fro": 200.19414558914377,
+   "diff_absmax": 6.089732050895691e-05,
+   "rel": 0.0002756973111631125
+  },
+  {
+   "tensor": "model.language_model.layers.32.mlp.gate_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08164829576407455,
+   "base_fro": 181.99379490761837,
+   "diff_absmax": 9.808968752622604e-05,
+   "rel": 0.00044863230532403556
+  },
+  {
+   "tensor": "model.language_model.layers.32.mlp.up_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.09645814332999764,
+   "base_fro": 201.1614229161889,
+   "diff_absmax": 9.826943278312683e-05,
+   "rel": 0.00047950616938211645
+  },
+  {
+   "tensor": "model.language_model.layers.32.self_attn.k_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.024168311361739126,
+   "base_fro": 47.73161397440045,
+   "diff_absmax": 0.00010764435864984989,
+   "rel": 0.0005063376104294554
+  },
+  {
+   "tensor": "model.language_model.layers.32.self_attn.o_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05222212904855708,
+   "base_fro": 106.79975983981063,
+   "diff_absmax": 9.353179484605789e-05,
+   "rel": 0.0004889723453206753
+  },
+  {
+   "tensor": "model.language_model.layers.32.self_attn.q_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04736594215771487,
+   "base_fro": 100.10681523913584,
+   "diff_absmax": 0.00010051950812339783,
+   "rel": 0.00047315402097816
+  },
+  {
+   "tensor": "model.language_model.layers.32.self_attn.v_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.027636359916148587,
+   "base_fro": 59.2874813286957,
+   "diff_absmax": 0.00011985190212726593,
+   "rel": 0.0004661415748618137
+  },
+  {
+   "tensor": "model.language_model.layers.33.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05507096899090556,
+   "base_fro": 198.66060780833078,
+   "diff_absmax": 6.776861846446991e-05,
+   "rel": 0.0002772113183305995
+  },
+  {
+   "tensor": "model.language_model.layers.33.mlp.gate_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08089229824135799,
+   "base_fro": 180.25105452380527,
+   "diff_absmax": 9.359605610370636e-05,
+   "rel": 0.0004487757281368624
+  },
+  {
+   "tensor": "model.language_model.layers.33.mlp.up_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.09091724564936947,
+   "base_fro": 201.68883117118736,
+   "diff_absmax": 0.00011730939149856567,
+   "rel": 0.0004507797735820169
+  },
+  {
+   "tensor": "model.language_model.layers.33.self_attn.k_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.023572524284185634,
+   "base_fro": 44.02945571724579,
+   "diff_absmax": 9.173969738185406e-05,
+   "rel": 0.0005353807786216301
+  },
+  {
+   "tensor": "model.language_model.layers.33.self_attn.o_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.054660582113961895,
+   "base_fro": 110.68780311754412,
+   "diff_absmax": 0.00011031795293092728,
+   "rel": 0.0004938266057725934
+  },
+  {
+   "tensor": "model.language_model.layers.33.self_attn.q_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.04867279143685595,
+   "base_fro": 98.58855478475117,
+   "diff_absmax": 9.318254888057709e-05,
+   "rel": 0.000493696165271146
+  },
+  {
+   "tensor": "model.language_model.layers.33.self_attn.v_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.027995052286475863,
+   "base_fro": 62.263411481177506,
+   "diff_absmax": 0.00011899508535861969,
+   "rel": 0.0004496228462351262
+  },
+  {
+   "tensor": "model.language_model.layers.34.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05478230987668432,
+   "base_fro": 190.02009137867935,
+   "diff_absmax": 5.256570875644684e-05,
+   "rel": 0.00028829746096433573
+  },
+  {
+   "tensor": "model.language_model.layers.34.mlp.gate_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08123828547290902,
+   "base_fro": 181.99140986279397,
+   "diff_absmax": 0.00013517867773771286,
+   "rel": 0.0004463852746355214
+  },
+  {
+   "tensor": "model.language_model.layers.34.mlp.up_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.08633496666784143,
+   "base_fro": 199.19470349394518,
+   "diff_absmax": 0.00010597333312034607,
+   "rel": 0.00043341999136270064
+  },
+  {
+   "tensor": "model.language_model.layers.34.self_attn.k_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.0243524360771955,
+   "base_fro": 46.113027715416585,
+   "diff_absmax": 9.150803089141846e-05,
+   "rel": 0.0005281031691843118
+  },
+  {
+   "tensor": "model.language_model.layers.34.self_attn.o_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05523295937789091,
+   "base_fro": 106.9162335017564,
+   "diff_absmax": 0.00011695548892021179,
+   "rel": 0.0005166003100640799
+  },
+  {
+   "tensor": "model.language_model.layers.34.self_attn.q_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.046090497352083565,
+   "base_fro": 97.00531753842561,
+   "diff_absmax": 0.00010342104360461235,
+   "rel": 0.0004751337196935236
+  },
+  {
+   "tensor": "model.language_model.layers.34.self_attn.v_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02623794400599338,
+   "base_fro": 62.0270093805959,
+   "diff_absmax": 0.00013508275151252747,
+   "rel": 0.0004230083679352994
+  },
+  {
+   "tensor": "model.language_model.layers.35.self_attn.o_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05624044475348782,
+   "base_fro": 101.48919463579621,
+   "diff_absmax": 0.00011163204908370972,
+   "rel": 0.0005541520450064866
+  },
+  {
+   "tensor": "model.language_model.layers.35.self_attn.q_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.05059575625795984,
+   "base_fro": 96.58968607407293,
+   "diff_absmax": 8.753780275583267e-05,
+   "rel": 0.0005238215208522248
+  },
+  {
+   "tensor": "model.language_model.layers.35.mlp.down_proj.weight",
+   "shard": "model-00004-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.060188876890238774,
+   "base_fro": 172.19104055069855,
+   "diff_absmax": 5.8863312005996704e-05,
+   "rel": 0.0003495470884997483
+  },
+  {
+   "tensor": "model.language_model.layers.35.mlp.gate_proj.weight",
+   "shard": "model-00004-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.09327950021578033,
+   "base_fro": 187.02091329362202,
+   "diff_absmax": 0.00013984274119138718,
+   "rel": 0.0004987650769800911
+  },
+  {
+   "tensor": "model.language_model.layers.35.mlp.up_proj.weight",
+   "shard": "model-00004-of-00004.safetensors",
+   "shape": [
+    12288,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.09908478486607063,
+   "base_fro": 195.79795358560884,
+   "diff_absmax": 0.00010932981967926025,
+   "rel": 0.0005060562843050744
+  },
+  {
+   "tensor": "model.language_model.layers.35.self_attn.k_proj.weight",
+   "shard": "model-00004-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02271762815487738,
+   "base_fro": 47.86647608747469,
+   "diff_absmax": 9.487289935350418e-05,
+   "rel": 0.00047460414912018023
+  },
+  {
+   "tensor": "model.language_model.layers.35.self_attn.v_proj.weight",
+   "shard": "model-00004-of-00004.safetensors",
+   "shape": [
+    1024,
+    4096
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "float32",
+   "diff_fro": 0.02715769346280762,
+   "base_fro": 58.43879302219295,
+   "diff_absmax": 0.00011889496818184853,
+   "rel": 0.0004647203006484769
+  }
+ ]
+}

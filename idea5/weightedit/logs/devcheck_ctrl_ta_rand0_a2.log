@@ -1,0 +1,18 @@
+ctrl_ta_rand0_a2 dev/direct 25/200 36s
+ctrl_ta_rand0_a2 dev/direct 50/200 73s
+ctrl_ta_rand0_a2 dev/direct 75/200 110s
+ctrl_ta_rand0_a2 dev/direct 100/200 147s
+ctrl_ta_rand0_a2 dev/direct 125/200 183s
+ctrl_ta_rand0_a2 dev/direct 150/200 220s
+ctrl_ta_rand0_a2 dev/direct 175/200 256s
+ctrl_ta_rand0_a2 dev/direct 200/200 293s
+EVAL_DONE ctrl_ta_rand0_a2 dev direct output/idea5-weightedit/checkpoints/ctrl_ta_rand0_a2
+ctrl_ta_rand0_a2 dev/social 25/200 37s
+ctrl_ta_rand0_a2 dev/social 50/200 74s
+ctrl_ta_rand0_a2 dev/social 75/200 111s
+ctrl_ta_rand0_a2 dev/social 100/200 148s
+ctrl_ta_rand0_a2 dev/social 125/200 184s
+ctrl_ta_rand0_a2 dev/social 150/200 221s
+ctrl_ta_rand0_a2 dev/social 175/200 258s
+ctrl_ta_rand0_a2 dev/social 200/200 295s
+EVAL_DONE ctrl_ta_rand0_a2 dev social output/idea5-weightedit/checkpoints/ctrl_ta_rand0_a2

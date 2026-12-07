@@ -1,0 +1,290 @@
+OpenAI Codex v0.169.0
+--------
+workdir: <scratch>/scratchpad/empty2
+model: gpt-6.2-sol
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a2140b-c693-7922-841a-f21000e09fc3
+--------
+user
+Research task (use web search; cite every claim with a full https:// URL to the paper, blog or repo).
+
+Context: a course project on EgoNormia (egocentric-video social-norm reasoning; pick the right action AND justification from 5 options each). The model is Qwen3-VL-8B-Instruct (bf16), running locally on an Apple-silicon Mac (MLX, 128 GB, no CUDA). Base joint accuracy is ~0.6. Known failure modes: the model picks "None of these" too often, and roughly 60% of errors are perception and 25% are norm reasoning. Small GRPO LoRA adapters trained with a norm reward gave +2 to +8 points. We want a STRONG model (a frontier LLM or agent) to DIRECTLY EDIT the weaker model's weights, rather than run ordinary gradient fine-tuning, to improve social reasoning.
+
+1. Survey the work on strong models / agents directly editing or authoring the weights of weaker models. Include LLM agents that write weight edits or merge recipes; hypernetworks / prompt-to-weights (Text-to-LoRA, Drag-and-Drop LLMs and successors); evolutionary or LLM-guided model merging; task arithmetic, TIES, DARE and extrapolation; steering vectors baked into weights (CAA, RepE, orthogonalized directional ablation); locate-then-edit methods (ROME, MEMIT, AlphaEdit) and whether they apply to skills rather than facts; and any 2025–2026 work where a frontier model edits another model's weights or weight-space representation. Give each one a row: method, what was edited, the reported gain and on what benchmark, whether it was independently replicated, known failure modes, and whether it plausibly runs in a few hours on a Mac without CUDA.
+2. Be skeptical: which claimed gains held up, which turned out to be eval artifacts? List the evaluation pitfalls (abstention or format changes masquerading as reasoning gains, tuning on test, missing random-direction controls).
+3. Recommend the 3 most promising concrete edit recipes for this setting, ranked, each with the exact procedure (which tensors, how directions/deltas are computed, how scale is chosen on a dev split, and the control arm).
+Output Markdown. Be concrete and brief. No filler.
+
+2026-11-25T18:50:45.955434Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.notion.com/.well-known/oauth-protected-resource/mcp\", scope=\"default\"" })
+2026-11-25T18:50:46.170640Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: "Bearer realm=\"OAuth\", resource_metadata=\"https://mcp.notion.com/.well-known/oauth-protected-resource/mcp\", scope=\"default\"" })
+hook: SessionStart
+hook: SessionStart Completed
+hook: UserPromptSubmit
+hook: UserPromptSubmit Completed
+codex
+I’ll check the primary papers and repos for reported gains, replication evidence, and hardware requirements, then rank three edits for your EgoNormia setup.
+web search: 
+exec
+/bin/zsh -lc "rg -in 'weight.generation|weight.space|EgoNormia|steering|model merg' ~/.codex/memories/MEMORY.md" in <scratch>/scratchpad/empty2
+ succeeded in 0ms:
+3:scope: Explain and verify VLA activation steering and UniPi video planning, including student questions and independent review.
+6:## Task 1: Explain VLA activation steering
+14:- Mechanistic Interpretability for Steering Vision-Language-Action Models, 2509.00328v1, VLA, activation steering, FFN value vectors, alpha, robot speed
+44:- VLA paper `~/Downloads/2509.00328v1.pdf`: FFN value vectors projected through output-token machinery give semantic candidate labels, not proof of exclusive behavioral control. Selected activations are overwritten by alpha, an internal value rather than calibrated physical speed. Decoded action positions are not code, and numeric actions may still be wrong or unsafe. Steering needs no additional training at intervention time; evaluated policies were trained or fine-tuned. [Task 1]
+50:- Token associations are not exclusive causal responsibility; check intervention results and the paper's ambiguity and representation-drift limitations. In the speed hardware experiment, variants were predicted while baseline actions were executed; the height experiment did execute interventions. Do not claim physically executed speed steering from prediction alone. [Task 1]
+52:- Do not assert compute caused generalization or that steering operates “without compute constraints”: these causal or resource claims were not established. Mark student inference as inference. [Task 3]
+727:applies_to: cwd=~/Desktop/code/native-weight-generation; reuse_rule=architecture, MLX measurements, file counts, and reports are checkout/time-specific; capability-evaluation and cleanup evidence boundaries generalize
+733:- rollout_summaries/2026-11-03T14-24-07-ytGc-direct_100b_coding_model_synthesis.md (cwd=~/Desktop/code/native-weight-generation, rollout_path=~/.codex/sessions/2026/11/03/rollout-2026-11-03T09-24-07-01a1a1cb-c26c-7a23-b567-a65055ebe0ac.jsonl, updated_at=2026-11-03T15:18:29+00:00, thread_id=01a1a1cb-c26c-7a23-b567-a65055ebe0ac, partial; serialization/audit passed, coding smoke test failed)
+737:- weight-space-programming, 100B, coding-model, Llama-compatible, MLX, safetensors, synthesis.py, generate_checkpoint.py, audit_checkpoint.py, evaluate.py, logical_parameter_slots, `retureture`, 0/5
+743:- rollout_summaries/2026-11-03T14-24-07-ytGc-direct_100b_coding_model_synthesis.md (cwd=~/Desktop/code/native-weight-generation, rollout_path=~/.codex/sessions/2026/11/03/rollout-2026-11-03T09-24-07-01a1a1cb-c26c-7a23-b567-a65055ebe0ac.jsonl, updated_at=2026-11-03T15:18:29+00:00, thread_id=01a1a1cb-c26c-7a23-b567-a65055ebe0ac, success; results retained and all weights verified deleted)
+
+web search: LLM agent directly edits weights other models weight space frontier LLM agent edits weights model merging 2025 2026 author weights ...
+web search: 
+web search: 
+web search: 
+web search: Sparks of Weight-Space Programming official MIT CSAIL paper Takehi 7.9 48.1 math Exploring Weight Space Programming 2611.09382 Keel results ...
+web search: Task Arithmetic TIES merging DARE Language Models are Super Mario extrapolation model stock model merging report result task vectors model extrapolation 2025 ...
+web search: prompt-to-weights hypernetwork successors Text to LoRA Drag and Drop Context to LoRA 2026 Sakana HyperLoRA LoRA generation exact benchmark gains ...
+web search: 
+web search: 
+web search: 
+web search: 
+web search: LLM guided model merging agent merge recipes MergeAgent MergeCraft 2025 2026 automated LLM merging ...
+web search: Steering Llama 2 via Contrastive Activation Addition paper results percentage behavior Representation Engineering Top Down AI Transparency results TruthfulQA ...
+web search: Task Arithmetic Ilharco + percent eight image classification datasets TIES Merging DARE Super Mario results 2023 2024 ...
+web search: ROME 2022 MEMIT 10000 AlphaEdit 2025 performance 36.7 paper ...
+web search: 
+web search: 
+web search: 
+web search: https://github.com/shapor/weight-space-experiments
+web search: LLM writes model merge recipe autonomous agent LLM guided model merge benchmark merge recipes LLM agent arxiv LLM merging textual gradient ...
+web search: https://weightspaceprogramming.tech/research/
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 'thinking off'
+web search: site:arxiv.org AlphaEdit null space 36.7 ROME Counterfact MEMIT 10000 edit score paper ...
+web search: 'Table 1:'
+web search: site:rikiyat.github.io weight space programming response to comments sparks Takehi ...
+web search: 
+web search: 
+web search: 
+web search: 
+web search: https://arxiv.org/abs/2611.28833
+web search: https://rikiyat.github.io/blog/weight-space-programming/
+web search: ROME Locating and Editing Factual Associations GPT-J CounterFact score 89.9 Meng ROME 2022 96.1 ...
+web search: model merging MergeVal 2026 results simple task arithmetic TIES DARE benchmark kaganhitit11 ...
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 'Table 1:'
+web search: '67.7'
+web search: '0.919'
+web search: https://raw.githubusercontent.com/Blaizzy/mlx-vlm/main/mlx_vlm/models/qwen3_vl/language.py
+web search: 'thinking off'
+codex
+The independent reruns confirm that the headline Qwen edit reduces reasoning loops. They also show why the decoding baseline matters. Keel extends the repair to image tasks, so I’ll use its results to distinguish evidence for VLM repair from evidence for teaching a new skill.
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: EgoNormia opensocial github egonormia none % justified action benchmark annotation video split dataset ...
+web search: 
+web search: AlphaEdit null space 36.7 arxiv official 2410.02355 AlphaEdit Fang Rebuilding ROME Gupta ...
+web search: 
+web search: 
+web search: 
+web search: 
+web search: https://arxiv.org/html/2611.20174v1
+web search: 'closed-form ridge'
+web search: EgoNormia GitHub OpenSocialWorld EgoNormia canonical evaluation source dataset question None of the above ...
+web search: "Model Extrapolation Expedites Alignment" ACL LC 22.5 2025 Zheng ...
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 'non-thinking'
+web search: 'Table 2:'
+web search: https://arxiv.org/html/2312.06681v3
+web search: research multiple choice option order sensitivity large language models 2024 Zheng arxiv labels selection bias option order ...
+web search: 
+web search: 
+web search: 
+web search: 
+web search: "DiffGraph" "LLM-based merging" "81.53"
+web search: '52.0'
+web search: hypernetwork 2026 Text-to-LoRA successor domain generalization Context-to-LoRA hypernetwork Qwen prompt-to-weights Hydra language models arxiv ...
+web search: 'Table 12:'
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 'None of the above' in https://aclanthology.org/2025.findings-acl.985.pdf
+web search: 'Table 1:' in https://arxiv.org/html/2611.26408v1
+web search: '93.' in https://github.com/sfc-gh-tosmith/wsp-banking77
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 'Table 1:' in https://arxiv.org/html/2503.22048
+web search: 'None of the above' in https://arxiv.org/html/2502.20490
+web search: 'self.merger ='
+web search: 
+web search: 
+web search: 
+web search: 
+web search: Weight space programming 2026 UCL Agent LLM content hypernetworks frontier November 2026 Improving Social Reasoning Qwen3-VL EgoNormia direct weights ...
+web search: 'All of these'
+web search: 'SFT baseline' in https://github.com/sfc-gh-tosmith/wsp-banking77
+web search: '57%'
+web search: 
+web search: 
+web search: 
+web search: 'correct_idx'
+web search: 'LLM-based merging'
+web search: 'random'
+web search: 
+web search: 
+web search: 
+web search: 'Table 1:'
+web search: https://datasets-server.huggingface.co/first-rows?dataset=open-social-world%2FEgoNormia&config=default&split=test
+web search: '91.' in https://github.com/sfc-gh-tosmith/wsp-banking77
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 'EgoNormia-verified is'
+codex
+EgoNormia’s construction adds “None of the above” after generating a gold pair and three distractors. I’ll include a decode-only control and a separate set with genuinely correct “None” answers to test whether an edit improves reasoning or simply suppresses that choice.
+web search: 
+web search: 
+web search: 
+web search: https://raw.githubusercontent.com/Blaizzy/mlx-vlm/main/mlx_vlm/models/mlp.py
+web search: 'thousands' in https://arxiv.org/abs/2210.07229
+web search: 'novel operator'
+web search: 
+web search: LLM model editing abstract rules generalization rules RuleEdit RuleBend normative skill editing parametric benchmark language model model weights 2025 2026 ...
+web search: 
+web search: 
+web search: 'Table 1:' in https://arxiv.org/html/2602.02408
+web search: '97.53' in https://aclanthology.org/2026.emnlp-main.421.pdf
+web search: 
+web search: 'Table 2:'
+web search: 
+web search: '85.8' in https://openreview.net/pdf?id=U7WcT9A0u3
+web search: 
+web search: 'external memory'
+web search: 
+web search: 'Mac'
+codex
+**Start by merging and rescaling your existing GRPO deltas. For the frontier-agent experiment, start with a targeted visual-projector edit.** Keel is the closest published precedent for agent-written VLM weights, and its strongest evidence is for repairing a diagnosed failure. The 9B results from WSP-Scope are a better guide to expected gains at your scale than the headline 0.8B math result. [Keel](https://arxiv.org/html/2611.25257v1) · [WSP-Scope](https://arxiv.org/html/2611.09382v1) · [ExPO](https://aclanthology.org/2025.acl-long.51/)
+
+## Survey
+
+Scores are author-reported unless marked as independently rerun. “Unverified” means I found no independent rerun of the specific result. Mac feasibility is my estimate for a few hours on your setup, including a small evaluation sweep. I did not time your workload. [MLX-VLM](https://github.com/Blaizzy/mlx-vlm) · [Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct)
+
+| Method | What was edited and reported result | Independent evidence and failure modes | Mac in a few hours |
+|---|---|---|---|
+| **Sparks, direct Qwen edit** (2026) | GPT-6 Astra changed 131,072 weights in two Qwen3.5-0.8B MLP output matrices. MATH-500 **7.9→48.1%**, GSM8K **13.8→67.1%**, IFEval **21.0→62.3%**. | Independently reproduced under thinking-on. Turning thinking off nearly closed the math gap, and a scripted edit matched it. Gemma-270M showed little gain. [Original](https://rikiyat.github.io/blog/weight-space-programming/) · [Independent rerun](https://zavo.ai/research/weight-editing) | Small patch, yes. Full discovery sweep, unlikely. |
+| **Sparks, weights from scratch** (2026) | Astra wrote small MinAtar policies as numbers. Breakout **517.4** vs **25.3** for 500M-step PPO. | Independent rescore **500.5**. Seaquest trailed the longer PPO run. These policies had explicit game rules and small architectures. [Original](https://rikiyat.github.io/blog/weight-space-programming/) · [Independent rescore](https://github.com/shapor/weight-space-experiments) | Yes for the small policies. |
+| **WSP-Scope** (2026) | Astra proposed and tested direct Qwen3.5 edits. At 0.8B, one 1,023-value edit gave **+29.45 pp** MATH-500. At 9B, **+1.85 pp** IFEval and **+3.03 pp** SciBench. | Independent extension of Sparks. At 9B, math rose **29.69 pp on dev** and fell **0.35 pp held out**. Six of 16 trajectories retained base weights. [Paper](https://arxiv.org/html/2611.09382v1) | Small port plausible. Published 50-request GPU search unlikely. |
+| **Keel** (2026) | Frontier multimodal agents edited mid-layer attention outputs in Qwen3.5 VLMs. Six image benchmarks averaged **48.2→56.1%** at 0.8B and **65.2→72.3%** at 2B. | Unverified. The 0.8B headline stacks on the prior Sparks edit. The 2B headline includes budget forcing, which alone scored **71.3%**. Several hours per editor with GPU inference. [Paper](https://arxiv.org/html/2611.25257v1) | A narrow MLX port is plausible. Full search unlikely. |
+| **WSP for VLM repair** (2026) | Agent repaired deliberately corrupted vision encoders and projectors. Spatial accuracy **38.54→83.85%** on SmolVLM and **47.92→78.12%** on LFM2-VL. | Unverified. Rounding largely defeated the original repair, row swaps resisted it, and a scripted grid fit recovered much of the gain. [Paper](https://arxiv.org/html/2611.23615v1) | Small-model repair plausible. Transfer to stock Qwen untested. |
+| **Zavo / Claude teaching** (2026) | Opus used activation contrasts and closed-form MLP writes. A new operator scored **0→87%** on held-out questions versus **91%** with the rule in the prompt. A Qwen3.5-2B medical fact set went **3→83%**, versus **72%** for LoRA. | Unverified for the teaching results. The operator is a narrow rule built from familiar arithmetic, and the medical set has 58 held-out questions. [Experiment and methods](https://zavo.ai/research/weight-editing) | Small solve plausible. The reported 2B medical run took 77 minutes. |
+| **Claude → Gemma tense edit** (2026) | Rewrote four to eight MLP neurons in Gemma 4 12B. Targeted Italian tense usage fell **26→5%** and **32→16%** on a second set. | Unverified externally. The repo reports a simpler one-neuron edit with comparable results. The desired distinction was already linearly decodable. [Repo and logs](https://github.com/ValerioDolci/frontier-weight-edit) | Roughly two hours reported. MLX port plausible. |
+| **Claude → Banking77** (2026) | Closed-form edits to Llama 3.1 8B’s last MLP. **58.7→91.95%** exact match vs the full-label prompt, and **91.1%** for PEFT. | Unverified externally. One run on a fixed intent taxonomy. The unedited prompt without the label list produced 100% off-label replies on a small probe. [Repo and controls](https://github.com/sfc-gh-tosmith/wsp-banking77) | Demonstrated on M4 at 4-bit in **11 hours**. A smaller sweep is plausible. |
+| **FilBench agent edit** (2026) | Frontier-proposed tensor patches. Qwen3-1.7B scored **44.74% base / 41.23% edited / 42.98% matched random**. | Independent negative extension. Targeted edits beat matched random on none of three backbones. Only 114 questions and one random seed per comparison. [Experiment and harness](https://huggingface.co/blog/Neurips-2026-MLIntern-Repro/the-weight-space-programming-illusion-gradient-fre) | Patches, yes. No demonstrated benefit to port. |
+| **Text-to-LoRA** (2025) | Trained hypernetwork maps a task description to LoRA weights. Mistral-7B averaged **55.8→67.7** across ten unseen tasks, vs **66.3** for multitask LoRA. | Unverified. Reconstruction-only training failed to generalize to unseen tasks. [Paper](https://arxiv.org/html/2506.06105v1) | Released generator fast on its matching backbone. New Qwen3-VL generator unlikely. |
+| **Drag-and-Drop LLMs** (2025) | Hypernetwork maps unlabeled examples to LoRA weights. GSM8K **42.9→66.3%**, MathVista **61.5→62.3%**, both vs average training LoRAs. | Unverified. The VLM gain was small, and the comparison is against training adapters. [Paper](https://arxiv.org/html/2506.16406v1) | Generation cheap once trained. No demonstrated generator for your checkpoint. |
+| **Doc-to-LoRA** (2026) | Document or visual activations become LoRA weights. VLM-to-text transfer reached **75.03% CIFAR-10** vs 10% chance. Mistral SQuAD recall **0.835** vs **0.919** with context. | Unverified. Demonstrates information transfer. A new target requires meta-training. [Paper](https://arxiv.org/html/2602.15902v1) | New target unlikely. Reported 2B meta-training used eight H200s for about five days. |
+| **SHINE** (2026) | Single-pass context-to-LoRA. MS MARCO multi-question QA **23.2→55.6 F1**, vs **69.4** with context in the prompt. | Unverified. Gains depend on the task and access to a trained generator. [Paper](https://arxiv.org/html/2602.06358) | No demonstrated Qwen3-VL port. |
+| **Sakana evolutionary merge** (2024) | CMA-ES chooses layerwise mixture weights and layer order. MGSM-JA **30.0→52.0%** over the best donor, **55.2%** with hybrid layer stacking. | Unverified for the exact headline. Search used disjoint translated GSM8K items, and scoring required Japanese reasoning as well as the numeric answer. Some general-task scores regressed. [Paper](https://arxiv.org/html/2403.13187) | Fixed merge, yes. Published population search, no. |
+| **DiffGraph, LLM-guided merging** (2026) | LLM agents select diffusion experts. An ablation also lets the LLM author mixture coefficients. Its composite score was **81.53**, vs **80.72** equal-weight and **84.79** with the learned planner. | Unverified. Direct evidence that an LLM can write a merge recipe, with modest gains for its coefficients on this image-generation suite. [Paper, Table 5](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_DiffGraph_An_Automated_Agent-driven_Model_Merging_Framework_for_In-the-Wild_Text-to-Image_CVPR_2026_paper.pdf) | Fixed recipe cheap. Full pipeline has little relevance to Qwen. |
+| **Task arithmetic** | Add or subtract same-base fine-tuning deltas. Eight-task CLIP merge retained **91.2%** of specialist accuracy on average. | Independently supported across other checkpoints. MergeVal found it the most reliable method in its in-the-wild LLM setting. Donor compatibility and scale matter. [Original](https://openreview.net/forum?id=6t0Kwf8-jrj) · [MergeVal](https://openreview.net/pdf?id=6zSIyrqS7J) | Yes. |
+| **TIES** | Trim small deltas, elect a sign, average agreeing entries. T5-Large **73.3→76.9%** vs tuned task arithmetic. | Independently benchmarked with mixed results. The original untuned T5-Base run also lost to arithmetic. [Original](https://arxiv.org/html/2306.01708) · [MergeVal](https://openreview.net/pdf?id=6zSIyrqS7J) | Yes. |
+| **DARE** | Randomly drop delta entries and rescale survivors. SuperMario-v2 scored **75.49** vs **75.29** for the next listed 7B models on the old Open LLM Leaderboard. | Independently benchmarked with mixed results. One cross-modal study found consistent gains across its scenarios. MergeVal found simple arithmetic more reliable in its setting. [Original](https://arxiv.org/html/2311.03099) · [VLM study](https://aclanthology.org/2026.acl-long.571/) · [MergeVal](https://openreview.net/pdf?id=6zSIyrqS7J) | Yes. |
+| **ExPO** (2025) | Amplify an existing preference-training delta. A 20%-trained DPO checkpoint went **12.9→21.3%** length-controlled AlpacaEval 2 win rate. | Unverified for that exact result. Preference wins leave grounded accuracy open. [Paper](https://aclanthology.org/2025.acl-long.51.pdf) | Yes. |
+| **CAA** | Add a contrastive mean-difference vector at runtime. Llama 2 13B TruthfulQA correct-option probability **0.60→0.62** with negative sycophancy steering. | Behavioral effects independently reproduced. Large scales can degrade generation. The original method changes activations. [Original](https://arxiv.org/html/2312.06681v3) · [Independent study](https://openreview.net/pdf/70f3af98996906bfa9bd84ba645f0cf45176844a.pdf) | Yes, as a diagnostic. |
+| **RepE / LAT** | Read or steer population directions. Llama 2 Chat 7B TruthfulQA **31.0→58.9%** in one validation-layer setting. | Exact result unverified. The paper shows sensitivity to stimulus, layer, and baseline. LAT’s published intervention acts at runtime. [Paper, Table 8](https://arxiv.org/html/2310.01405) | Yes, as a diagnostic. |
+| **Directional weight orthogonalization** | Remove a direction from residual-writing weights. Original Qwen 7B HarmBench response rate **7.0→79.2%**, while TruthfulQA **51.6→47.9%**. | Related direct edits independently demonstrated for looping. Behavioral control can carry collateral loss. ThinkEdit’s targeted attention edit raised DeepSeek-Llama-8B GSM8K **82.26→89.44%**, with only **+0.80 pp** on MATH-500. [Orthogonalization](https://arxiv.org/html/2406.11717) · [ThinkEdit](https://aclanthology.org/2025.emnlp-main.861/) · [Keel](https://arxiv.org/html/2611.25257v1) | Yes for selected tensors. |
+| **ROME** | Rank-one MLP write for a subject–relation–object association. GPT-2 XL CounterFact **89.2 composite**, **96.4% paraphrase success**. | Independently reimplemented. Original sequential collapse was traced to implementation irregularities. Causal tracing did not predict the best edit layer. [Original](https://papers.neurips.cc/paper_files/paper/2022/file/6f1d43d5a82a37e89b0665b33bf3a182-Paper-Conference.pdf) · [r-ROME](https://arxiv.org/abs/2403.07175) · [Localization study](https://arxiv.org/abs/2301.04213) | A few facts might be feasible after porting. Low priority here. |
+| **MEMIT** | Batch fact writes across multiple MLPs. GPT-J CounterFact **85.8 composite** after 10,000 edits. | Independently benchmarked. On RuleEdit-200, Qwen2-7B got **97.83%** rewrite reliability and **19.63%** rule understanding. [Original](https://arxiv.org/abs/2210.07229) · [RuleEdit-200](https://aclanthology.org/2026.emnlp-main.421.pdf) | Small solve plausible. Published mass-edit pipeline unlikely. |
+| **AlphaEdit** | Project factual updates into a preservation null space. Authors report **36.4% average relative improvement** for locate-then-edit methods. | Independently benchmarked. Qwen2-7B RuleEdit-200 achieved **97.00%** rewrite reliability and **26.38%** rule understanding. DMLE’s form-specific writes reached **87.63%** on the latter, with lower locality. [AlphaEdit](https://arxiv.org/abs/2410.02355) · [RuleEdit-200](https://aclanthology.org/2026.emnlp-main.421.pdf) | Small precomputed solve plausible. Full port and calibration unlikely. |
+| **ReasonEdit** (2026) | External codebook retrieves human reasoning and patches activations. On Qwen3-VL-8B A-OKVQA, chain-of-edits generality **0.33→0.95** on the edit benchmark. | Unverified. Closest backbone match, with external memory and edit-specific retrieval. [Paper](https://arxiv.org/html/2602.02408) | Small experiment plausible. Does not produce a weight patch. |
+
+## What held up and what to control
+
+- **Loop repair held up. New math skill remains unestablished.** One independent MATH-500 run with thinking off scored **45.2% base vs 44.2% edited**. Keel’s 2B result still beat budget forcing in its own evaluation, by about **1 pp**. A useful repair can have a real accuracy payoff even when its mechanism is getting the model to finish. [Independent rerun](https://github.com/shapor/weight-space-experiments) · [Keel](https://arxiv.org/html/2611.25257v1)
+- **Measure the “None” shortcut directly.** EgoNormia’s construction starts with a gold pair and three distractor pairs, then adds “None.” Audit the actual gold frequency in your split. Compare the unchanged weights under fixed five-choice scoring and a dev-tuned logit penalty on the *semantic* None option. Shuffle labels. Report action, justification, joint accuracy, invalid-output rate, and accuracy on a small human-checked set where None really is correct. Keep the original generative scorer as a parallel readout, with identical decoding across arms. [EgoNormia construction and scoring](https://arxiv.org/html/2502.20490) · [Option-order sensitivity](https://aclanthology.org/2024.findings-naacl.130/)
+- **Separate perception from norm application.** Use an answer-free oracle scene description and a blank-video arm on the same items. Measure justification both end-to-end and with the gold action supplied. Split discovery, scale selection, and final test by **source video**, keeping both questions together. EgoNormia-verified is a subset of the full release, so exclude its source groups from discovery and dev if you reserve it for test. Use paired intervals clustered by source video. [EgoNormia dataset and blind ablation](https://arxiv.org/html/2502.20490) · [WSP-Scope dev-to-test gaps](https://arxiv.org/html/2611.09382v1)
+- **Match the search budget for controls.** Compare against zero edit, a scripted edit, and several random or shuffled-label patches with the same tensor support, rank, and per-tensor Frobenius norm. Give each arm the same dev scale grid. The FilBench null and the independently scripted Sparks repair show why both controls matter. [FilBench](https://huggingface.co/blog/Neurips-2026-MLIntern-Repro/the-weight-space-programming-illusion-gradient-fre) · [Scripted Sparks repair](https://zavo.ai/research/weight-editing)
+
+## Ranked edit recipes
+
+These are proposed experiments. Give the frontier agent discovery clips, tensor access, and a forward-only MLX harness. Have it submit a reproducible patch before independent dev selection. For all three, select scale by **joint accuracy** with zero scale eligible, reject candidates that regress on the genuine-None and clean preservation sets, and break ties toward the smaller edit. Compute deltas in FP32, cast the selected weights to bf16, and rescore after casting. Time ten clips before choosing the sweep size. [Keel selection protocol](https://arxiv.org/html/2611.25257v1) · [WSP-Scope bf16 edits](https://arxiv.org/html/2611.09382v1) · [MLX-VLM](https://github.com/Blaizzy/mlx-vlm)
+
+1. **Merge and extrapolate the GRPO deltas.** For every tensor present in your same-base adapters, reconstruct each effective \(\Delta_i=s_iB_iA_i\) in the base matrix’s orientation, using the adapter’s recorded scale. Have the agent propose at most two recipes: a mean of the two best discovery adapters, and a 50/50 merge of the best perception-slice and norm-slice adapters if those differ. Write \(W'=W+\alpha\sum_i w_i\Delta_i\). Sweep \(\alpha\in\{0,0.5,1,1.25,1.5\}\) on dev. **Controls:** best single adapter at native scale and with the same sweep, plus a scripted equal merge. The weight write uses your existing GRPO signal, so credit the agent only for improvement over those controls. [Task arithmetic](https://openreview.net/forum?id=6t0Kwf8-jrj) · [ExPO](https://aclanthology.org/2025.acl-long.51/) · [MergeKit](https://github.com/arcee-ai/mergekit)
+2. **Repair perception in `vision_tower.merger.linear_fc2.weight`.** Have the frontier VLM mark the decisive time and region on discovery perception errors without seeing the answer options. Make a same-grid alternate view using local contrast or background attenuation, keeping frame indices and token positions aligned. Use only pairs where swapping in the alternate **final merger outputs at the marked tokens** improves the frozen model’s evidence-question margin. For those tokens, let \(X\) contain original `linear_fc2` inputs and \(Y\) contain alternate-minus-original outputs, as columns. Add equally many clean anchor tokens with zero target. Solve \(\Delta=YX^\top(XX^\top+\lambda I)^{-1}\), with \(\lambda=0.01\,\mathrm{tr}(XX^\top)/\dim(x)\), and truncate to rank 8. Sweep \(W+\alpha\Delta\) for \(\alpha\in\{0,.25,.5,1\}\) on **ordinary video**. **Controls:** same-rank, norm-matched random patch, shuffled alternate targets, and unedited weights with the alternate view. Require improvement on held-out evidence questions as well as joint accuracy. [Qwen3-VL merger code](https://github.com/Blaizzy/mlx-vlm/blob/main/mlx_vlm/models/qwen3_vl/vision.py) · [VLM weight repair](https://arxiv.org/html/2611.23615v1)
+3. **Write a norm direction into one decoder MLP.** On discovery errors where the model identifies the decisive evidence, have the frontier model write a short norm-priority cue and a length-matched neutral cue. Exclude option letters and answer wording. At the decision token for each subtask, collect paired post-block residuals and set \(u\) to the normalized mean cue-minus-neutral difference. Try a runtime addition on discovery at layers 12, 18, and 24 with randomized option positions. Keep one layer only if it improves the gold-option margin on both subtasks. At that layer, fit a ridge vector \(v\) from the **uncued** `down_proj` input \(x\) to the scalar target \(u^\top(r_\text{cue}-r_\text{neutral})\), with zero targets on clean anchors and the same ridge rule as recipe 2. Write `language_model.model.layers[L].mlp.down_proj.weight` as \(W+\alpha uv^\top\), sweeping \(\alpha\in\{0,.25,.5,1\}\) on dev. **Controls:** norm-matched shuffled-pair rank-one write, runtime steering, and the base-plus-None-logit penalty. Require a gain on errors involving two substantive options as well as on joint accuracy. [CAA](https://arxiv.org/html/2312.06681v3) · [Closed-form teaching edits](https://zavo.ai/research/weight-editing) · [MLX decoder code](https://github.com/Blaizzy/mlx-vlm/blob/main/mlx_vlm/models/qwen3_vl/language.py)
+hook: Stop
+hook: Stop Completed
+tokens used
+1,92,325
+**Start by merging and rescaling your existing GRPO deltas. For the frontier-agent experiment, start with a targeted visual-projector edit.** Keel is the closest published precedent for agent-written VLM weights, and its strongest evidence is for repairing a diagnosed failure. The 9B results from WSP-Scope are a better guide to expected gains at your scale than the headline 0.8B math result. [Keel](https://arxiv.org/html/2611.25257v1) · [WSP-Scope](https://arxiv.org/html/2611.09382v1) · [ExPO](https://aclanthology.org/2025.acl-long.51/)
+
+## Survey
+
+Scores are author-reported unless marked as independently rerun. “Unverified” means I found no independent rerun of the specific result. Mac feasibility is my estimate for a few hours on your setup, including a small evaluation sweep. I did not time your workload. [MLX-VLM](https://github.com/Blaizzy/mlx-vlm) · [Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct)
+
+| Method | What was edited and reported result | Independent evidence and failure modes | Mac in a few hours |
+|---|---|---|---|
+| **Sparks, direct Qwen edit** (2026) | GPT-6 Astra changed 131,072 weights in two Qwen3.5-0.8B MLP output matrices. MATH-500 **7.9→48.1%**, GSM8K **13.8→67.1%**, IFEval **21.0→62.3%**. | Independently reproduced under thinking-on. Turning thinking off nearly closed the math gap, and a scripted edit matched it. Gemma-270M showed little gain. [Original](https://rikiyat.github.io/blog/weight-space-programming/) · [Independent rerun](https://zavo.ai/research/weight-editing) | Small patch, yes. Full discovery sweep, unlikely. |
+| **Sparks, weights from scratch** (2026) | Astra wrote small MinAtar policies as numbers. Breakout **517.4** vs **25.3** for 500M-step PPO. | Independent rescore **500.5**. Seaquest trailed the longer PPO run. These policies had explicit game rules and small architectures. [Original](https://rikiyat.github.io/blog/weight-space-programming/) · [Independent rescore](https://github.com/shapor/weight-space-experiments) | Yes for the small policies. |
+| **WSP-Scope** (2026) | Astra proposed and tested direct Qwen3.5 edits. At 0.8B, one 1,023-value edit gave **+29.45 pp** MATH-500. At 9B, **+1.85 pp** IFEval and **+3.03 pp** SciBench. | Independent extension of Sparks. At 9B, math rose **29.69 pp on dev** and fell **0.35 pp held out**. Six of 16 trajectories retained base weights. [Paper](https://arxiv.org/html/2611.09382v1) | Small port plausible. Published 50-request GPU search unlikely. |
+| **Keel** (2026) | Frontier multimodal agents edited mid-layer attention outputs in Qwen3.5 VLMs. Six image benchmarks averaged **48.2→56.1%** at 0.8B and **65.2→72.3%** at 2B. | Unverified. The 0.8B headline stacks on the prior Sparks edit. The 2B headline includes budget forcing, which alone scored **71.3%**. Several hours per editor with GPU inference. [Paper](https://arxiv.org/html/2611.25257v1) | A narrow MLX port is plausible. Full search unlikely. |
+| **WSP for VLM repair** (2026) | Agent repaired deliberately corrupted vision encoders and projectors. Spatial accuracy **38.54→83.85%** on SmolVLM and **47.92→78.12%** on LFM2-VL. | Unverified. Rounding largely defeated the original repair, row swaps resisted it, and a scripted grid fit recovered much of the gain. [Paper](https://arxiv.org/html/2611.23615v1) | Small-model repair plausible. Transfer to stock Qwen untested. |
+| **Zavo / Claude teaching** (2026) | Opus used activation contrasts and closed-form MLP writes. A new operator scored **0→87%** on held-out questions versus **91%** with the rule in the prompt. A Qwen3.5-2B medical fact set went **3→83%**, versus **72%** for LoRA. | Unverified for the teaching results. The operator is a narrow rule built from familiar arithmetic, and the medical set has 58 held-out questions. [Experiment and methods](https://zavo.ai/research/weight-editing) | Small solve plausible. The reported 2B medical run took 77 minutes. |
+| **Claude → Gemma tense edit** (2026) | Rewrote four to eight MLP neurons in Gemma 4 12B. Targeted Italian tense usage fell **26→5%** and **32→16%** on a second set. | Unverified externally. The repo reports a simpler one-neuron edit with comparable results. The desired distinction was already linearly decodable. [Repo and logs](https://github.com/ValerioDolci/frontier-weight-edit) | Roughly two hours reported. MLX port plausible. |
+| **Claude → Banking77** (2026) | Closed-form edits to Llama 3.1 8B’s last MLP. **58.7→91.95%** exact match vs the full-label prompt, and **91.1%** for PEFT. | Unverified externally. One run on a fixed intent taxonomy. The unedited prompt without the label list produced 100% off-label replies on a small probe. [Repo and controls](https://github.com/sfc-gh-tosmith/wsp-banking77) | Demonstrated on M4 at 4-bit in **11 hours**. A smaller sweep is plausible. |
+| **FilBench agent edit** (2026) | Frontier-proposed tensor patches. Qwen3-1.7B scored **44.74% base / 41.23% edited / 42.98% matched random**. | Independent negative extension. Targeted edits beat matched random on none of three backbones. Only 114 questions and one random seed per comparison. [Experiment and harness](https://huggingface.co/blog/Neurips-2026-MLIntern-Repro/the-weight-space-programming-illusion-gradient-fre) | Patches, yes. No demonstrated benefit to port. |
+| **Text-to-LoRA** (2025) | Trained hypernetwork maps a task description to LoRA weights. Mistral-7B averaged **55.8→67.7** across ten unseen tasks, vs **66.3** for multitask LoRA. | Unverified. Reconstruction-only training failed to generalize to unseen tasks. [Paper](https://arxiv.org/html/2506.06105v1) | Released generator fast on its matching backbone. New Qwen3-VL generator unlikely. |
+| **Drag-and-Drop LLMs** (2025) | Hypernetwork maps unlabeled examples to LoRA weights. GSM8K **42.9→66.3%**, MathVista **61.5→62.3%**, both vs average training LoRAs. | Unverified. The VLM gain was small, and the comparison is against training adapters. [Paper](https://arxiv.org/html/2506.16406v1) | Generation cheap once trained. No demonstrated generator for your checkpoint. |
+| **Doc-to-LoRA** (2026) | Document or visual activations become LoRA weights. VLM-to-text transfer reached **75.03% CIFAR-10** vs 10% chance. Mistral SQuAD recall **0.835** vs **0.919** with context. | Unverified. Demonstrates information transfer. A new target requires meta-training. [Paper](https://arxiv.org/html/2602.15902v1) | New target unlikely. Reported 2B meta-training used eight H200s for about five days. |
+| **SHINE** (2026) | Single-pass context-to-LoRA. MS MARCO multi-question QA **23.2→55.6 F1**, vs **69.4** with context in the prompt. | Unverified. Gains depend on the task and access to a trained generator. [Paper](https://arxiv.org/html/2602.06358) | No demonstrated Qwen3-VL port. |
+| **Sakana evolutionary merge** (2024) | CMA-ES chooses layerwise mixture weights and layer order. MGSM-JA **30.0→52.0%** over the best donor, **55.2%** with hybrid layer stacking. | Unverified for the exact headline. Search used disjoint translated GSM8K items, and scoring required Japanese reasoning as well as the numeric answer. Some general-task scores regressed. [Paper](https://arxiv.org/html/2403.13187) | Fixed merge, yes. Published population search, no. |
+| **DiffGraph, LLM-guided merging** (2026) | LLM agents select diffusion experts. An ablation also lets the LLM author mixture coefficients. Its composite score was **81.53**, vs **80.72** equal-weight and **84.79** with the learned planner. | Unverified. Direct evidence that an LLM can write a merge recipe, with modest gains for its coefficients on this image-generation suite. [Paper, Table 5](https://openaccess.thecvf.com/content/CVPR2026/papers/Li_DiffGraph_An_Automated_Agent-driven_Model_Merging_Framework_for_In-the-Wild_Text-to-Image_CVPR_2026_paper.pdf) | Fixed recipe cheap. Full pipeline has little relevance to Qwen. |
+| **Task arithmetic** | Add or subtract same-base fine-tuning deltas. Eight-task CLIP merge retained **91.2%** of specialist accuracy on average. | Independently supported across other checkpoints. MergeVal found it the most reliable method in its in-the-wild LLM setting. Donor compatibility and scale matter. [Original](https://openreview.net/forum?id=6t0Kwf8-jrj) · [MergeVal](https://openreview.net/pdf?id=6zSIyrqS7J) | Yes. |
+| **TIES** | Trim small deltas, elect a sign, average agreeing entries. T5-Large **73.3→76.9%** vs tuned task arithmetic. | Independently benchmarked with mixed results. The original untuned T5-Base run also lost to arithmetic. [Original](https://arxiv.org/html/2306.01708) · [MergeVal](https://openreview.net/pdf?id=6zSIyrqS7J) | Yes. |
+| **DARE** | Randomly drop delta entries and rescale survivors. SuperMario-v2 scored **75.49** vs **75.29** for the next listed 7B models on the old Open LLM Leaderboard. | Independently benchmarked with mixed results. One cross-modal study found consistent gains across its scenarios. MergeVal found simple arithmetic more reliable in its setting. [Original](https://arxiv.org/html/2311.03099) · [VLM study](https://aclanthology.org/2026.acl-long.571/) · [MergeVal](https://openreview.net/pdf?id=6zSIyrqS7J) | Yes. |
+| **ExPO** (2025) | Amplify an existing preference-training delta. A 20%-trained DPO checkpoint went **12.9→21.3%** length-controlled AlpacaEval 2 win rate. | Unverified for that exact result. Preference wins leave grounded accuracy open. [Paper](https://aclanthology.org/2025.acl-long.51.pdf) | Yes. |
+| **CAA** | Add a contrastive mean-difference vector at runtime. Llama 2 13B TruthfulQA correct-option probability **0.60→0.62** with negative sycophancy steering. | Behavioral effects independently reproduced. Large scales can degrade generation. The original method changes activations. [Original](https://arxiv.org/html/2312.06681v3) · [Independent study](https://openreview.net/pdf/70f3af98996906bfa9bd84ba645f0cf45176844a.pdf) | Yes, as a diagnostic. |
+| **RepE / LAT** | Read or steer population directions. Llama 2 Chat 7B TruthfulQA **31.0→58.9%** in one validation-layer setting. | Exact result unverified. The paper shows sensitivity to stimulus, layer, and baseline. LAT’s published intervention acts at runtime. [Paper, Table 8](https://arxiv.org/html/2310.01405) | Yes, as a diagnostic. |
+| **Directional weight orthogonalization** | Remove a direction from residual-writing weights. Original Qwen 7B HarmBench response rate **7.0→79.2%**, while TruthfulQA **51.6→47.9%**. | Related direct edits independently demonstrated for looping. Behavioral control can carry collateral loss. ThinkEdit’s targeted attention edit raised DeepSeek-Llama-8B GSM8K **82.26→89.44%**, with only **+0.80 pp** on MATH-500. [Orthogonalization](https://arxiv.org/html/2406.11717) · [ThinkEdit](https://aclanthology.org/2025.emnlp-main.861/) · [Keel](https://arxiv.org/html/2611.25257v1) | Yes for selected tensors. |
+| **ROME** | Rank-one MLP write for a subject–relation–object association. GPT-2 XL CounterFact **89.2 composite**, **96.4% paraphrase success**. | Independently reimplemented. Original sequential collapse was traced to implementation irregularities. Causal tracing did not predict the best edit layer. [Original](https://papers.neurips.cc/paper_files/paper/2022/file/6f1d43d5a82a37e89b0665b33bf3a182-Paper-Conference.pdf) · [r-ROME](https://arxiv.org/abs/2403.07175) · [Localization study](https://arxiv.org/abs/2301.04213) | A few facts might be feasible after porting. Low priority here. |
+| **MEMIT** | Batch fact writes across multiple MLPs. GPT-J CounterFact **85.8 composite** after 10,000 edits. | Independently benchmarked. On RuleEdit-200, Qwen2-7B got **97.83%** rewrite reliability and **19.63%** rule understanding. [Original](https://arxiv.org/abs/2210.07229) · [RuleEdit-200](https://aclanthology.org/2026.emnlp-main.421.pdf) | Small solve plausible. Published mass-edit pipeline unlikely. |
+| **AlphaEdit** | Project factual updates into a preservation null space. Authors report **36.4% average relative improvement** for locate-then-edit methods. | Independently benchmarked. Qwen2-7B RuleEdit-200 achieved **97.00%** rewrite reliability and **26.38%** rule understanding. DMLE’s form-specific writes reached **87.63%** on the latter, with lower locality. [AlphaEdit](https://arxiv.org/abs/2410.02355) · [RuleEdit-200](https://aclanthology.org/2026.emnlp-main.421.pdf) | Small precomputed solve plausible. Full port and calibration unlikely. |
+| **ReasonEdit** (2026) | External codebook retrieves human reasoning and patches activations. On Qwen3-VL-8B A-OKVQA, chain-of-edits generality **0.33→0.95** on the edit benchmark. | Unverified. Closest backbone match, with external memory and edit-specific retrieval. [Paper](https://arxiv.org/html/2602.02408) | Small experiment plausible. Does not produce a weight patch. |
+
+## What held up and what to control
+
+- **Loop repair held up. New math skill remains unestablished.** One independent MATH-500 run with thinking off scored **45.2% base vs 44.2% edited**. Keel’s 2B result still beat budget forcing in its own evaluation, by about **1 pp**. A useful repair can have a real accuracy payoff even when its mechanism is getting the model to finish. [Independent rerun](https://github.com/shapor/weight-space-experiments) · [Keel](https://arxiv.org/html/2611.25257v1)
+- **Measure the “None” shortcut directly.** EgoNormia’s construction starts with a gold pair and three distractor pairs, then adds “None.” Audit the actual gold frequency in your split. Compare the unchanged weights under fixed five-choice scoring and a dev-tuned logit penalty on the *semantic* None option. Shuffle labels. Report action, justification, joint accuracy, invalid-output rate, and accuracy on a small human-checked set where None really is correct. Keep the original generative scorer as a parallel readout, with identical decoding across arms. [EgoNormia construction and scoring](https://arxiv.org/html/2502.20490) · [Option-order sensitivity](https://aclanthology.org/2024.findings-naacl.130/)
+- **Separate perception from norm application.** Use an answer-free oracle scene description and a blank-video arm on the same items. Measure justification both end-to-end and with the gold action supplied. Split discovery, scale selection, and final test by **source video**, keeping both questions together. EgoNormia-verified is a subset of the full release, so exclude its source groups from discovery and dev if you reserve it for test. Use paired intervals clustered by source video. [EgoNormia dataset and blind ablation](https://arxiv.org/html/2502.20490) · [WSP-Scope dev-to-test gaps](https://arxiv.org/html/2611.09382v1)
+- **Match the search budget for controls.** Compare against zero edit, a scripted edit, and several random or shuffled-label patches with the same tensor support, rank, and per-tensor Frobenius norm. Give each arm the same dev scale grid. The FilBench null and the independently scripted Sparks repair show why both controls matter. [FilBench](https://huggingface.co/blog/Neurips-2026-MLIntern-Repro/the-weight-space-programming-illusion-gradient-fre) · [Scripted Sparks repair](https://zavo.ai/research/weight-editing)
+
+## Ranked edit recipes
+
+These are proposed experiments. Give the frontier agent discovery clips, tensor access, and a forward-only MLX harness. Have it submit a reproducible patch before independent dev selection. For all three, select scale by **joint accuracy** with zero scale eligible, reject candidates that regress on the genuine-None and clean preservation sets, and break ties toward the smaller edit. Compute deltas in FP32, cast the selected weights to bf16, and rescore after casting. Time ten clips before choosing the sweep size. [Keel selection protocol](https://arxiv.org/html/2611.25257v1) · [WSP-Scope bf16 edits](https://arxiv.org/html/2611.09382v1) · [MLX-VLM](https://github.com/Blaizzy/mlx-vlm)
+
+1. **Merge and extrapolate the GRPO deltas.** For every tensor present in your same-base adapters, reconstruct each effective \(\Delta_i=s_iB_iA_i\) in the base matrix’s orientation, using the adapter’s recorded scale. Have the agent propose at most two recipes: a mean of the two best discovery adapters, and a 50/50 merge of the best perception-slice and norm-slice adapters if those differ. Write \(W'=W+\alpha\sum_i w_i\Delta_i\). Sweep \(\alpha\in\{0,0.5,1,1.25,1.5\}\) on dev. **Controls:** best single adapter at native scale and with the same sweep, plus a scripted equal merge. The weight write uses your existing GRPO signal, so credit the agent only for improvement over those controls. [Task arithmetic](https://openreview.net/forum?id=6t0Kwf8-jrj) · [ExPO](https://aclanthology.org/2025.acl-long.51/) · [MergeKit](https://github.com/arcee-ai/mergekit)
+2. **Repair perception in `vision_tower.merger.linear_fc2.weight`.** Have the frontier VLM mark the decisive time and region on discovery perception errors without seeing the answer options. Make a same-grid alternate view using local contrast or background attenuation, keeping frame indices and token positions aligned. Use only pairs where swapping in the alternate **final merger outputs at the marked tokens** improves the frozen model’s evidence-question margin. For those tokens, let \(X\) contain original `linear_fc2` inputs and \(Y\) contain alternate-minus-original outputs, as columns. Add equally many clean anchor tokens with zero target. Solve \(\Delta=YX^\top(XX^\top+\lambda I)^{-1}\), with \(\lambda=0.01\,\mathrm{tr}(XX^\top)/\dim(x)\), and truncate to rank 8. Sweep \(W+\alpha\Delta\) for \(\alpha\in\{0,.25,.5,1\}\) on **ordinary video**. **Controls:** same-rank, norm-matched random patch, shuffled alternate targets, and unedited weights with the alternate view. Require improvement on held-out evidence questions as well as joint accuracy. [Qwen3-VL merger code](https://github.com/Blaizzy/mlx-vlm/blob/main/mlx_vlm/models/qwen3_vl/vision.py) · [VLM weight repair](https://arxiv.org/html/2611.23615v1)
+3. **Write a norm direction into one decoder MLP.** On discovery errors where the model identifies the decisive evidence, have the frontier model write a short norm-priority cue and a length-matched neutral cue. Exclude option letters and answer wording. At the decision token for each subtask, collect paired post-block residuals and set \(u\) to the normalized mean cue-minus-neutral difference. Try a runtime addition on discovery at layers 12, 18, and 24 with randomized option positions. Keep one layer only if it improves the gold-option margin on both subtasks. At that layer, fit a ridge vector \(v\) from the **uncued** `down_proj` input \(x\) to the scalar target \(u^\top(r_\text{cue}-r_\text{neutral})\), with zero targets on clean anchors and the same ridge rule as recipe 2. Write `language_model.model.layers[L].mlp.down_proj.weight` as \(W+\alpha uv^\top\), sweeping \(\alpha\in\{0,.25,.5,1\}\) on dev. **Controls:** norm-matched shuffled-pair rank-one write, runtime steering, and the base-plus-None-logit penalty. Require a gain on errors involving two substantive options as well as on joint accuracy. [CAA](https://arxiv.org/html/2312.06681v3) · [Closed-form teaching edits](https://zavo.ai/research/weight-editing) · [MLX decoder code](https://github.com/Blaizzy/mlx-vlm/blob/main/mlx_vlm/models/qwen3_vl/language.py)

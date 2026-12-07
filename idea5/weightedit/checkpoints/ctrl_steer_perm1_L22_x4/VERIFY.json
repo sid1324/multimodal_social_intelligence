@@ -1,0 +1,39 @@
+{
+ "name": "ctrl_steer_perm1_L22_x4",
+ "identical_shard_files": [
+  "model-00001-of-00004.safetensors",
+  "model-00002-of-00004.safetensors",
+  "model-00004-of-00004.safetensors"
+ ],
+ "tensors_compared_in_rewritten_shards": 137,
+ "tensors_bit_identical_in_rewritten_shards": 136,
+ "n_differing": 1,
+ "matches_EDIT_json": true,
+ "unexpected": [],
+ "missing": [],
+ "differing": [
+  {
+   "tensor": "model.language_model.layers.22.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "bfloat16",
+   "diff_fro": 27.546099113732595,
+   "base_fro": 183.65566925506735,
+   "diff_absmax": 0.3486328125,
+   "rel": 0.14998774187294822,
+   "rank": 2,
+   "top_singular_values": [
+    26.499670602057773,
+    7.514015940676418,
+    0.013100607824440549
+   ],
+   "energy_top2": 0.9998753289955966,
+   "energy_top16": 0.9998766820081024,
+   "energy_top18": 0.9998768367639447
+  }
+ ]
+}

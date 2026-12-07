@@ -1,0 +1,26 @@
+writers 50 400 19s
+writers 100 400 38s
+writers 150 400 58s
+writers 200 400 77s
+writers 250 400 97s
+writers 300 400 116s
+writers 350 400 136s
+writers 400 400 155s
+norm {'A': 14.951569557189941, 'J': 33.629356384277344} sum of component scores {'A': 14.955207824707031, 'J': 33.6243896484375}
+mlp.22     share_A +0.307 share_J +0.212
+attn.22    share_A +0.211 share_J +0.190
+attn.21    share_A +0.113 share_J +0.116
+mlp.21     share_A +0.128 share_J +0.092
+attn.20    share_A +0.062 share_J +0.062
+attn.19    share_A +0.046 share_J +0.077
+mlp.20     share_A +0.051 share_J +0.064
+attn.18    share_A +0.026 share_J +0.051
+mlp.19     share_A +0.016 share_J +0.046
+attn.17    share_A +0.017 share_J +0.032
+attn.16    share_A +0.011 share_J +0.022
+attn.15    share_A +0.005 share_J +0.009
+mlp.18     share_A -0.000 share_J +0.013
+attn.14    share_A +0.002 share_J +0.009
+mlp.17     share_A +0.001 share_J +0.007
+mlp.15     share_A +0.002 share_J +0.002
+WRITERS_DONE

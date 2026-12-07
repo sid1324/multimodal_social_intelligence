@@ -1,0 +1,9 @@
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 dev/direct 25/200 36s
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 dev/direct 50/200 73s
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 dev/direct 75/200 110s
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 dev/direct 100/200 146s
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 dev/direct 125/200 183s
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 dev/direct 150/200 219s
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 dev/direct 175/200 256s
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 dev/direct 200/200 293s
+EVAL_DONE ctrl_combo_ta_r0_a2_steer_perm0_L22_x4 dev direct output/idea5-weightedit/checkpoints/ctrl_combo_ta_r0_a2_steer_perm0_L22_x4

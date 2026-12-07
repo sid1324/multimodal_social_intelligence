@@ -1,0 +1,6 @@
+combo 50 200 35s
+combo 100 200 63s
+combo 150 200 91s
+combo 200 200 119s
+{"recipe": "r0", "alpha": 2.0, "steer": ["none", 22, -4.0], "summary": {"n": 200, "joint": 0.57, "action": 0.58, "justification": 0.59, "none_a": 0.0, "none_j": 0.005, "lp_gold": -11.547029, "min_mass": 0.9999980926513672}}
+COMBO_DONE

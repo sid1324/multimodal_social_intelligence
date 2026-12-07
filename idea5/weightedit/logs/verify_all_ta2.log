@@ -1,0 +1,74 @@
+combo_ta_r0_a2_steer_antinone_L22_x4: 750 tensors, names and shapes equal base; 252 tensors are F32 (exactly the edited ones); metadata format=pt  HEADER_OK
+combo_ta_r0_a2_steer_antinone_L22_x4: 252 tensors differ from base; 498/750 tensors in rewritten shards are bit-identical; byte-identical shard files: []; matches EDIT.json: True
+  model.language_model.layers.0.mlp.down_proj.weight             bfloat16->float32 |diff|_F 0.04578 |W|_F 180.9 rel 0.000253 rank 16
+  model.language_model.layers.0.mlp.gate_proj.weight             bfloat16->float32 |diff|_F 0.07491 |W|_F 174.8 rel 0.000428 rank 16
+  model.language_model.layers.0.mlp.up_proj.weight               bfloat16->float32 |diff|_F 0.07565 |W|_F 164.7 rel 0.000459 rank 16
+  model.language_model.layers.0.self_attn.k_proj.weight          bfloat16->float32 |diff|_F 0.02135 |W|_F 56.6 rel 0.000377 rank 16
+  model.language_model.layers.0.self_attn.o_proj.weight          bfloat16->float32 |diff|_F 0.04524 |W|_F 97.29 rel 0.000465
+  model.language_model.layers.0.self_attn.q_proj.weight          bfloat16->float32 |diff|_F 0.04313 |W|_F 102.6 rel 0.00042
+  model.language_model.layers.0.self_attn.v_proj.weight          bfloat16->float32 |diff|_F 0.02239 |W|_F 49.98 rel 0.000448
+  model.language_model.layers.1.mlp.down_proj.weight             bfloat16->float32 |diff|_F 0.04413 |W|_F 115.2 rel 0.000383
+  ... 252 tensors: |diff|_F min 0.02078 median 0.04845 max 26.42; rel median 0.000458
+VERIFY_DONE combo_ta_r0_a2_steer_antinone_L22_x4
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4: 750 tensors, names and shapes equal base; 252 tensors are F32 (exactly the edited ones); metadata format=pt  HEADER_OK
+ctrl_combo_ta_r0_a2_steer_perm0_L22_x4: 252 tensors differ from base; 498/750 tensors in rewritten shards are bit-identical; byte-identical shard files: []; matches EDIT.json: True
+  model.language_model.layers.0.mlp.down_proj.weight             bfloat16->float32 |diff|_F 0.04578 |W|_F 180.9 rel 0.000253 rank 16
+  model.language_model.layers.0.mlp.gate_proj.weight             bfloat16->float32 |diff|_F 0.07491 |W|_F 174.8 rel 0.000428 rank 16
+  model.language_model.layers.0.mlp.up_proj.weight               bfloat16->float32 |diff|_F 0.07565 |W|_F 164.7 rel 0.000459 rank 16
+  model.language_model.layers.0.self_attn.k_proj.weight          bfloat16->float32 |diff|_F 0.02135 |W|_F 56.6 rel 0.000377 rank 16
+  model.language_model.layers.0.self_attn.o_proj.weight          bfloat16->float32 |diff|_F 0.04524 |W|_F 97.29 rel 0.000465
+  model.language_model.layers.0.self_attn.q_proj.weight          bfloat16->float32 |diff|_F 0.04313 |W|_F 102.6 rel 0.00042
+  model.language_model.layers.0.self_attn.v_proj.weight          bfloat16->float32 |diff|_F 0.02239 |W|_F 49.98 rel 0.000448
+  model.language_model.layers.1.mlp.down_proj.weight             bfloat16->float32 |diff|_F 0.04413 |W|_F 115.2 rel 0.000383
+  ... 252 tensors: |diff|_F min 0.02078 median 0.04845 max 27.88; rel median 0.000458
+VERIFY_DONE ctrl_combo_ta_r0_a2_steer_perm0_L22_x4
+ctrl_ta_r0_neg2: 750 tensors, names and shapes equal base; 252 tensors are F32 (exactly the edited ones); metadata format=pt  HEADER_OK
+ctrl_ta_r0_neg2: 252 tensors differ from base; 498/750 tensors in rewritten shards are bit-identical; byte-identical shard files: []; matches EDIT.json: True
+  model.language_model.layers.0.mlp.down_proj.weight             bfloat16->float32 |diff|_F 0.04578 |W|_F 180.9 rel 0.000253 rank 16
+  model.language_model.layers.0.mlp.gate_proj.weight             bfloat16->float32 |diff|_F 0.07491 |W|_F 174.8 rel 0.000428 rank 16
+  model.language_model.layers.0.mlp.up_proj.weight               bfloat16->float32 |diff|_F 0.07565 |W|_F 164.7 rel 0.000459 rank 16
+  model.language_model.layers.0.self_attn.k_proj.weight          bfloat16->float32 |diff|_F 0.02135 |W|_F 56.6 rel 0.000377 rank 16
+  model.language_model.layers.0.self_attn.o_proj.weight          bfloat16->float32 |diff|_F 0.04524 |W|_F 97.29 rel 0.000465
+  model.language_model.layers.0.self_attn.q_proj.weight          bfloat16->float32 |diff|_F 0.04313 |W|_F 102.6 rel 0.00042
+  model.language_model.layers.0.self_attn.v_proj.weight          bfloat16->float32 |diff|_F 0.02239 |W|_F 49.98 rel 0.000448
+  model.language_model.layers.1.mlp.down_proj.weight             bfloat16->float32 |diff|_F 0.04413 |W|_F 115.2 rel 0.000383
+  ... 252 tensors: |diff|_F min 0.02078 median 0.04845 max 0.09908; rel median 0.000457
+VERIFY_DONE ctrl_ta_r0_neg2
+ctrl_ta_rand0_a2: 750 tensors, names and shapes equal base; 252 tensors are F32 (exactly the edited ones); metadata format=pt  HEADER_OK
+ctrl_ta_rand0_a2: 252 tensors differ from base; 498/750 tensors in rewritten shards are bit-identical; byte-identical shard files: []; matches EDIT.json: True
+  model.language_model.layers.0.mlp.down_proj.weight             bfloat16->float32 |diff|_F 0.04578 |W|_F 180.9 rel 0.000253 rank 16
+  model.language_model.layers.0.mlp.gate_proj.weight             bfloat16->float32 |diff|_F 0.07491 |W|_F 174.8 rel 0.000428 rank 16
+  model.language_model.layers.0.mlp.up_proj.weight               bfloat16->float32 |diff|_F 0.07565 |W|_F 164.7 rel 0.000459 rank 16
+  model.language_model.layers.0.self_attn.k_proj.weight          bfloat16->float32 |diff|_F 0.02135 |W|_F 56.6 rel 0.000377 rank 16
+  model.language_model.layers.0.self_attn.o_proj.weight          bfloat16->float32 |diff|_F 0.04524 |W|_F 97.29 rel 0.000465
+  model.language_model.layers.0.self_attn.q_proj.weight          bfloat16->float32 |diff|_F 0.04313 |W|_F 102.6 rel 0.00042
+  model.language_model.layers.0.self_attn.v_proj.weight          bfloat16->float32 |diff|_F 0.02239 |W|_F 49.98 rel 0.000448
+  model.language_model.layers.1.mlp.down_proj.weight             bfloat16->float32 |diff|_F 0.04413 |W|_F 115.2 rel 0.000383
+  ... 252 tensors: |diff|_F min 0.02078 median 0.04845 max 0.09908; rel median 0.000457
+VERIFY_DONE ctrl_ta_rand0_a2
+Traceback (most recent call last):
+  File "scripts/weightedit/check_header.py", line 43, in <module>
+    main()
+  File "scripts/weightedit/check_header.py", line 38, in main
+    assert f32 == edited, (sorted(f32 - edited)[:3], sorted(edited - f32)[:3])
+           ^^^^^^^^^^^^^
+AssertionError: ([], ['model.language_model.layers.22.mlp.down_proj.weight'])
+Traceback (most recent call last):
+  File "scripts/weightedit/check_header.py", line 43, in <module>
+    main()
+  File "scripts/weightedit/check_header.py", line 38, in main
+    assert f32 == edited, (sorted(f32 - edited)[:3], sorted(edited - f32)[:3])
+           ^^^^^^^^^^^^^
+AssertionError: ([], ['model.language_model.layers.22.mlp.down_proj.weight'])
+ta_r0_a2: 750 tensors, names and shapes equal base; 252 tensors are F32 (exactly the edited ones); metadata format=pt  HEADER_OK
+ta_r0_a2: 252 tensors differ from base; 498/750 tensors in rewritten shards are bit-identical; byte-identical shard files: []; matches EDIT.json: True
+  model.language_model.layers.0.mlp.down_proj.weight             bfloat16->float32 |diff|_F 0.04578 |W|_F 180.9 rel 0.000253 rank 16
+  model.language_model.layers.0.mlp.gate_proj.weight             bfloat16->float32 |diff|_F 0.07491 |W|_F 174.8 rel 0.000428 rank 16
+  model.language_model.layers.0.mlp.up_proj.weight               bfloat16->float32 |diff|_F 0.07565 |W|_F 164.7 rel 0.000459 rank 16
+  model.language_model.layers.0.self_attn.k_proj.weight          bfloat16->float32 |diff|_F 0.02135 |W|_F 56.6 rel 0.000377 rank 16
+  model.language_model.layers.0.self_attn.o_proj.weight          bfloat16->float32 |diff|_F 0.04524 |W|_F 97.29 rel 0.000465
+  model.language_model.layers.0.self_attn.q_proj.weight          bfloat16->float32 |diff|_F 0.04313 |W|_F 102.6 rel 0.00042
+  model.language_model.layers.0.self_attn.v_proj.weight          bfloat16->float32 |diff|_F 0.02239 |W|_F 49.98 rel 0.000448
+  model.language_model.layers.1.mlp.down_proj.weight             bfloat16->float32 |diff|_F 0.04413 |W|_F 115.2 rel 0.000383
+  ... 252 tensors: |diff|_F min 0.02078 median 0.04845 max 0.09908; rel median 0.000457
+VERIFY_DONE ta_r0_a2

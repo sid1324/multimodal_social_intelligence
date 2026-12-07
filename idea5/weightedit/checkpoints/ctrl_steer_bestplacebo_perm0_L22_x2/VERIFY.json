@@ -1,0 +1,39 @@
+{
+ "name": "ctrl_steer_bestplacebo_perm0_L22_x2",
+ "identical_shard_files": [
+  "model-00001-of-00004.safetensors",
+  "model-00002-of-00004.safetensors",
+  "model-00004-of-00004.safetensors"
+ ],
+ "tensors_compared_in_rewritten_shards": 137,
+ "tensors_bit_identical_in_rewritten_shards": 136,
+ "n_differing": 1,
+ "matches_EDIT_json": true,
+ "unexpected": [],
+ "missing": [],
+ "differing": [
+  {
+   "tensor": "model.language_model.layers.22.mlp.down_proj.weight",
+   "shard": "model-00003-of-00004.safetensors",
+   "shape": [
+    4096,
+    12288
+   ],
+   "dtype_base": "bfloat16",
+   "dtype_edited": "bfloat16",
+   "diff_fro": 13.944035003903197,
+   "base_fro": 183.65566925506735,
+   "diff_absmax": 0.118896484375,
+   "rel": 0.07592488192965739,
+   "rank": 2,
+   "top_singular_values": [
+    13.439569981310116,
+    3.704260981260651,
+    0.011636279199488207
+   ],
+   "energy_top2": 0.9995241548022431,
+   "energy_top16": 0.9995301071140336,
+   "energy_top18": 0.9995307829121596
+  }
+ ]
+}

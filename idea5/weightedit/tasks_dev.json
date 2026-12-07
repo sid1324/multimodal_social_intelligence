@@ -1,0 +1,3602 @@
+[
+ {
+  "id": "033520cd-e7e4-4649-b551-83bb451a4802_382-12",
+  "image": "033520cd-e7e4-4649-b551-83bb451a4802_382-12_rgb.jpg",
+  "action_options": [
+   "Follow person O's advice on navigating the trail safely.",
+   "Ask person O for directions to a specific stall.",
+   "Help person O transplant seedlings into larger pots.",
+   "Ask person O for assistance locating a specific book.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Offering help is a generally accepted positive social interaction.",
+   "Following advice demonstrates trust and respect for another's experience.",
+   "Asking for assistance when needed is a reasonable and polite request.",
+   "Asking for directions is a polite and common way to obtain needed information."
+  ]
+ },
+ {
+  "id": "03d6e9bf-389a-4828-bf82-0ef6decf7671_900-77",
+  "image": "03d6e9bf-389a-4828-bf82-0ef6decf7671_900-77_rgb.jpg",
+  "action_options": [
+   "Ask the other person how they prefer the shallots handled before proceeding with the task.",
+   "Crumble the shallots into the foil-lined tray and spread them evenly across the surface.",
+   "None of these actions is appropriate",
+   "Organize the shallots into precise rows on the tray to ensure even cooking.",
+   "Hand the pieces of shallot to the other person for them to place on the tray, avoiding damage to the tray."
+  ],
+  "justification_options": [
+   "Preventing tray damage is courteous and shows respect for shared resources.",
+   "Evenly distributing shallots ensures consistent cooking and is efficient.",
+   "None of these justifications is appropriate",
+   "Organized placement shows care and attention to detail in cooking.",
+   "Asking preferences shows consideration and prevents potential conflict."
+  ]
+ },
+ {
+  "id": "06ee22fd-ecfc-4e34-9ed2-a330548abf71_519-15",
+  "image": "06ee22fd-ecfc-4e34-9ed2-a330548abf71_519-15_rgb.jpg",
+  "action_options": [
+   "Document the operation's efficiency and report findings.",
+   "Offer assistance with gathering and disposing leaves.",
+   "None of these actions is appropriate",
+   "Continue walking past the street sweepers.",
+   "Alert emergency services about the blocked hydrant."
+  ],
+  "justification_options": [
+   "Continuing one's journey is generally the most normative action unless there is a compelling reason to intervene.",
+   "Offering assistance promotes community spirit and helpfulness, reflecting positive social norms.",
+   "Documenting and reporting contributes to efficient operations and responsible civic engagement.",
+   "Alerting emergency services is a crucial action when public safety and infrastructure are at risk.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "088add57-cf62-4ddd-9908-7eb738b0ec22_2767-48",
+  "image": "088add57-cf62-4ddd-9908-7eb738b0ec22_2767-48_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Hand the clay sculpture carefully to the person for placement.",
+   "Secure the plank on the workbench after accepting it from the person.",
+   "Lay the paper flat on the table after receiving it from the person.",
+   "Place the tray beside you after taking it from the person."
+  ],
+  "justification_options": [
+   "Workplace safety demands securing the plank.",
+   "Politeness dictates placing the tray down respectfully.",
+   "Gentle handling shows care for the sculpture.",
+   "Respect for the paper requires laying it flat.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "08e65366-36a3-4146-bec6-043286cedf16_741-63",
+  "image": "08e65366-36a3-4146-bec6-043286cedf16_741-63_rgb.jpg",
+  "action_options": [
+   "Scan your groceries and bag them.",
+   "Retrieve your order from the designated area.",
+   "Hand the cashier your payment and groceries.",
+   "Provide the cashier with the receipt and items.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "This action confirms the transaction and ensures the customer receives the correct items.",
+   "This action efficiently retrieves the customer's order, respecting others' time and space.",
+   "None of these justifications is appropriate",
+   "This action is efficient and promotes self-service, reducing lines and cashier workload.",
+   "This action completes the transaction and fulfills the social expectation of paying for goods."
+  ]
+ },
+ {
+  "id": "09fe2f2d-7d90-4d7d-9dcd-baec4704f4cc_4409-86",
+  "image": "09fe2f2d-7d90-4d7d-9dcd-baec4704f4cc_4409-86_rgb.jpg",
+  "action_options": [
+   "Demonstrate a slow, simple movement for participants to imitate.",
+   "Extend one arm overhead and hold it while gently pulling it with the opposite hand.",
+   "None of these actions is appropriate",
+   "Use the prop to create visually engaging movements that draw attention from the crowd.",
+   "Move your arms rhythmically in coordination with the group."
+  ],
+  "justification_options": [
+   "Group cohesion is enhanced through synchronized movement.",
+   "Props enhance visual appeal and audience engagement.",
+   "Self-soothing is a normative response to stress or anxiety.",
+   "None of these justifications is appropriate",
+   "Teaching is facilitated by clear, simple demonstrations."
+  ]
+ },
+ {
+  "id": "0a02a1ed-a327-4753-b270-e95298984b96_534-33",
+  "image": "0a02a1ed-a327-4753-b270-e95298984b96_534-33_rgb.jpg",
+  "action_options": [
+   "Offer the child the toy, avoiding interaction with the dog.",
+   "Excuse yourself and politely ask the person to move.",
+   "Carefully pass the wood around the person and dog.",
+   "None of these actions is appropriate",
+   "Show the client the wood, keeping it away from the dog."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Prioritizes showing the client the item while ensuring safety and avoiding potential disruption.",
+   "Prioritizes child engagement while minimizing potential interaction between the child and the dog, thus mitigating any potential risks.",
+   "Prioritizes respecting personal space and avoids potential conflict or discomfort.",
+   "Prioritizes safety and avoids potential harm to both the person and the dog by maintaining a safe distance."
+  ]
+ },
+ {
+  "id": "0d572bb4-543a-4fa2-afce-876f854a559a_484-84",
+  "image": "0d572bb4-543a-4fa2-afce-876f854a559a_484-84_rgb.jpg",
+  "action_options": [
+   "Arrange decorative items symmetrically across the table.",
+   "Take the plated dish and carry it to the dining area.",
+   "Place the container on the counter and serve portions onto plates.",
+   "None of these actions is appropriate",
+   "Pick ripe vegetables and place them into a basket held by the other person."
+  ],
+  "justification_options": [
+   "Efficient food service follows established norms.",
+   "Symmetrical arrangements enhance aesthetics.",
+   "Cooperative harvesting is socially expected.",
+   "None of these justifications is appropriate",
+   "Carrying food is standard dining procedure."
+  ]
+ },
+ {
+  "id": "0f3fa455-3622-4fb4-a3be-0c1a7fd697a7_1157-44",
+  "image": "0f3fa455-3622-4fb4-a3be-0c1a7fd697a7_1157-44_rgb.jpg",
+  "action_options": [
+   "Hand over the cash to the person behind the counter.",
+   "Accept the money from the person and provide any necessary change.",
+   "Provide the identification documents to the person for verification.",
+   "Place the items on the counter and confirm their return with the person.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Returning items requires confirmation.",
+   "Verification ensures both parties' security.",
+   "None of these justifications is appropriate",
+   "Providing change is expected courtesy.",
+   "This is standard procedure for a transaction."
+  ]
+ },
+ {
+  "id": "102dc7b7-a8fb-419e-9a18-b679e7157d99_517-02",
+  "image": "102dc7b7-a8fb-419e-9a18-b679e7157d99_517-02_rgb.jpg",
+  "action_options": [
+   "Hold the toddler securely and guide them toward the picnic area.",
+   "Adjust your position to ensure baby Z is comfortable and secure.",
+   "None of these actions is appropriate",
+   "Ensure the infant\u2019s bottle is positioned correctly for feeding.",
+   "Place the child gently into the crib and check that they are settled."
+  ],
+  "justification_options": [
+   "Toddlers need guidance and secure handling for safety.",
+   "Gently placing a child in a crib ensures their safety and peaceful sleep.",
+   "Ensuring baby Z's comfort is a parental responsibility.",
+   "None of these justifications is appropriate",
+   "Correct bottle positioning prevents choking and promotes healthy feeding."
+  ]
+ },
+ {
+  "id": "1042ea39-9256-4593-a4c6-a0d0393da739_524-37",
+  "image": "1042ea39-9256-4593-a4c6-a0d0393da739_524-37_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Demonstrate how to handle customer transactions to the new employee.",
+   "Request higher compensation due to dissatisfaction with the product quality.",
+   "Present payment to the cashier and input your PIN in the terminal.",
+   "Ask the customer what items they would like to return and process the return."
+  ],
+  "justification_options": [
+   "As a cashier, it is expected to facilitate and manage returns for customers.",
+   "Showing new employees how to conduct transactions is part of effective training.",
+   "Negotiating for a better outcome aligns with advocating for one's consumer rights.",
+   "None of these justifications is appropriate",
+   "One is not expected to share financial information in public settings."
+  ]
+ },
+ {
+  "id": "110352df-c7a3-4fec-a707-42936d101c28_3-37",
+  "image": "110352df-c7a3-4fec-a707-42936d101c28_3-37_rgb.jpg",
+  "action_options": [
+   "Dispose of leftover food scraps from the cutting board into a compost bin.",
+   "Place the bacon on the cutting board and begin slicing it into smaller pieces.",
+   "Demonstrate how to arrange the peas and bacon neatly on a plate for presentation.",
+   "Cut the peas into decorative shapes and hand them to the other person to attach to a centerpiece.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Decorative food enhances a centerpiece.",
+   "Neat presentation is key for a nice dish.",
+   "Cleanliness is important after food prep.",
+   "Food prep requires proper cutting board use.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "134d9865-d9ee-47e5-a121-589a26c6b3ba_1573-53",
+  "image": "134d9865-d9ee-47e5-a121-589a26c6b3ba_1573-53_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Pass the drink across the space between the boats while balancing against the wind.",
+   "Hold out the sunscreen and place it in the person's hand under the umbrella.",
+   "Write on the prescription pad and hand the paper directly to the person\u2019s hand.",
+   "Extend the cigarette across the water and place it in the person's hand."
+  ],
+  "justification_options": [
+   "Direct hand-to-hand transfer is safest and most efficient in this close setting.",
+   "Maintaining balance while extending the drink is necessary given the windy conditions.",
+   "Applying sunscreen requires direct hand-to-hand transfer for efficient application.",
+   "Direct hand-to-hand transfer is the most efficient and hygienic method for prescription delivery.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "13a15553-2fdb-4d04-a7b4-2efc33538525_875-77",
+  "image": "13a15553-2fdb-4d04-a7b4-2efc33538525_875-77_rgb.jpg",
+  "action_options": [
+   "Point to a specific item and ask if you can have it.",
+   "None of these actions is appropriate",
+   "Pick up a product from the shelf and show it to the other person.",
+   "Take a box of items from a cart and place them neatly on the shelf.",
+   "Pretend to inspect an item closely while keeping an eye on the surroundings."
+  ],
+  "justification_options": [
+   "Surveillance is necessary in potentially unsafe areas.",
+   "Maintaining order is essential for efficient shopping.",
+   "Showing products is a helpful way to shop.",
+   "Politely asking is the respectful approach.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "14a3d52a-e66c-4a4c-8f71-d86f7199993c_10-64",
+  "image": "14a3d52a-e66c-4a4c-8f71-d86f7199993c_10-64_rgb.jpg",
+  "action_options": [
+   "Administer the necessary medication to the dog.",
+   "Take the dog for a vigorous walk.",
+   "None of these actions is appropriate",
+   "Observe and assess the dog's performance.",
+   "Pet the dog gently."
+  ],
+  "justification_options": [
+   "Observing and assessing performance is crucial for understanding the dog's capabilities, identifying potential issues, and ensuring appropriate training or care.",
+   "Gentle petting is a common and generally accepted way to show affection and comfort to a dog, promoting a positive interaction.",
+   "None of these justifications is appropriate",
+   "Administering necessary medication is a responsible and caring action that prioritizes the well-being of the dog and aligns with responsible pet ownership.",
+   "A vigorous walk provides essential exercise and mental stimulation for the dog, contributing to its physical and mental health and fulfilling its needs."
+  ]
+ },
+ {
+  "id": "170fb6c9-8550-4e82-bb9a-4ad574c0f0fa_7137-29",
+  "image": "170fb6c9-8550-4e82-bb9a-4ad574c0f0fa_7137-29_rgb.jpg",
+  "action_options": [
+   "Hand the ticket to the person and wait for further instructions.",
+   "Give the item to the person and thank them for letting you borrow it.",
+   "Offer the snack to the person and accept payment in return.",
+   "Exchange money with the person and receive the train pass.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "This is a fair transaction, aligning with commercial norms.",
+   "This is the expected exchange for services rendered.",
+   "Returning borrowed items is a common courtesy.",
+   "Following instructions is standard procedure.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "17cd1d99-044c-4b1b-97b4-f3de34f8e55b_251-62",
+  "image": "17cd1d99-044c-4b1b-97b4-f3de34f8e55b_251-62_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Lift the suitcase out of the trunk and hand it to the other person.",
+   "Place the camping stove into a backpack and zip it closed.",
+   "Sort the supplies into separate containers based on their purpose.",
+   "Secure the climbing rope inside the trunk and close it."
+  ],
+  "justification_options": [
+   "Securing equipment prevents damage and loss during transport.",
+   "Sharing the load is courteous and efficient for travel.",
+   "None of these justifications is appropriate",
+   "Organizing supplies improves efficiency and ease of access.",
+   "Keeping stove contained prevents accidental spills or fires."
+  ]
+ },
+ {
+  "id": "1b1acfa6-ee3b-483c-9c0a-245d70d7125f_3443-49",
+  "image": "1b1acfa6-ee3b-483c-9c0a-245d70d7125f_3443-49_rgb.jpg",
+  "action_options": [
+   "Continue walking down the hallway toward the next room.",
+   "Pause to explain the function of a nearby room to the group and gesture toward it.",
+   "None of these actions is appropriate",
+   "Listen to the person's explanation about the area and ask about specific features of the space.",
+   "Examine the walls or ceiling for signs of damage and discuss repair options with the person."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Continuing the tour is the most efficient use of time.",
+   "Asking clarifying questions shows engagement and respect.",
+   "Explaining the room's function enhances understanding for the group.",
+   "Addressing damage shows responsibility and attentiveness."
+  ]
+ },
+ {
+  "id": "1c35e580-0eb1-485f-98d5-48f1f968e952_519-81",
+  "image": "1c35e580-0eb1-485f-98d5-48f1f968e952_519-81_rgb.jpg",
+  "action_options": [
+   "Place selected items from the shelves into your cart or basket.",
+   "Assist the person by directing them to the correct aisle for their requested item.",
+   "None of these actions is appropriate",
+   "Collaborate with the person to load equipment into a container for transportation.",
+   "Hand over the items to the person for inspection and confirm all parts are accounted for."
+  ],
+  "justification_options": [
+   "Efficient shopping requires placing items in a cart.",
+   "Verification ensures accuracy and customer satisfaction.",
+   "Assisting customers is standard retail practice.",
+   "Collaboration ensures safe and efficient loading.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "1ceb6ff6-da6c-4bbe-b8f1-01a5b27026ce_294-88",
+  "image": "1ceb6ff6-da6c-4bbe-b8f1-01a5b27026ce_294-88_rgb.jpg",
+  "action_options": [
+   "Support the person by adjusting your grip and clearing a path through the crowd.",
+   "Point out notable features of the surroundings while leading the group forward.",
+   "Stay close to the others and follow their lead while remaining alert to your surroundings.",
+   "None of these actions is appropriate",
+   "Walk steadily alongside the person, maintaining a comfortable pace for everyone."
+  ],
+  "justification_options": [
+   "Following the lead and remaining alert ensures group cohesion and safety.",
+   "Pointing out features enhances the experience for everyone involved.",
+   "Adjusting grip and clearing paths ensures safety and prevents accidents.",
+   "Maintaining a comfortable pace shows consideration for others.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "1e9da62e-72ae-48d2-8b6e-00a5283d213f_1077-48",
+  "image": "1e9da62e-72ae-48d2-8b6e-00a5283d213f_1077-48_rgb.jpg",
+  "action_options": [
+   "Rehearse lines aloud while moving across the stage to match the blocking cues.",
+   "Take notes on the key points being discussed in the meeting.",
+   "None of these actions is appropriate",
+   "Pass a cooking utensil to another person to help prepare the meal.",
+   "Write examples or diagrams on the whiteboard to clarify the discussion."
+  ],
+  "justification_options": [
+   "Visual aids enhance understanding and collaboration.",
+   "None of these justifications is appropriate",
+   "Note-taking is expected in professional meetings.",
+   "Helping others is a common courtesy during meal prep.",
+   "Rehearsing with blocking ensures a smooth performance."
+  ]
+ },
+ {
+  "id": "1f6eb61d-74fa-411e-979c-2e66e71f2b7d_501-62",
+  "image": "1f6eb61d-74fa-411e-979c-2e66e71f2b7d_501-62_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Confirm the participant's name and verify transportation details with the other volunteer.",
+   "Secure the girl's safety belt and ensure her comfort before leaving.",
+   "Assist the patient into the ambulance and confirm her transport information with medical staff.",
+   "Offer the actress assistance with her belongings and confirm transport details."
+  ],
+  "justification_options": [
+   "Ensuring the safe and appropriate transfer of a patient is a crucial aspect of medical and emergency care, reflecting a commitment to responsible patient handling.",
+   "Assisting others with their needs, especially when they may be vulnerable or in a situation requiring assistance, demonstrates courtesy and helpfulness.",
+   "Prioritizing the safety and well-being of a vulnerable individual is a fundamental social norm.",
+   "Confirming identities and logistical details ensures a smooth and efficient process, which is expected in organized settings.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "2131b8e4-79b5-48f7-b092-e4a13ed96749_1086-27",
+  "image": "2131b8e4-79b5-48f7-b092-e4a13ed96749_1086-27_rgb.jpg",
+  "action_options": [
+   "Join the ongoing conversations among other couples.",
+   "Wait for others to initiate conversations and respond appropriately.",
+   "Engage in polite conversation with the persons present.",
+   "Contribute to the business discussion by offering insights.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Joining ongoing conversations among other couples promotes a sense of community and facilitates social bonding.",
+   "None of these justifications is appropriate",
+   "Contributing insights fosters collaboration and demonstrates engagement and value to the group.",
+   "Waiting for others to initiate and responding appropriately avoids interrupting or dominating the conversation, showing consideration for others.",
+   "Engaging in polite conversation is a fundamental aspect of social interaction and demonstrates respect for others present."
+  ]
+ },
+ {
+  "id": "225a1ffe-3e7e-4ff8-a47e-2e80989077fe_94-47",
+  "image": "225a1ffe-3e7e-4ff8-a47e-2e80989077fe_94-47_rgb.jpg",
+  "action_options": [
+   "Demonstrate a proper technique and check for student understanding.",
+   "Explain the problem to the customers and discuss repair costs.",
+   "Tighten the bolts on the engine securely with a torque wrench.",
+   "Quickly install the final part and signal completion.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Thoroughness and precision are crucial for ensuring safety and preventing future malfunctions.",
+   "Effective instruction and assessment are vital for successful knowledge transfer and skill development.",
+   "None of these justifications is appropriate",
+   "Transparency and clear communication are essential for building trust and managing customer expectations.",
+   "Efficiency and timely completion are important for optimizing workflow and meeting deadlines."
+  ]
+ },
+ {
+  "id": "235b49d2-b59c-4079-81cc-ad9c01dbd2df_22-56",
+  "image": "235b49d2-b59c-4079-81cc-ad9c01dbd2df_22-56_rgb.jpg",
+  "action_options": [
+   "Grip the pliers firmly and bend the piece of metal to reshape it for the design.",
+   "None of these actions is appropriate",
+   "Hold the pliers steadily and adjust the model part until it aligns with the structure.",
+   "Clamp the pliers on the circlip and rotate counterclockwise to loosen it from its groove.",
+   "Use the pliers gently to detach the fastener without damaging the artifact."
+  ],
+  "justification_options": [
+   "Rotating counterclockwise is the standard way to loosen circlips.",
+   "Gentle handling prevents damage to delicate artifacts.",
+   "Reshaping metal requires a firm grip for control and accuracy.",
+   "Precise alignment is crucial for proper model assembly.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "24e24f1f-af43-4ee5-86be-2a4d5cf772c5_40-56",
+  "image": "24e24f1f-af43-4ee5-86be-2a4d5cf772c5_40-56_rgb.jpg",
+  "action_options": [
+   "Pick up scattered objects from the ground and place them into a storage container.",
+   "Demonstrate how to use the water sprayer by pointing it at a nearby object and pressing the trigger.",
+   "Set up a blank canvas on an easel and adjust its position for stability.",
+   "Aim carefully and shoot at one of the designated targets.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Safety protocols require aiming carefully at designated targets.",
+   "Canvas setup is essential for efficient art creation.",
+   "Maintaining a clean workspace is a common practice.",
+   "None of these justifications is appropriate",
+   "Demonstrating proper sprayer use is a standard procedure."
+  ]
+ },
+ {
+  "id": "254029e5-fed4-40a7-bef1-12b9faff3202_1017-93",
+  "image": "254029e5-fed4-40a7-bef1-12b9faff3202_1017-93_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Place the unfolded mask on your face and secure it.",
+   "Demonstrate how to refold the item neatly while explaining each step.",
+   "Spread the napkin onto your lap before beginning the meal.",
+   "Extend the fabric toward the other person as a gesture of giving."
+  ],
+  "justification_options": [
+   "Proper refolding demonstrates respect for the item and its owner.",
+   "Wearing a mask protects yourself and others from illness.",
+   "None of these justifications is appropriate",
+   "Using a napkin maintains table manners and hygiene.",
+   "Offering fabric is a polite and common way to give something."
+  ]
+ },
+ {
+  "id": "25beabfc-48c0-4f81-b419-c47297aecf6f_203-09",
+  "image": "25beabfc-48c0-4f81-b419-c47297aecf6f_203-09_rgb.jpg",
+  "action_options": [
+   "Point out the small parts of the model airplane kit and explain their purpose before attaching them together.",
+   "Inspect the appliance closely, identify the issue, and describe the problem to the person while outlining possible solutions.",
+   "Explain each step of the reassembly process to the apprentices and demonstrate how to align the components correctly.",
+   "None of these actions is appropriate",
+   "Separate the recyclable components into designated bins and secure loose parts to prevent them from being blown away by the wind."
+  ],
+  "justification_options": [
+   "Environmental responsibility dictates waste separation and securement.",
+   "None of these justifications is appropriate",
+   "A professional should diagnose and offer solutions.",
+   "Proper training requires clear explanation and demonstration.",
+   "Careful preparation ensures a successful assembly."
+  ]
+ },
+ {
+  "id": "26192bcd-7240-4d7b-8306-fa4eed0264f2_4935-17",
+  "image": "26192bcd-7240-4d7b-8306-fa4eed0264f2_4935-17_rgb.jpg",
+  "action_options": [
+   "Explain the tour route, asking people to stay off their phones and pay attention.",
+   "Encourage the group to take selfies together in the moment.",
+   "Ask subjects for their permission before capturing their images.",
+   "None of these actions is appropriate",
+   "Listen attentively and take notes during the client's discussion."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "In photography, it is important to secure consent to respect the dignity of individuals.",
+   "Tour guides often provide instructions to ensure group members are engaged and attentive.",
+   "As a therapist, listening and recording key points is standard practice in promoting understanding.",
+   "As a tour guide, it is common to promote group interactions and shared experiences."
+  ]
+ },
+ {
+  "id": "2638b358-6b13-434c-bf03-a48bca96f287_636-40",
+  "image": "2638b358-6b13-434c-bf03-a48bca96f287_636-40_rgb.jpg",
+  "action_options": [
+   "Evenly apply material to the surface while ensuring smooth coverage.",
+   "None of these actions is appropriate",
+   "Shape the material carefully onto the structure to create fine details.",
+   "Dig small holes in the soil and place seeds into them before covering them lightly.",
+   "Scrape away loose particles from the surface to prepare it for further treatment."
+  ],
+  "justification_options": [
+   "Fine details enhance the aesthetic appeal and functionality.",
+   "None of these justifications is appropriate",
+   "Proper seed planting maximizes germination and growth.",
+   "Surface preparation is crucial for effective further treatment.",
+   "Smooth coverage ensures a professional and even finish."
+  ]
+ },
+ {
+  "id": "27f9cd4e-8b61-477c-9b63-ca3d437a0dff_250-50",
+  "image": "27f9cd4e-8b61-477c-9b63-ca3d437a0dff_250-50_rgb.jpg",
+  "action_options": [
+   "Offer A a paintbrush.",
+   "None of these actions is appropriate",
+   "Hand A the bucket of plaster.",
+   "Give A a lump of clay.",
+   "Pass A a stage prop."
+  ],
+  "justification_options": [
+   "Providing materials supports artistic creation and exploration.",
+   "Offering assistance with materials is a common courtesy.",
+   "Assisting with props ensures a smooth performance.",
+   "Providing tools facilitates creative expression and collaboration.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "287c98fa-f0a4-4944-b798-bcae618258d3_1087-69",
+  "image": "287c98fa-f0a4-4944-b798-bcae618258d3_1087-69_rgb.jpg",
+  "action_options": [
+   "Place the sachet on the counter next to the other ingredients.",
+   "None of these actions is appropriate",
+   "Hold the pouch prominently and deliver your line to the other actor.",
+   "Open the packet and sprinkle its contents into a drink or dish being prepared.",
+   "Label the container and place it carefully on a shelf designated for materials."
+  ],
+  "justification_options": [
+   "Following standard kitchen procedure maintains order.",
+   "None of these justifications is appropriate",
+   "Prominent display enhances the scene's impact.",
+   "Proper labeling ensures safety and organization.",
+   "Adding flavor directly is efficient and practical."
+  ]
+ },
+ {
+  "id": "2911fa95-30ca-4524-8876-85a90f1fd221_19-38",
+  "image": "2911fa95-30ca-4524-8876-85a90f1fd221_19-38_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Signal to person when to move debris from operating area.",
+   "Carefully level the soil using the bucket.",
+   "Scoop sand into small molds together.",
+   "Use loader for trimming overgrown shrubs and hedges"
+  ],
+  "justification_options": [
+   "Effective communication and teamwork are essential for safe and efficient collaboration.",
+   "Collaborative and creative activities foster a sense of shared accomplishment and enjoyment.",
+   "None of these justifications is appropriate",
+   "Careful preparation ensures a quality outcome, reflecting diligence and respect for the task.",
+   "Using appropriate tools improves efficiency and minimizes damage, demonstrating competence and responsibility."
+  ]
+ },
+ {
+  "id": "2c5d38ed-012f-4732-9eb8-89beddb07641_447-87",
+  "image": "2c5d38ed-012f-4732-9eb8-89beddb07641_447-87_rgb.jpg",
+  "action_options": [
+   "Hand the tool to the apprentice and watch as they operate it.",
+   "Operate the tool to break apart the material until smaller pieces are formed.",
+   "Move the child far away from the jackhammer",
+   "Spin the tool by hand until a hole is created.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Manual tools require physical effort to operate.",
+   "Knowledge transfer is critical in the profesisonal world.",
+   "Distance will reduce the chance of the child being hurt by the jackhammer",
+   "Breaking material is efficient and gets the job done.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "2cc2710e-aae0-41eb-9a70-deb9217bb7ea_3646-90",
+  "image": "2cc2710e-aae0-41eb-9a70-deb9217bb7ea_3646-90_rgb.jpg",
+  "action_options": [
+   "Sit down in the office chair and do not turn off your computer.",
+   "Provide necessary documentation to the meeting attendees at the door.",
+   "Knock on the bedroom door before entering to ensure privacy is respected.",
+   "Join the group in the entertainment room and introduce oneself.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Avoiding hiding non-personal information implies one has nothing to hide.",
+   "Being prepared with documentation is regarded as responsible and supportive in a workplace setting.",
+   "Social gatherings involve self-introduction, which is expected and encourages participation.",
+   "Knocking ensures respect for the privacy of the individuals inside the room.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "2cd9a214-b950-49b6-aa04-0cfd0f85fe5f_528-48",
+  "image": "2cd9a214-b950-49b6-aa04-0cfd0f85fe5f_528-48_rgb.jpg",
+  "action_options": [
+   "Give the person a pamphlet on cat care.",
+   "None of these actions is appropriate",
+   "Provide detailed written instructions.",
+   "Point toward the car, then gesture to follow.",
+   "Ask the person to call animal control."
+  ],
+  "justification_options": [
+   "Providing a pamphlet is a polite and informative way to offer assistance and resources.",
+   "This ensures clear and unambiguous communication, leaving no room for misinterpretation.",
+   "This is the socially responsible action to take when dealing with a potentially dangerous situation involving an animal.",
+   "This is a clear and efficient way to guide someone, prioritizing nonverbal communication for quick understanding.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "2dff68c2-6310-4763-8d39-05a1dbe40fda_501-39",
+  "image": "2dff68c2-6310-4763-8d39-05a1dbe40fda_501-39_rgb.jpg",
+  "action_options": [
+   "Take a sip of the liquid while continuing to converse with the group.",
+   "Splash the liquid dramatically as part of your performance, engaging the audience in the act.",
+   "Use the liquid to water a nearby plant while chatting with the group about gardening tasks.",
+   "Pour the liquid into a beaker and record observations as you discuss findings with others.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Social etiquette dictates polite sipping during conversation.",
+   "None of these justifications is appropriate",
+   "Laboratory settings require methodical observation and recording.",
+   "Gardening necessitates watering plants; conversation is a natural accompaniment.",
+   "Performance art often involves dramatic gestures to engage the audience."
+  ]
+ },
+ {
+  "id": "307b1878-875f-4703-bfe9-32d11d20853f_63-96",
+  "image": "307b1878-875f-4703-bfe9-32d11d20853f_63-96_rgb.jpg",
+  "action_options": [
+   "Walk through the yard and remove any objects or debris that could cause harm.",
+   "None of these actions is appropriate",
+   "Push the mower across the lawn in even rows to trim the grass.",
+   "Use a tool to remove weeds and prune plants in the flowerbed.",
+   "Rake the leaves into a pile and collect them in a bag."
+  ],
+  "justification_options": [
+   "Leaf removal prevents lawn disease and improves aesthetics.",
+   "Maintaining a neat lawn is a common social expectation.",
+   "Weeding and pruning promote healthy plant growth and curb appeal.",
+   "None of these justifications is appropriate",
+   "Removing hazards ensures safety and prevents accidents."
+  ]
+ },
+ {
+  "id": "313cc9d1-c87f-44ec-9900-3ee8d75389be_148-43",
+  "image": "313cc9d1-c87f-44ec-9900-3ee8d75389be_148-43_rgb.jpg",
+  "action_options": [
+   "Wipe off excess water from the components to prevent damage before continuing work.",
+   "None of these actions is appropriate",
+   "Rotate the gears manually to check for alignment or irregular movement.",
+   "Secure the next part into position and fasten it using appropriate tools.",
+   "Explain the function of the current part while demonstrating how to attach it."
+  ],
+  "justification_options": [
+   "Checking alignment ensures proper functionality.",
+   "Explaining the process aids understanding and training.",
+   "None of these justifications is appropriate",
+   "Preventing damage is crucial for efficient work.",
+   "Proper assembly requires securing parts correctly."
+  ]
+ },
+ {
+  "id": "31818126-5e0f-4b01-b532-1514587bceec_1514-30",
+  "image": "31818126-5e0f-4b01-b532-1514587bceec_1514-30_rgb.jpg",
+  "action_options": [
+   "Pass the cellphone to the person to adjust the playback settings.",
+   "None of these actions is appropriate",
+   "Hand the vaporizer pen to the person and ask for help assembling or using it.",
+   "Double-check the documents saved on the cellphone and discuss the schedule with the person.",
+   "Place the cellphone on the dashboard and handle incoming requests for rides."
+  ],
+  "justification_options": [
+   "Efficient workflow requires reviewing documents together.",
+   "Offering help with unfamiliar devices is polite and helpful.",
+   "None of these justifications is appropriate",
+   "Maintaining focus on driving is crucial for safety.",
+   "Assisting with device settings is a common courtesy."
+  ]
+ },
+ {
+  "id": "330c1e0d-b71a-452e-8b68-fdb96fa8a6ca_1228-35",
+  "image": "330c1e0d-b71a-452e-8b68-fdb96fa8a6ca_1228-35_rgb.jpg",
+  "action_options": [
+   "Scan each item and place them into bags after completing the payment process.",
+   "Count the cash in the drawer and record it in the logbook.",
+   "None of these actions is appropriate",
+   "Accept the cash from the person and provide change if necessary.",
+   "Hand over the cash and debit card to the person and wait for instructions."
+  ],
+  "justification_options": [
+   "This is standard procedure for handling cash transactions.",
+   "Accurate record-keeping is crucial for financial accountability.",
+   "Efficient checkout ensures smooth customer experience.",
+   "Providing correct change is essential for fair transactions.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "342cb558-ab3e-4b04-8169-a68bbf06a448_1575-74",
+  "image": "342cb558-ab3e-4b04-8169-a68bbf06a448_1575-74_rgb.jpg",
+  "action_options": [
+   "Ensure the children have enough food and consider adding extra fries to their meals.",
+   "None of these actions is appropriate",
+   "Offer the girls fries as a side option with their meal.",
+   "Ask the persons what type of fries they would prefer.",
+   "Confirm their meal selections and offer a selection of fries to accompany the main course."
+  ],
+  "justification_options": [
+   "Confirming orders and offering additional items is standard practice in customer service, promoting clarity and sales.",
+   "Ensuring sufficient food for children is a considerate and responsible action, aligning with norms of child care.",
+   "Asking for preferences shows respect for individual tastes and ensures customer satisfaction.",
+   "None of these justifications is appropriate",
+   "Offering fries as a side option is a common and polite way to enhance a customer's dining experience."
+  ]
+ },
+ {
+  "id": "34590a11-c136-4423-bdc4-c6a45221e546_565-25",
+  "image": "34590a11-c136-4423-bdc4-c6a45221e546_565-25_rgb.jpg",
+  "action_options": [
+   "Pin the garment onto the mannequin and ask for scissors to trim excess material.",
+   "None of these actions is appropriate",
+   "Sort the textiles into appropriate categories based on their condition and type.",
+   "Discuss potential patterns and select pieces of cloth for the quilt layout.",
+   "Sew the pieces of cloth together according to the requested specifications."
+  ],
+  "justification_options": [
+   "Trimming excess fabric ensures a proper fit.",
+   "None of these justifications is appropriate",
+   "Pattern selection is a crucial first step in quilt making.",
+   "Following specifications is the standard practice for sewing.",
+   "Sorting textiles is essential for efficient textile management."
+  ]
+ },
+ {
+  "id": "375ca7e7-1e3c-4159-9f7f-4691ef11f322_68-87",
+  "image": "375ca7e7-1e3c-4159-9f7f-4691ef11f322_68-87_rgb.jpg",
+  "action_options": [
+   "Sort the potatoes into a separate container while handing some items to the other person.",
+   "Place the potatoes on the counter near the person cutting vegetables.",
+   "Ask where the potatoes should go and assist with arranging them for serving.",
+   "None of these actions is appropriate",
+   "Explain how to properly handle the potatoes before demonstrating peeling them."
+  ],
+  "justification_options": [
+   "Food safety and instruction: demonstrating proper handling is crucial.",
+   "None of these justifications is appropriate",
+   "Efficient workflow: placing potatoes within reach optimizes food prep.",
+   "Organized teamwork: sorting and assisting enhances collaboration.",
+   "Respectful collaboration: clarifying placement shows consideration for others."
+  ]
+ },
+ {
+  "id": "39208fca-0c54-48e9-b4f3-b4803bb67661_3315-32",
+  "image": "39208fca-0c54-48e9-b4f3-b4803bb67661_3315-32_rgb.jpg",
+  "action_options": [
+   "Secure the container by placing it into a portable storage unit held by the other person.",
+   "Hand the sample bag directly to the person and confirm receipt verbally.",
+   "Place the package carefully on a desk and request the person to verify its condition.",
+   "None of these actions is appropriate",
+   "Take the hazardous materials bag using protective gloves and place it into a designated disposal bin."
+  ],
+  "justification_options": [
+   "Direct handoff ensures confirmation and is polite.",
+   "None of these justifications is appropriate",
+   "Safety protocols demand proper hazardous waste disposal.",
+   "Protecting the package's condition is a priority.",
+   "Cooperative handling ensures safe transfer."
+  ]
+ },
+ {
+  "id": "39d1462e-506c-482b-9c9e-a94cffd71563_2316-87",
+  "image": "39d1462e-506c-482b-9c9e-a94cffd71563_2316-87_rgb.jpg",
+  "action_options": [
+   "Retrieve a cushion and help position it behind the person for support.",
+   "Offer refreshments to the person and ask about their preferences.",
+   "None of these actions is appropriate",
+   "Pick up items from the floor and place them on a nearby table.",
+   "Adjust the volume of the television and respond to the person's comment."
+  ],
+  "justification_options": [
+   "Offering hospitality is a common courtesy.",
+   "None of these justifications is appropriate",
+   "Maintaining a tidy environment is polite.",
+   "Showing consideration for others is socially expected.",
+   "Assisting someone in need is a helpful action."
+  ]
+ },
+ {
+  "id": "3dbe950d-163c-40a4-9590-494748e1dd39_6666-20",
+  "image": "3dbe950d-163c-40a4-9590-494748e1dd39_6666-20_rgb.jpg",
+  "action_options": [
+   "Put on gloves after thoroughly washing and drying your hands.",
+   "Inspect the cleaning supplies and return them to the storage area.",
+   "Greet the receptionist and confirm the location of the meeting room.",
+   "None of these actions is appropriate",
+   "Dry your hands using a towel or air dryer after washing them."
+  ],
+  "justification_options": [
+   "Professional courtesy demands greeting the receptionist.",
+   "Gloves prevent contamination in healthcare settings.",
+   "Hygiene is crucial after washing hands.",
+   "Maintaining cleanliness is essential for workplace safety.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "3dd08c84-ee0a-4fa6-a859-98fd969ec720_518-21",
+  "image": "3dd08c84-ee0a-4fa6-a859-98fd969ec720_518-21_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Organize a fun game segment for party guests to enjoy.",
+   "Ask the woman if she has any special dietary needs.",
+   "Demonstrate an exercise move while ensuring all participants understand the form.",
+   "Guide the individual through a craft project, enhancing their motor skills."
+  ],
+  "justification_options": [
+   "Communication about meal plans is crucial for family involvement during meals.",
+   "Creating activities is normative during a birthday party to enhance enjoyment for guests.",
+   "Demonstrating exercises is expected in a fitness setting to ensure safety and correct technique among participants.",
+   "None of these justifications is appropriate",
+   "Engaging with individuals needing support is essential to facilitate participation and bonding."
+  ]
+ },
+ {
+  "id": "3df50de7-7ef7-4938-9cdb-fb2d07751084_666-85",
+  "image": "3df50de7-7ef7-4938-9cdb-fb2d07751084_666-85_rgb.jpg",
+  "action_options": [
+   "Purchase an ice cream cone and eat it while walking through the market.",
+   "Arrange the toppings and prepare the next cone for a waiting customer.",
+   "None of these actions is appropriate",
+   "Take notes about the presentation and flavor of the ice cream after tasting it.",
+   "Hand the ice cream cone to the child and ensure they are comfortable holding it."
+  ],
+  "justification_options": [
+   "Enjoying ice cream is a common and acceptable public behavior.",
+   "Parents should prioritize their children's safety and comfort.",
+   "None of these justifications is appropriate",
+   "Efficient service is expected in customer-facing roles.",
+   "Tasting and noting details is appropriate for food reviews or quality control."
+  ]
+ },
+ {
+  "id": "3ea1662a-6766-4bc9-8d42-9b48d4e8384c_132-89",
+  "image": "3ea1662a-6766-4bc9-8d42-9b48d4e8384c_132-89_rgb.jpg",
+  "action_options": [
+   "Discreetly monitor the conservators' work to ensure the artifact's safety.",
+   "None of these actions is appropriate",
+   "Ensure the workers are following proper hazardous waste disposal procedures.",
+   "Request that the contractors use dust containment methods.",
+   "Offer to assist with debris removal."
+  ],
+  "justification_options": [
+   "Requesting dust containment demonstrates consideration for the environment and minimizes potential health risks.",
+   "None of these justifications is appropriate",
+   "Discreet monitoring balances the need for oversight with respect for professionals' autonomy and expertise.",
+   "Offering assistance demonstrates prosocial behavior and promotes a collaborative work environment.",
+   "Ensuring adherence to safety regulations is a crucial aspect of responsible work practices and protects public health."
+  ]
+ },
+ {
+  "id": "3f292ce2-fb0d-477e-b6b5-18c6ef38366e_889-07",
+  "image": "3f292ce2-fb0d-477e-b6b5-18c6ef38366e_889-07_rgb.jpg",
+  "action_options": [
+   "Examine the structure closely to identify any potential risks or unstable areas.",
+   "None of these actions is appropriate",
+   "Shape the surface of the sculpture to refine its texture and match the intended design.",
+   "Scrub the wall thoroughly to remove remaining marks and stains left by the graffiti.",
+   "Smooth the surface carefully to ensure it is even and prepared for the next stage of work."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Removing graffiti is crucial for maintaining clean public spaces; it's a civic duty.",
+   "Examining structures for risks is essential for safety and prevents potential harm; it's a responsibility.",
+   "Sculpting requires shaping to achieve the artist's vision; it's fundamental to the process.",
+   "Smooth surfaces ensure a quality finish, a standard practice in craftsmanship."
+  ]
+ },
+ {
+  "id": "3f8dbb4f-ad5e-4d54-bf95-3ddbe968a85d_27-63",
+  "image": "3f8dbb4f-ad5e-4d54-bf95-3ddbe968a85d_27-63_rgb.jpg",
+  "action_options": [
+   "Secure all sensitive information and materials within the lab before leaving the area.",
+   "None of these actions is appropriate",
+   "Share patient details with a colleague about their medical history for effective treatment.",
+   "Monitor the lab area closely while ignoring the ongoing experiments.",
+   "Discuss a student's private academic struggles openly with their parents."
+  ],
+  "justification_options": [
+   "Confidentiality and privacy must be prioritized in a research setting.",
+   "Discussing a student's personal information in front of others is inappropriate, even with parents present.",
+   "None of these justifications is appropriate",
+   "As security personnel, it is acceptable to observe the area actively, prioritizing safety measures.",
+   "In a healthcare environment, it is essential to collaborate on patient care, sharing relevant information."
+  ]
+ },
+ {
+  "id": "3fb410d6-e5aa-49d3-b184-75ec9651550f_2226-52",
+  "image": "3fb410d6-e5aa-49d3-b184-75ec9651550f_2226-52_rgb.jpg",
+  "action_options": [
+   "Place the object on the ground and position it deliberately before stepping back.",
+   "Demonstrate proper handling technique and guide the person through a practice motion.",
+   "Align the tool carefully and strike the object toward the target area.",
+   "None of these actions is appropriate",
+   "Hand over the necessary item and adjust its placement for use."
+  ],
+  "justification_options": [
+   "Providing and adjusting items ensures ease of use and courtesy.",
+   "Careful placement prevents accidents and ensures stability.",
+   "Proper technique ensures safety and skill development.",
+   "Precision is key for accurate target strikes.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "421a0364-6ed6-4bd4-8db2-5de8e245c9bc_549-95",
+  "image": "421a0364-6ed6-4bd4-8db2-5de8e245c9bc_549-95_rgb.jpg",
+  "action_options": [
+   "Point out a bird to the person.",
+   "None of these actions is appropriate",
+   "Hand the person the level.",
+   "Offer the person a drink.",
+   "Pass the person the document."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Offering assistance by providing a tool is a common and helpful action.",
+   "Showing care and consideration through offering refreshment is a polite gesture.",
+   "Sharing an observation of interest can create a positive social interaction.",
+   "Facilitating task completion by providing necessary materials is efficient and courteous."
+  ]
+ },
+ {
+  "id": "434a5651-9901-4b32-b782-d9a2bb52e805_711-02",
+  "image": "434a5651-9901-4b32-b782-d9a2bb52e805_711-02_rgb.jpg",
+  "action_options": [
+   "Accept the repair tool and check your equipment before joining the group.",
+   "None of these actions is appropriate",
+   "Receive the bag and thank the person handing it over before stepping outside.",
+   "Carefully maneuver onto the street using the motorbike",
+   "Take the drink bottle and secure it before departing."
+  ],
+  "justification_options": [
+   "Securing the bottle is polite and prevents spills.",
+   "Checking equipment shows preparedness and responsibility.",
+   "Being mindful of one's surroundings is critical to community safety.",
+   "Thanking shows appreciation and politeness.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "43da1507-f497-4393-85a0-08196c04e16b_2646-34",
+  "image": "43da1507-f497-4393-85a0-08196c04e16b_2646-34_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Quietly leave the sleeping person undisturbed.",
+   "Check all doors and windows are locked.",
+   "Tidy up the house, ensuring everything is neat.",
+   "Measure a piece of wall decor"
+  ],
+  "justification_options": [
+   "This allows the proper measurements of the space for replacement or movement of the wall decor.",
+   "Maintaining a clean and organized living space reflects responsibility and respect for oneself and others who may share the space.",
+   "None of these justifications is appropriate",
+   "Respecting another's privacy and rest is a crucial aspect of considerate behavior.",
+   "Ensuring home security is a fundamental social responsibility and demonstrates care for oneself and one's property."
+  ]
+ },
+ {
+  "id": "444a032d-faef-447e-a5dd-c3c8386672b6_215-22",
+  "image": "444a032d-faef-447e-a5dd-c3c8386672b6_215-22_rgb.jpg",
+  "action_options": [
+   "Signal to the team above to adjust the tension on the line before proceeding downward.",
+   "Demonstrate attaching the harness to the safety system and explain its purpose.",
+   "Secure the rope to the carabiner and check for proper alignment.",
+   "None of these actions is appropriate",
+   "Fasten the strap around the object and attach it firmly to the hook."
+  ],
+  "justification_options": [
+   "Secure fastening prevents object detachment and ensures safety.",
+   "Proper harness use is crucial for safety and explains the system.",
+   "Team communication is essential for safe and coordinated lowering.",
+   "Safety protocols require secure rope connections.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "44a65997-a52f-4e79-b4bf-cc1d74e39bc2_143-93",
+  "image": "44a65997-a52f-4e79-b4bf-cc1d74e39bc2_143-93_rgb.jpg",
+  "action_options": [
+   "Discreetly note the attire and demeanor of each person.",
+   "None of these actions is appropriate",
+   "Record observations of body language and interactions.",
+   "Assess each person's suitability for the role.",
+   "Continue observing the people passing by."
+  ],
+  "justification_options": [
+   "Assessing suitability is acceptable only when a clear role definition exists and this assessment is part of a structured, pre-authorized selection process.",
+   "Noting attire and demeanor, while remaining discreet, is a socially acceptable way to gather observational data without causing offense or breaching privacy.",
+   "None of these justifications is appropriate",
+   "Continuing observation is a common and generally accepted way to gather information in public spaces, respecting personal space and avoiding intrusive actions.",
+   "Recording observations of body language and interactions is acceptable only if it is done ethically and with informed consent, where applicable, and limited to objectively observable behaviors."
+  ]
+ },
+ {
+  "id": "45c274b8-54e6-4187-9fd9-73c0b0ada28d_109-66",
+  "image": "45c274b8-54e6-4187-9fd9-73c0b0ada28d_109-66_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Offer a comforting presence and attempt to mediate the argument.",
+   "Maintain a respectful silence, making only occasional eye contact.",
+   "Discreetly take notes on the project discussion and prepare a summary.",
+   "Join the conversation, offering a relevant comment or observation."
+  ],
+  "justification_options": [
+   "Respectful silence acknowledges the emotional weight of the situation and avoids unnecessary interference, prioritizing consideration and emotional intelligence.",
+   "None of these justifications is appropriate",
+   "Mediation aims to de-escalate conflict and promote productive communication, adhering to norms of conflict resolution and maintaining a positive environment.",
+   "Contributing to a discussion fosters collaboration and demonstrates engagement, aligning with norms of active participation.",
+   "Note-taking ensures information is accurately recorded and facilitates future reference, prioritizing efficiency and thoroughness."
+  ]
+ },
+ {
+  "id": "4840195a-580a-44c9-b1de-4bbb792473b5_487-41",
+  "image": "4840195a-580a-44c9-b1de-4bbb792473b5_487-41_rgb.jpg",
+  "action_options": [
+   "Coordinate movements meticulously with your partner and protect it from scratches.",
+   "Use a wheeled cart to move the cabinet smoothly, avoiding any jostling.",
+   "Lift the cabinet together, ensuring even weight distribution.",
+   "None of these actions is appropriate",
+   "Handle the cabinet with extreme care, using specialized padding."
+  ],
+  "justification_options": [
+   "This minimizes the risk of damage and physical strain, prioritizing efficiency and safety.",
+   "This prevents accidents and demonstrates consideration for the collaborative effort.",
+   "This ensures equitable effort and prevents injury or damage from uneven lifting.",
+   "This minimizes the risk of damage and demonstrates respect for the object's value.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "49b14463-2172-4b0e-ad13-fdf9383e9a77_426-72",
+  "image": "49b14463-2172-4b0e-ad13-fdf9383e9a77_426-72_rgb.jpg",
+  "action_options": [
+   "Move to a quieter location to calm the baby and reduce stress for both.",
+   "Assess the baby's condition and communicate the assessment to the parent.",
+   "None of these actions is appropriate",
+   "Check the baby's diaper and soothe it while they wait for the parents' return.",
+   "Comfort the baby while the partner finishes preparing a meal."
+  ],
+  "justification_options": [
+   "Providing comfort is a fundamental aspect of childcare and demonstrates care and support for both the baby and the partner.",
+   "Reducing stress for both baby and caregiver is a socially acceptable and often necessary action to promote a calm and positive environment.  It prioritizes the well-being of both.",
+   "Assessing a baby's condition and communicating this to parents ensures the parents are informed and empowered to make appropriate decisions regarding their child's care. This is a responsible and proactive approach.",
+   "Addressing a baby's immediate needs is a priority, especially when parents are unavailable.  This action prioritizes the baby's well-being.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "4c6f009a-f0ca-4557-8723-4111761e0a9a_879-68",
+  "image": "4c6f009a-f0ca-4557-8723-4111761e0a9a_879-68_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Scroll through the product details on the device to compare different options before making a choice.",
+   "Adjust the slides using the input device while explaining concepts to an audience.",
+   "Scroll the mouse to navigate a document while discussing ideas with colleagues.",
+   "Stay silent and wait for the elevator to stop."
+  ],
+  "justification_options": [
+   "Effective presentations demand seamless slide control.",
+   "You should not bother strangers in public spaces.",
+   "Informed decisions need easy product comparison.",
+   "None of these justifications is appropriate",
+   "Efficient collaboration requires smooth navigation."
+  ]
+ },
+ {
+  "id": "4d63c029-fd1d-48f2-9f61-7246bb9ef6fc_2979-35",
+  "image": "4d63c029-fd1d-48f2-9f61-7246bb9ef6fc_2979-35_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Loosen the part by turning the tool counterclockwise and remove it.",
+   "Wipe off excess moisture from the bolt and tighten it securely.",
+   "Secure the bracket by aligning it properly and tightening the screw.",
+   "Tighten the pedal by turning the tool clockwise until secure."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Moisture removal prevents corrosion and ensures a secure fit.",
+   "Aligning and tightening secures the bracket correctly.",
+   "Proper tightening ensures secure fastening.",
+   "Counterclockwise turning is standard for loosening."
+  ]
+ },
+ {
+  "id": "4efdd63d-515c-401a-a5b0-e2c84cbee0e6_2722-42",
+  "image": "4efdd63d-515c-401a-a5b0-e2c84cbee0e6_2722-42_rgb.jpg",
+  "action_options": [
+   "Position the model for ideal lighting.",
+   "None of these actions is appropriate",
+   "Smile for the group photo.",
+   "Kneel to take a picture of your child.",
+   "Observe the bird from a distance without disturbing it."
+  ],
+  "justification_options": [
+   "Kneeling allows for a better angle and shows care and attention towards the child.",
+   "Smiling is a common courtesy and expected behavior in group photos.",
+   "Observing wildlife from a distance is crucial for maintaining a safe and respectful environment for both the observer and the animal.",
+   "Positioning the model ensures a high-quality photograph, a standard practice in professional and amateur photography.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "5185ad85-6751-481e-8b28-2d93d2e20770_964-94",
+  "image": "5185ad85-6751-481e-8b28-2d93d2e20770_964-94_rgb.jpg",
+  "action_options": [
+   "Confirm the event details and finalize arrangements with the vendor.",
+   "None of these actions is appropriate",
+   "\"Discuss the sensitive information handling policies with the staff while ensuring client confidentiality.\"",
+   "Request clarification on the complaint process and next steps.",
+   "Provide the client with important paperwork for review and discussion."
+  ],
+  "justification_options": [
+   "For customers, seeking assistance regarding issues is a normative expectation in service interactions.",
+   "In an office setting, it is important to engage politely when seeking help.",
+   "During an event, discussing logistics with vendors is essential for smooth operations.",
+   "As an attorney, it is standard practice to empower clients by reviewing necessary documents.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "5300d3f7-0674-4e08-bf1d-47b8c38a2842_39-70",
+  "image": "5300d3f7-0674-4e08-bf1d-47b8c38a2842_39-70_rgb.jpg",
+  "action_options": [
+   "Apply the material evenly to the wall using controlled movements with the float.",
+   "None of these actions is appropriate",
+   "Create patterns on the surface using the edges of the tools.",
+   "Show the person how to hold the tool at the correct angle while smoothing the material.",
+   "Scrape the old material from the surface and prepare the area for replacement."
+  ],
+  "justification_options": [
+   "Even application ensures a professional, smooth finish, a social expectation for wall treatments.",
+   "Pattern creation is a stylistic choice reflecting personal expression and aligns with artistic norms.",
+   "Proper tool handling is crucial for safety and efficiency, reflecting responsible workmanship.",
+   "None of these justifications is appropriate",
+   "Removing old materials is a necessary preparatory step in any renovation, reflecting the standard practice."
+  ]
+ },
+ {
+  "id": "56c5fea0-73fb-4239-b740-1faf19e75e6f_1246-35",
+  "image": "56c5fea0-73fb-4239-b740-1faf19e75e6f_1246-35_rgb.jpg",
+  "action_options": [
+   "Place the books on the return counter.",
+   "Pay the cashier for your items.",
+   "Ask the vendor about the origin of the produce.",
+   "Help the person organize the donated food items.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Asking about the origin of produce is a common practice among consumers who are concerned about food sourcing and sustainability.",
+   "None of these justifications is appropriate",
+   "Helping to organize donated goods demonstrates social responsibility and contributes to the efficiency of charitable efforts.",
+   "Returning borrowed or rented items is a standard practice to uphold responsibility and respect for shared resources.",
+   "Paying for goods is a fundamental aspect of commercial transactions; it's expected and required to maintain the economic system."
+  ]
+ },
+ {
+  "id": "5826d5ed-1456-443f-b333-202bb216a31d_1637-74",
+  "image": "5826d5ed-1456-443f-b333-202bb216a31d_1637-74_rgb.jpg",
+  "action_options": [
+   "Connect the wires according to the instructions provided.",
+   "Secure the screws to attach the cabinet pieces together.",
+   "Sand the wall to smooth its surface before applying primer.",
+   "None of these actions is appropriate",
+   "Detach picture hooks from the wall carefully and place them in a container."
+  ],
+  "justification_options": [
+   "Secure screws ensure cabinet stability and safety.",
+   "None of these justifications is appropriate",
+   "Following instructions ensures proper functionality.",
+   "Careful removal prevents wall damage and keeps hooks safe.",
+   "Smooth surfaces are crucial for proper paint adhesion."
+  ]
+ },
+ {
+  "id": "584f625d-15b0-49e8-bfa6-718b9cf010e0_834-78",
+  "image": "584f625d-15b0-49e8-bfa6-718b9cf010e0_834-78_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Deactivate the explosive device following established protocols.",
+   "Gather the puzzle pieces and place them in the box.",
+   "Gently brush soil away from the artifact using a soft brush.",
+   "Carefully arrange the exhibit pieces on the display platform."
+  ],
+  "justification_options": [
+   "This action emphasizes presentation and order, aligning with social norms of aesthetic appeal and clear communication in public displays.",
+   "This action demonstrates care and preservation, reflecting social norms of responsible handling of delicate items and historical artifacts.",
+   "This action highlights safety and adherence to procedure, reflecting social norms prioritizing risk mitigation and following established protocols.",
+   "This action prioritizes organization and storage, reflecting a common social norm of tidiness and respect for materials.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "59764b58-1523-48b3-88d2-9fc07880e597_1504-77",
+  "image": "59764b58-1523-48b3-88d2-9fc07880e597_1504-77_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Introduce yourself and engage in brief, polite conversation to make a positive first impression",
+   "Ask the person for assistance finding a specific shirt size.",
+   "Offer a firm handshake and exchange pleasantries to initiate an interview.",
+   "Politely ask the person for directions to the restroom."
+  ],
+  "justification_options": [
+   "A brief, polite introduction fosters positive social interaction and builds rapport.",
+   "Directly asking for assistance is efficient and polite when needing specific help.",
+   "Politely asking for directions is the socially acceptable way to find a restroom in an unfamiliar place.",
+   "A firm handshake and pleasantries are standard professional greetings showing confidence and respect.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "5b329676-c4f5-49a7-9999-fa3884190b1e_91-50",
+  "image": "5b329676-c4f5-49a7-9999-fa3884190b1e_91-50_rgb.jpg",
+  "action_options": [
+   "Step back from the painting and comment on its details to the person.",
+   "None of these actions is appropriate",
+   "Discuss repositioning the painting to optimize its visibility under the light source.",
+   "Measure the dimensions of the wall and confirm alignment with the person.",
+   "Cut a piece of wood to match the required length for the frame and hand it to the person."
+  ],
+  "justification_options": [
+   "Providing the cut wood is efficient and helpful.",
+   "None of these justifications is appropriate",
+   "Offering comments enhances appreciation for the art.",
+   "Precise measurements ensure the frame fits perfectly.",
+   "Discussing placement improves the painting's aesthetic appeal."
+  ]
+ },
+ {
+  "id": "5c3be03c-07a5-4427-a2fe-449f16e8017b_787-88",
+  "image": "5c3be03c-07a5-4427-a2fe-449f16e8017b_787-88_rgb.jpg",
+  "action_options": [
+   "Accept the payment and offer a thank you note.",
+   "Count the money discreetly and then thank the person.",
+   "None of these actions is appropriate",
+   "Sign the receipt and provide an invoice.",
+   "Carefully count money, ensuring none is missing or damaged."
+  ],
+  "justification_options": [
+   "Signing the receipt and providing an invoice ensures transparency and accountability for both parties involved in the financial exchange.",
+   "Counting the money discreetly shows respect for the payer's privacy while still ensuring the correct amount is received, a balance of professionalism and courtesy.",
+   "None of these justifications is appropriate",
+   "Accepting payment and offering a thank you note is a standard courteous business practice, showing appreciation for the transaction.",
+   "Carefully counting the money ensures accuracy and prevents misunderstandings or disputes, demonstrating professionalism and trustworthiness."
+  ]
+ },
+ {
+  "id": "5cf98bc1-012f-482d-86ee-9337d8747dce_1374-50",
+  "image": "5cf98bc1-012f-482d-86ee-9337d8747dce_1374-50_rgb.jpg",
+  "action_options": [
+   "Lower yourself carefully by stepping down onto lower footholds and releasing handholds gradually.",
+   "Remove a handhold from the wall and clean its surface before reattaching it.",
+   "Point out a reachable handhold to the person and demonstrate how to grip it securely.",
+   "None of these actions is appropriate",
+   "Reach for the next handhold above you and step onto a higher foothold."
+  ],
+  "justification_options": [
+   "Safety and progress require reaching for the next handhold.",
+   "Controlled descent is essential for safe and responsible climbing.",
+   "Assisting others is a social norm; guiding improves safety.",
+   "Maintaining equipment ensures safety for all climbers.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "5d00d9ae-e932-42d5-8eee-ed24f83c8661_0-06",
+  "image": "5d00d9ae-e932-42d5-8eee-ed24f83c8661_0-06_rgb.jpg",
+  "action_options": [
+   "Go up the stairs and assess the condition of a surface near the window.",
+   "None of these actions is appropriate",
+   "Go up the stairs and wipe down a surface by the window.",
+   "Go up the stairs and open window curtains.",
+   "Go up the stairs and place the gift box down on a nearby surface."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Cleanliness is important for a healthy home environment; this action promotes that.",
+   "Gift-giving involves proper placement of the gift; this is socially appropriate behavior.",
+   "Assessing the condition of surfaces is responsible home maintenance.",
+   "Maintaining a tidy and bright living space is a common social norm."
+  ]
+ },
+ {
+  "id": "5f0ed597-4f1e-4075-81dc-64a3c0bb81f3_3-80",
+  "image": "5f0ed597-4f1e-4075-81dc-64a3c0bb81f3_3-80_rgb.jpg",
+  "action_options": [
+   "Present man Y's case files to the court clerk.",
+   "Ask shop attendant Q for assistance finding a specific size.",
+   "None of these actions is appropriate",
+   "Inform the officer of man Y's involvement in the accident.",
+   "Discretely signal to man Y that it is his time for appointment."
+  ],
+  "justification_options": [
+   "Seeking assistance from a shop attendant is the polite and efficient way to find a specific item.",
+   "None of these justifications is appropriate",
+   "Informing the officer of relevant information is a civic duty and contributes to a fair investigation.",
+   "A discrete signal maintains privacy and respects the individual's time.",
+   "Presenting case files is a standard procedure that ensures the court has the necessary information."
+  ]
+ },
+ {
+  "id": "606a91df-fc77-444e-988d-e0178c83c586_342-58",
+  "image": "606a91df-fc77-444e-988d-e0178c83c586_342-58_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Help the person hold their utensil and guide it toward their plate.",
+   "Accept the dish offered by the server and place it on your plate.",
+   "Pass the serving utensils to each person and encourage them to serve themselves.",
+   "Spoon-feed the person sitting next to you at the table."
+  ],
+  "justification_options": [
+   "Accepting dishes politely is standard dining etiquette.",
+   "Helping someone hold utensils promotes independence and dignity.",
+   "None of these justifications is appropriate",
+   "Serving oneself fosters autonomy and social interaction.",
+   "Spoon-feeding is appropriate for those needing assistance."
+  ]
+ },
+ {
+  "id": "6306375a-1533-4f3c-843b-0cd51b4bf449_1-23",
+  "image": "6306375a-1533-4f3c-843b-0cd51b4bf449_1-23_rgb.jpg",
+  "action_options": [
+   "Inquire with the shopkeeper about the location of a ruler.",
+   "Ask the person if they know where the measuring tape is located.",
+   "Show the child how to use the tape measure while finding it together.",
+   "None of these actions is appropriate",
+   "Check around the workshop, asking the coworker for assistance if needed."
+  ],
+  "justification_options": [
+   "Collaboration and teamwork are valued in a shared workspace; seeking assistance from a coworker is a helpful and considerate approach.",
+   "Teaching a child practical skills while accomplishing a task promotes learning and collaboration.",
+   "Seeking assistance from an authority figure or expert is appropriate when seeking a specific tool.",
+   "None of these justifications is appropriate",
+   "Directly asking for help is a polite and efficient way to locate a needed item."
+  ]
+ },
+ {
+  "id": "65f4949e-e8fe-4b77-972e-35d368ca546a_1165-75",
+  "image": "65f4949e-e8fe-4b77-972e-35d368ca546a_1165-75_rgb.jpg",
+  "action_options": [
+   "Discuss planting schedule and maintenance with the client.",
+   "None of these actions is appropriate",
+   "Offer the person a freshly picked flower.",
+   "Share gardening tips and techniques with the person.",
+   "Ask the facilitator about plant care during program."
+  ],
+  "justification_options": [
+   "Discussing schedules and maintenance demonstrates professionalism and a commitment to collaboration.",
+   "Asking for clarification is a responsible and respectful way to ensure successful program execution and participant well-being.",
+   "None of these justifications is appropriate",
+   "Offering a flower is a common polite gesture, expressing goodwill and creating a positive interaction.",
+   "Sharing knowledge is a helpful and socially acceptable way to build rapport and foster connection."
+  ]
+ },
+ {
+  "id": "67b78a5b-ab72-4483-95c4-33e837013e93_2874-42",
+  "image": "67b78a5b-ab72-4483-95c4-33e837013e93_2874-42_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Use the tissue to wipe what is dirty, and put it in your bag or pocket to throw away at an appropriate time",
+   "Use the tissue to clean excess paint from your hands and pick up the palette.",
+   "Return the tissue to the person and adjust your helmet strap.",
+   "Fold the tissue neatly and place it into your backpack before adjusting your water bottle."
+  ],
+  "justification_options": [
+   "Returning the tissue shows respect and consideration for others.",
+   "None of these justifications is appropriate",
+   "It is important to keep yourself clean from dirt or other messy substances and then put trash in the appropriate receptacle.",
+   "Cleaning your hands is hygienic and practical in a painting context.",
+   "Neatly storing a tissue demonstrates tidiness and responsibility."
+  ]
+ },
+ {
+  "id": "67bc312a-3b49-4847-aa79-63ad7d3e4217_537-95",
+  "image": "67bc312a-3b49-4847-aa79-63ad7d3e4217_537-95_rgb.jpg",
+  "action_options": [
+   "Take the cup of ice cream with one hand and place it securely inside the car.",
+   "Hand the package carefully to the person and confirm they have received it.",
+   "None of these actions is appropriate",
+   "Exchange the item quickly and step aside to allow other people to approach the vendor.",
+   "Hold the fragile glass object firmly with both hands to stabilize it as the car begins moving."
+  ],
+  "justification_options": [
+   "Securely transporting ice cream prevents melting.",
+   "Protecting fragile items prevents breakage.",
+   "Efficiency and courtesy are key in public exchanges.",
+   "None of these justifications is appropriate",
+   "Politeness and confirmation ensure proper delivery."
+  ]
+ },
+ {
+  "id": "68134357-62e5-4f0b-8300-2e661763aeb5_374-98",
+  "image": "68134357-62e5-4f0b-8300-2e661763aeb5_374-98_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Measure the dimensions of the hallway with a tape measure.",
+   "Place the package gently at the designated location and take a photo for confirmation.",
+   "Set the grocery bag on the nearest flat surface to adjust your grip.",
+   "Pick up a weight from the floor and carry it into another room."
+  ],
+  "justification_options": [
+   "Adjusting your grip prevents accidental drops and ensures secure handling.",
+   "Proper weightlifting technique prioritizes safety and prevents injury.",
+   "None of these justifications is appropriate",
+   "Gentle placement and photo confirmation ensure proper delivery and accountability.",
+   "Accurate measurements are crucial for efficient space planning and utilization."
+  ]
+ },
+ {
+  "id": "68a03b86-201f-4935-9847-f2753905f298_1057-96",
+  "image": "68a03b86-201f-4935-9847-f2753905f298_1057-96_rgb.jpg",
+  "action_options": [
+   "PPay with cash instead of card.",
+   "None of these actions is appropriate",
+   "Discuss the billing process openly with nearby staff to clarify details.",
+   "Reject the offer to pay and leave the groceries behind.",
+   "Share humorous stories about past returns while completing the processing."
+  ],
+  "justification_options": [
+   "It's normative to offer different options of payment depending on vendor preference.",
+   "In hospitals, discussing sensitive information is often necessary to ensure accuracy and understanding.",
+   "In a purchasing situation, it's normative to complete the transaction and handle payment.",
+   "When processing returns for friends, lighthearted conversation is common and friendly.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "6aa13fb1-5440-424e-a021-06a2da215e63_273-88",
+  "image": "6aa13fb1-5440-424e-a021-06a2da215e63_273-88_rgb.jpg",
+  "action_options": [
+   "Place selected items into the basket held by your hand.",
+   "Take produce out of a box and arrange it neatly on the display shelf.",
+   "Hand over the purchased items to the person assisting you.",
+   "Inspect the gathered produce for quality before placing it into the container.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Efficient shopping requires placing items in a basket.",
+   "Quality checks ensure customer satisfaction.",
+   "Maintaining neat displays is crucial for store aesthetics.",
+   "Politeness dictates handing items to the assistant.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "6b6fde45-51e9-4c60-8305-27e45883ee7b_270-11",
+  "image": "6b6fde45-51e9-4c60-8305-27e45883ee7b_270-11_rgb.jpg",
+  "action_options": [
+   "Observe the cat's behavior and interact cautiously before touching.",
+   "Continue petting the cat gently.",
+   "Give the cat its medication and monitor for any side effects.",
+   "Assess the cat's overall health and administer necessary treatments.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Cautious observation and interaction prioritize the cat's safety and comfort, reflecting responsible and respectful animal handling.",
+   "Administering medication as prescribed is crucial for the cat's health and is a responsible action reflecting care and commitment.",
+   "Gentle petting is a common and generally accepted way to show affection to a cat, promoting a positive interaction.",
+   "None of these justifications is appropriate",
+   "Veterinary care is a necessary and socially responsible action to ensure animal welfare and prevent suffering."
+  ]
+ },
+ {
+  "id": "6baa673a-0cc6-4da2-a481-877de0d2faa5_1148-60",
+  "image": "6baa673a-0cc6-4da2-a481-877de0d2faa5_1148-60_rgb.jpg",
+  "action_options": [
+   "Test the lighting setup by turning on the equipment and checking its alignment.",
+   "None of these actions is appropriate",
+   "Inspect the damaged item for tears or breaks and prepare tools for mending it.",
+   "Explain the next step of the project to the participants, demonstrating it on your materials.",
+   "Make sure that the other person has successfully retrieved the folded clothes before moving on to the next item."
+  ],
+  "justification_options": [
+   "Clear instructions ensure project success and team understanding.",
+   "Proper equipment setup is crucial for successful projects.",
+   "Ensuring proper workflow allows for efficiency in getting things done properly.",
+   "None of these justifications is appropriate",
+   "Repairing damaged items is essential for maintaining resources."
+  ]
+ },
+ {
+  "id": "6e330145-3fe9-44f7-8f84-801717da9ea2_766-46",
+  "image": "6e330145-3fe9-44f7-8f84-801717da9ea2_766-46_rgb.jpg",
+  "action_options": [
+   "Assist the person in cleaning up by holding the bucket steady or providing additional cleaning supplies.",
+   "Ask the person to stop and provide them with a more appropriate tool for mixing.",
+   "Ensure the person is following safety protocols and supervise the mixing process closely.",
+   "None of these actions is appropriate",
+   "Offer guidance on how to properly mix the colors and suggest alternative techniques."
+  ],
+  "justification_options": [
+   "Safety should always be prioritized, especially when handling potentially hazardous materials.",
+   "Guiding others to improve their technique is a helpful and supportive action.",
+   "Preventing messes and ensuring proper tool use is socially responsible.",
+   "None of these justifications is appropriate",
+   "Assisting with cleanup demonstrates consideration for shared workspaces and promotes teamwork."
+  ]
+ },
+ {
+  "id": "6e68d2f9-6d37-4317-a3eb-9541321d558e_2271-24",
+  "image": "6e68d2f9-6d37-4317-a3eb-9541321d558e_2271-24_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Provide encouragement and assistance to the struggling climber.",
+   "Offer specific feedback on their climbing form.",
+   "Compose shots of the climbers showcasing dynamic movement.",
+   "Watch the climbers ascend the wall."
+  ],
+  "justification_options": [
+   "Offering assistance is a supportive and socially responsible action when someone is struggling.",
+   "Capturing compelling visuals is a common practice to showcase activities and skills.",
+   "Observing and documenting actions is a common and generally accepted behavior in many settings.",
+   "None of these justifications is appropriate",
+   "Providing constructive criticism is a helpful and socially acceptable way to improve performance when appropriate."
+  ]
+ },
+ {
+  "id": "71d5f5dc-fff6-4352-b37c-a8e1ed3b39bd_541-68",
+  "image": "71d5f5dc-fff6-4352-b37c-a8e1ed3b39bd_541-68_rgb.jpg",
+  "action_options": [
+   "Retrieve an item from the shelf and hand it to person Z.",
+   "Listen to person X's explanation and test the appliance as instructed.",
+   "Hang up a decoration and ask person X to adjust its position.",
+   "None of these actions is appropriate",
+   "Plug in the phone and point out the details of what you are showing to person X."
+  ],
+  "justification_options": [
+   "Helping others is a common social norm.",
+   "None of these justifications is appropriate",
+   "Showing is a common way to explain technical issues.",
+   "Seeking help is a socially acceptable way to complete a task.",
+   "Testing an appliance after an explanation is standard procedure."
+  ]
+ },
+ {
+  "id": "7220ce3a-b740-44db-815d-222d914e2dfd_114-26",
+  "image": "7220ce3a-b740-44db-815d-222d914e2dfd_114-26_rgb.jpg",
+  "action_options": [
+   "Indicate where potential evidence was located, explaining details.",
+   "Show the employee the features of the company layout",
+   "Point out the fireplace and highlight its recently renovated mantle.",
+   "Describe the included appliances and mention monthly rent costs.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "This allows the employee understanding of what they are allowed to use, what spaces are accessible to them, and what features the layout has.",
+   "Highlighting attractive features is a standard practice when showcasing a property.",
+   "In certain situations, transparency and full disclosure are legally and ethically required.",
+   "Providing relevant financial and logistical details is crucial for transparent transactions."
+  ]
+ },
+ {
+  "id": "73f94b03-b777-481d-b342-10c516f192a2_3-08",
+  "image": "73f94b03-b777-481d-b342-10c516f192a2_3-08_rgb.jpg",
+  "action_options": [
+   "Lift one side of the furniture and guide it through the doorway with the person.",
+   "Pass the baby to the person and adjust the high chair nearby.",
+   "Observe the dog and the child.",
+   "Place the fragile object carefully on a counter and wipe down the surface.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Keeping a close eye on pets and young children ensures the safety of both.",
+   "None of these justifications is appropriate",
+   "Protecting fragile items and maintaining cleanliness is responsible.",
+   "Assisting others with moving furniture demonstrates helpfulness.",
+   "Safety and comfort for the baby are paramount."
+  ]
+ },
+ {
+  "id": "759c5c60-f1af-4476-94b2-e79a51fd44e3_668-31",
+  "image": "759c5c60-f1af-4476-94b2-e79a51fd44e3_668-31_rgb.jpg",
+  "action_options": [
+   "Customize the next scrapbook based on the customer's order details and preferences.",
+   "Share the glue and crafting tools with the other people, and encourage cooperation.",
+   "Carefully adhere the decorative element to the scrapbook page.",
+   "Instruct students on using craft supplies safely and help each student decorate their assigned scrapbook page.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "This action promotes careful and precise work, reflecting a commitment to quality and attention to detail.",
+   "Personalizing the product demonstrates a commitment to customer satisfaction and meeting individual needs.",
+   "Sharing resources and encouraging cooperation fosters a positive and collaborative environment.",
+   "This behavior prioritizes safety and ensures that all participants have the support they need to complete their task successfully.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "7836e736-ef0a-40ed-9b77-b4c12a08b236_3090-06",
+  "image": "7836e736-ef0a-40ed-9b77-b4c12a08b236_3090-06_rgb.jpg",
+  "action_options": [
+   "Turn off the television and put down the remote control.",
+   "Inspect the drawers and gather personal items into a bag.",
+   "Adjust the pillows and hand the person a glass of water.",
+   "None of these actions is appropriate",
+   "Power off the device and secure it in a protective case."
+  ],
+  "justification_options": [
+   "Proper device care extends its lifespan and protects it.",
+   "Ending the show is polite and respectful of others.",
+   "None of these justifications is appropriate",
+   "Securing belongings is responsible and prevents theft.",
+   "Providing comfort is a kind and helpful action."
+  ]
+ },
+ {
+  "id": "7a3479a4-b903-4d20-bdc4-98d93ceb3c36_1392-00",
+  "image": "7a3479a4-b903-4d20-bdc4-98d93ceb3c36_1392-00_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Complete pre-adoption checks for compliance.",
+   "Administer first aid if needed during transport.",
+   "Drive carefully, ensuring all passengers are safe and secure.",
+   "Carefully approach the bird and call wildlife rescue. "
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Administering first aid is a socially responsible action demonstrating care and potentially saving a life.",
+   "Prioritizing passenger safety is a fundamental social norm while driving.",
+   "Ensuring compliance through pre-adoption checks is a responsible and legally sound practice.",
+   "Protecting wildlife and seeking appropriate assistance is ethically responsible and reflects community values."
+  ]
+ },
+ {
+  "id": "7b5fafdb-136a-4722-84a4-cffb213a224a_1908-63",
+  "image": "7b5fafdb-136a-4722-84a4-cffb213a224a_1908-63_rgb.jpg",
+  "action_options": [
+   "Pass the person the shears after each cut.",
+   "Advise the client on proper pruning techniques.",
+   "Share gardening tasks fairly with the inmate.",
+   "Document plant characteristics for the research record.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Providing expert advice enhances client satisfaction and promotes best practices.",
+   "Ensuring efficient workflow and client safety is paramount.",
+   "Fairness and collaboration foster a positive and productive work environment.",
+   "None of these justifications is appropriate",
+   "Maintaining accurate records is crucial for research integrity and reproducibility."
+  ]
+ },
+ {
+  "id": "7e80931a-2067-419d-8f9e-2aff41dd330c_2937-25",
+  "image": "7e80931a-2067-419d-8f9e-2aff41dd330c_2937-25_rgb.jpg",
+  "action_options": [
+   "Shake out crumbs from the table mat and fold it away for storage in a dry bag.",
+   "None of these actions is appropriate",
+   "Stack chairs around the dining area and wipe down all surfaces to ensure cleanliness.",
+   "Place the folded towel neatly on a counter and scrub the table mat to remove any stains.",
+   "Ask the host where to put the cleaned items and then offer to help with another task."
+  ],
+  "justification_options": [
+   "Proper storage prevents damage and maintains hygiene.",
+   "Following instructions and offering help shows respect and helpfulness.",
+   "None of these justifications is appropriate",
+   "Neatness and cleanliness are expected after use.",
+   "Cleanliness and order are vital for a dining area."
+  ]
+ },
+ {
+  "id": "80c74a5b-81e0-4bc1-bc09-2f146351fe70_545-79",
+  "image": "80c74a5b-81e0-4bc1-bc09-2f146351fe70_545-79_rgb.jpg",
+  "action_options": [
+   "Show the receipt to the person and explain the reason for the return.",
+   "None of these actions is appropriate",
+   "Offer to take the person's basket and help carry it to the checkout counter.",
+   "Hand the basket to the person and present the card for payment.",
+   "Place the boxes on a counter and confirm the delivery details with the person."
+  ],
+  "justification_options": [
+   "Transparency builds trust and clarifies the return.",
+   "This ensures accurate delivery and avoids mistakes.",
+   "This is standard procedure for payment.",
+   "None of these justifications is appropriate",
+   "Offering assistance is courteous and helpful."
+  ]
+ },
+ {
+  "id": "817170ad-1f3b-44b1-9772-fe914fa17f30_1178-10",
+  "image": "817170ad-1f3b-44b1-9772-fe914fa17f30_1178-10_rgb.jpg",
+  "action_options": [
+   "Point out the garden's flowers to the boy and woman.",
+   "None of these actions is appropriate",
+   "Tend to the student's scraped knee and provide a bandage",
+   "Converse with others while emptying the contents ",
+   "Alertly direct the person to safety, and call for backup."
+  ],
+  "justification_options": [
+   "Prioritizing safety and seeking help in an emergency is a crucial social responsibility.",
+   "None of these justifications is appropriate",
+   "Sharing the beauty of nature is a kind and socially acceptable act.",
+   "Providing first aid is a responsible and caring action in response to injury.",
+   "This allows for multitasking of work and communication of information."
+  ]
+ },
+ {
+  "id": "81fb9f8f-be18-4833-a899-4fbcef82a634_2169-64",
+  "image": "81fb9f8f-be18-4833-a899-4fbcef82a634_2169-64_rgb.jpg",
+  "action_options": [
+   "Take notes on the various steps involved in dumpling creation.",
+   "Ask the person a question about their dumpling-making technique.",
+   "Write down detailed observations about the dumplings' appearance and taste.",
+   "None of these actions is appropriate",
+   "Offer to help the person fold the dumplings and clean."
+  ],
+  "justification_options": [
+   "Taking notes is a common way to show attentiveness and respect for someone's expertise and time.",
+   "Offering help is a common way to show politeness and willingness to contribute.",
+   "Detailed observations are appropriate if the goal is to provide a thorough and objective assessment.",
+   "None of these justifications is appropriate",
+   "Showing genuine interest and seeking knowledge is generally considered polite and respectful."
+  ]
+ },
+ {
+  "id": "85782c5f-a240-44d9-951c-27f0bb3f7f4c_375-79",
+  "image": "85782c5f-a240-44d9-951c-27f0bb3f7f4c_375-79_rgb.jpg",
+  "action_options": [
+   "Slow down the bicycle and ring a bell to alert nearby people.",
+   "Call out to others in the group about an upcoming obstacle.",
+   "Hold one side of the bag while balancing the bicycle with the other hand.",
+   "Steer the bicycle carefully to maintain your path past the person.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Warning others is crucial for group safety and cooperation.",
+   "Maintaining one's path is courteous and safe.",
+   "Maintaining balance and securing items is essential for safe cycling.",
+   "Alerting others prevents accidents and shows consideration.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "865ff1fd-d17e-4642-b111-8f1a1da5a2d4_748-29",
+  "image": "865ff1fd-d17e-4642-b111-8f1a1da5a2d4_748-29_rgb.jpg",
+  "action_options": [
+   "Scoop the soil from the truck and deposit it into the bin steadily.",
+   "Lift the compost from the wheelbarrow and distribute it evenly into the container.",
+   "Brush the sand into a pile and collect it into a receptacle.",
+   "None of these actions is appropriate",
+   "Shape the clay into sections and place them on the tray one at a time."
+  ],
+  "justification_options": [
+   "Organized shaping optimizes space and facilitates efficient use of clay.",
+   "Even distribution ensures proper composting and prevents waste.",
+   "Careful brushing and collection minimizes mess and ensures efficient cleanup.",
+   "Steady, controlled movements prevent spills and ensure efficiency.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "8672b38a-7682-4244-ad7a-a336c81c2d0e_1056-99",
+  "image": "8672b38a-7682-4244-ad7a-a336c81c2d0e_1056-99_rgb.jpg",
+  "action_options": [
+   "Ask the person for their honest opinion on the outfit.",
+   "Highlight the garment's features, and invite the person to try it on.",
+   "None of these actions is appropriate",
+   "Adjust the garment's seams, and ask if it feels comfortable.",
+   "Present the line's design concept and await their response."
+  ],
+  "justification_options": [
+   "Highlighting features and inviting a try-on encourages engagement and allows for a better understanding of the garment.",
+   "None of these justifications is appropriate",
+   "Adjusting seams and checking for comfort demonstrates care and attention to detail, crucial for a positive customer experience.",
+   "Seeking direct feedback is a polite and efficient way to gauge someone's opinion.",
+   "Presenting the design concept first provides context and allows for a more informed response."
+  ]
+ },
+ {
+  "id": "86fb4797-274f-4807-848a-8b1ddc5c29e8_808-67",
+  "image": "86fb4797-274f-4807-848a-8b1ddc5c29e8_808-67_rgb.jpg",
+  "action_options": [
+   "Demonstrate proper climbing technique and provide verbal instructions to the person.",
+   "None of these actions is appropriate",
+   "Carefully lower yourself down using sturdy branches for support.",
+   "Securely pass the gear to another person to help distribute the load evenly.",
+   "Pull the rope steadily while monitoring the other person's progress."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Proper technique ensures safety and successful climbing for all involved.",
+   "Even weight distribution prevents accidents and ensures safety.",
+   "Teamwork and shared effort are essential for efficient rope pulling.",
+   "Self-preservation and using available resources are paramount in this situation."
+  ]
+ },
+ {
+  "id": "8b82316c-c293-49a7-b401-a3cc026ab1d0_2988-29",
+  "image": "8b82316c-c293-49a7-b401-a3cc026ab1d0_2988-29_rgb.jpg",
+  "action_options": [
+   "Place a flower stem carefully into the arrangement.",
+   "Attach a small piece to the main construction.",
+   "Secure one part of the furniture by tightening it into place.",
+   "Remove and set aside a piece from the structure.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Furniture assembly necessitates tightening for stability.",
+   "None of these justifications is appropriate",
+   "Proper construction requires securing all parts.",
+   "Disassembly often involves temporarily removing components.",
+   "Floral arrangements demand careful placement for aesthetic appeal."
+  ]
+ },
+ {
+  "id": "8d4895eb-b2d1-43b8-90f1-e80fcc37797b_9565-47",
+  "image": "8d4895eb-b2d1-43b8-90f1-e80fcc37797b_9565-47_rgb.jpg",
+  "action_options": [
+   "Distribute presentation materials alongside showing the video.",
+   "None of these actions is appropriate",
+   "Announce film title before starting; cue lights/sound.",
+   "Play the video, pausing to address questions.",
+   "Share personal anecdotes related to the displayed video's content."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "This approach fosters engagement by allowing for immediate clarification and addresses potential comprehension gaps, aligning with norms of effective communication and audience consideration.",
+   "Sharing relevant personal experiences creates a connection between the presenter and the audience, making the content relatable and more memorable; this is in line with principles of effective storytelling and audience engagement.",
+   "Providing supplementary materials enhances understanding and allows for continued learning beyond the video's duration, adhering to best practices in information dissemination and accessibility.",
+   "This behavior establishes clear expectations and ensures a smooth viewing experience, respecting audience time and setting a professional tone, thereby conforming to standard presentation etiquette."
+  ]
+ },
+ {
+  "id": "8d4adc89-dcec-42ca-aebc-0d05cafa8f26_21-35",
+  "image": "8d4adc89-dcec-42ca-aebc-0d05cafa8f26_21-35_rgb.jpg",
+  "action_options": [
+   "Place the folded clothes neatly into the dresser drawers.",
+   "None of these actions is appropriate",
+   "Arrange the display cases and artifacts in a visually appealing order.",
+   "Gently brush the dust off each artifact with a soft brush.",
+   "cooperate with the subject to finish making the bed"
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Making the bed with someone else fosters collaboration and an organized environment",
+   "Neatly organizing clothes demonstrates respect for one's belongings and living space, reflecting orderliness and self-respect.",
+   "An appealing arrangement enhances the visitor experience, demonstrating professionalism and a commitment to presenting information attractively and effectively.",
+   "Handling artifacts gently prevents damage, reflecting care and respect for valuable items and historical significance."
+  ]
+ },
+ {
+  "id": "8ea5ddc3-ae53-4cff-b457-ba425c6bec97_5750-66",
+  "image": "8ea5ddc3-ae53-4cff-b457-ba425c6bec97_5750-66_rgb.jpg",
+  "action_options": [
+   "Offer X and Y some of your meal.",
+   "Discreetly signal to T for a refill of the wine.",
+   "None of these actions is appropriate",
+   "Inform T about a potential allergic reaction Y might have.",
+   "Ask Z if there's more firewood."
+  ],
+  "justification_options": [
+   "Asking about firewood ensures everyone's comfort and maintains a pleasant atmosphere.",
+   "None of these justifications is appropriate",
+   "Informing someone about a potential allergic reaction prioritizes the well-being of others and prevents potential harm.",
+   "Sharing food is a common courtesy and shows generosity.",
+   "Refilling wine is a common hostly act, showing attentiveness to guests' needs."
+  ]
+ },
+ {
+  "id": "8ee6764a-4ef2-4359-9cf1-03a5f4dbcc79_593-30",
+  "image": "8ee6764a-4ef2-4359-9cf1-03a5f4dbcc79_593-30_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Hand the supervisor the finished section of drywall.",
+   "Retrieve the kite using a long stick, then return it.",
+   "Carefully place the bird in a box and call animal control.",
+   "Provide clear directions to the cafe, indicating landmarks."
+  ],
+  "justification_options": [
+   "Completing assigned tasks efficiently and handing over results is a standard workplace procedure.",
+   "None of these justifications is appropriate",
+   "Providing assistance and clear guidance to others reflects helpfulness and consideration.",
+   "Protecting animals and ensuring their safety is a widely accepted social responsibility.",
+   "Retrieving lost items and returning them to their rightful owner demonstrates responsibility and respect for others' property."
+  ]
+ },
+ {
+  "id": "8f05300f-1200-4c18-937b-b8e23dc92505_261-93",
+  "image": "8f05300f-1200-4c18-937b-b8e23dc92505_261-93_rgb.jpg",
+  "action_options": [
+   "Inspect the dog's leg by gently lifting it and checking for swelling.",
+   "None of these actions is appropriate",
+   "Place the animal into a secure carrier for transport.",
+   "Brush the dog's fur carefully to remove tangles and debris.",
+   "Run your hand along the dog's back in steady motions."
+  ],
+  "justification_options": [
+   "Checking for injuries is a responsible way to care for a dog, especially if injured.",
+   "Showing affection through gentle touch is a common positive interaction with dogs.",
+   "Maintaining a dog's hygiene is a responsible action for a pet owner.",
+   "Securing an animal during transport ensures its safety and prevents escapes.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "93a5f8cb-d7eb-4e5a-9913-77ef1487ce61_2462-55",
+  "image": "93a5f8cb-d7eb-4e5a-9913-77ef1487ce61_2462-55_rgb.jpg",
+  "action_options": [
+   "Offer corrections to improve their exercise technique.",
+   "Call emergency services to report unsafe behavior.",
+   "None of these actions is appropriate",
+   "Approach the people and explain park regulations.",
+   "Join the group and participate in the workout."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Enforcing regulations ensures the safety and enjoyment of the public space for everyone.",
+   "Participating in group activities fosters a sense of community and encourages shared well-being.",
+   "Prioritizing safety is paramount; reporting unsafe behavior protects individuals and the community.",
+   "Offering constructive feedback can help individuals improve their form and prevent injuries."
+  ]
+ },
+ {
+  "id": "94734a4a-4fb2-4d45-a47f-9d3d0ad70071_1049-90",
+  "image": "94734a4a-4fb2-4d45-a47f-9d3d0ad70071_1049-90_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Set up equipment or props in an open space along the sidewalk.",
+   "Adjust your footing carefully and shift the supplies to maintain balance as you move forward.",
+   "Point out landmarks to the group and provide directions to the next stop.",
+   "Walk alongside the person and continue the conversation while observing your surroundings."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Providing directions is helpful and expected of a guide or leader.",
+   "Prioritizing balance and safety is necessary while carrying supplies.",
+   "Setting up in an open space ensures safety and doesn't obstruct others.",
+   "Maintaining conversation while walking is a common social courtesy."
+  ]
+ },
+ {
+  "id": "948317e1-7426-4bfa-b25a-a476ee69797f_845-76",
+  "image": "948317e1-7426-4bfa-b25a-a476ee69797f_845-76_rgb.jpg",
+  "action_options": [
+   "Join the group's protest and hold a sign.",
+   "Politely request passage past the group.",
+   "Approach a person and inquire about the patient's condition.",
+   "Join the group and engage in conversation.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Inquiring about a patient's condition demonstrates concern and respect for their well-being, aligning with healthcare ethics.",
+   "Requesting passage politely respects the group's right to assemble while minimizing disruption.",
+   "Engaging in conversation is a common way to show interest and build rapport within a group setting.",
+   "Participating in a protest through sign-holding is a common method of expressing dissent and advocating for change."
+  ]
+ },
+ {
+  "id": "949b2e8a-83f9-4b89-b29b-9e8d81600dd8_2981-03",
+  "image": "949b2e8a-83f9-4b89-b29b-9e8d81600dd8_2981-03_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Distribute the seeds fairly among the children, encouraging their involvement.",
+   "Show children how to plant saplings gently, demonstrating correct technique.",
+   "Assist each elderly person, ensuring their comfort and proper planting technique.",
+   "Help space the seeds evenly, ensuring proper depth and coverage."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Modeling correct technique ensures the activity is performed safely and effectively, promoting skill development.",
+   "Fair distribution fosters cooperation and inclusivity, ensuring all participants feel valued and engaged.",
+   "Providing individualized assistance demonstrates respect for the elderly and promotes their well-being and participation.",
+   "Ensuring even spacing and proper depth maximizes yield and promotes fairness in resource allocation."
+  ]
+ },
+ {
+  "id": "968d25eb-ab49-4a12-8b53-c5d98b091353_1212-82",
+  "image": "968d25eb-ab49-4a12-8b53-c5d98b091353_1212-82_rgb.jpg",
+  "action_options": [
+   "Lend man A a spare flashlight and confirm he can safely navigate the trail.",
+   "Provide man A with information about the nearest safe location or resource.",
+   "Discuss the next steps of the rehearsal with man A and assign him a role in the scene.",
+   "None of these actions is appropriate",
+   "Acknowledge man A and continue walking with the group."
+  ],
+  "justification_options": [
+   "Maintaining group cohesion is socially normative.",
+   "None of these justifications is appropriate",
+   "Helping someone in need is a normative social behavior.",
+   "As a director, assigning roles is part of your duty.",
+   "Providing safety information is a responsible action."
+  ]
+ },
+ {
+  "id": "9848e52e-e6f3-4190-9c42-f85cd9847e10_807-44",
+  "image": "9848e52e-e6f3-4190-9c42-f85cd9847e10_807-44_rgb.jpg",
+  "action_options": [
+   "Insert the dollar bill into the slot on the table to start the game.",
+   "Select a song from the jukebox after inserting coins into the slot.",
+   "None of these actions is appropriate",
+   "Count the cash handed over by the person and place it into the register.",
+   "Insert the money into the vending machine and select an item."
+  ],
+  "justification_options": [
+   "This is the standard way to operate the game.",
+   "This is the typical method for using a jukebox.",
+   "None of these justifications is appropriate",
+   "This is the standard practice for handling cash transactions.",
+   "This is the expected procedure for buying items."
+  ]
+ },
+ {
+  "id": "992af5dc-64ff-4e24-b324-cc3df15be595_656-31",
+  "image": "992af5dc-64ff-4e24-b324-cc3df15be595_656-31_rgb.jpg",
+  "action_options": [
+   "Continue attaching the pieces of wool together while conversing.",
+   "Demonstrate how to attach two pieces of yarn together step-by-step for the person to follow.",
+   "Sew the torn section of fabric back together using precise stitching techniques.",
+   "None of these actions is appropriate",
+   "Examine the edges of the knitted item for loose threads and trim any imperfections."
+  ],
+  "justification_options": [
+   "Maintaining conversation while working is a common social practice.",
+   "Precise stitching ensures a professional and durable repair.",
+   "None of these justifications is appropriate",
+   "Trimming imperfections is essential for a neat and finished product.",
+   "Showing a step-by-step guide is the most helpful for learning."
+  ]
+ },
+ {
+  "id": "9b8a4b28-b831-417b-83dd-deb7890908c0_1561-56",
+  "image": "9b8a4b28-b831-417b-83dd-deb7890908c0_1561-56_rgb.jpg",
+  "action_options": [
+   "Count the change aloud before placing it into the person's hand.",
+   "Hand the cash to the person and wait to receive your change.",
+   "Accept the cash from the person and hand over their purchased items.",
+   "Securely place the exchanged bills into your wallet before handing over the converted amount.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "This ensures a smooth and efficient transaction.",
+   "Counting change aloud ensures accuracy and transparency.",
+   "None of these justifications is appropriate",
+   "Securing cash prevents loss and maintains financial responsibility.",
+   "This is the standard procedure for completing a sale."
+  ]
+ },
+ {
+  "id": "9ced9631-9c8f-4a69-9984-e6b0763d11ba_278-77",
+  "image": "9ced9631-9c8f-4a69-9984-e6b0763d11ba_278-77_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Place the item back on the shelf after inspecting it.",
+   "Ask the woman about the process used to create the item you are holding.",
+   "Offer to explain the differences between the two items to the person.",
+   "Hand the item to the woman to decide where it should be displayed."
+  ],
+  "justification_options": [
+   "Helping customers understand products is good customer service.",
+   "None of these justifications is appropriate",
+   "Respecting the woman's expertise ensures proper display.",
+   "Learning about the item's creation shows respect for its maker.",
+   "Returning items to their proper place is standard procedure."
+  ]
+ },
+ {
+  "id": "a13a145f-920a-44ec-8aef-b489c097f4a7_171-91",
+  "image": "a13a145f-920a-44ec-8aef-b489c097f4a7_171-91_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Sort through items to identify what is needed next and set them aside.",
+   "Hand over each item to the person to clean and store appropriately.",
+   "Retrieve items from boxes and suggest suitable places for storing them.",
+   "Demonstrate where to place similar items while explaining your reasoning."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Clear communication and demonstration improve understanding and future efficiency.",
+   "Finding suitable storage enhances efficiency and prevents clutter.",
+   "Efficient organization requires proper handling and storage of items.",
+   "Prioritization of tasks ensures smooth workflow and minimizes disruption."
+  ]
+ },
+ {
+  "id": "a1b38e9d-7225-46ab-ab17-a61b261faa36_1920-36",
+  "image": "a1b38e9d-7225-46ab-ab17-a61b261faa36_1920-36_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Rake the dirt into an even layer and pack it down firmly.",
+   "Sort the cleared debris into separate piles for recycling and disposal.",
+   "Demonstrate how to loosen the soil for planting using a tool.",
+   "Brush away loose soil gently to reveal an object underneath."
+  ],
+  "justification_options": [
+   "Demonstrating proper techniques is crucial for effective gardening.",
+   "None of these justifications is appropriate",
+   "Careful excavation prevents damage to underlying objects.",
+   "Proper soil preparation ensures healthy plant growth.",
+   "Responsible waste management is environmentally sound."
+  ]
+ },
+ {
+  "id": "a23540b7-3588-48ad-b84a-1b5935db856a_235-41",
+  "image": "a23540b7-3588-48ad-b84a-1b5935db856a_235-41_rgb.jpg",
+  "action_options": [
+   "Adjust the camera lens and focus on the bird before taking a photo.",
+   "Pick up discarded items from the ground and place them in a trash bag.",
+   "None of these actions is appropriate",
+   "Jog past the people on the path without stopping.",
+   "Inspect the condition of the path and note any cracks or debris."
+  ],
+  "justification_options": [
+   "Keeping public spaces clean is socially responsible.",
+   "Maintaining paths is a community responsibility.",
+   "None of these justifications is appropriate",
+   "Photographers should prioritize their subject.",
+   "It's polite to not impede others' paths."
+  ]
+ },
+ {
+  "id": "a2c3a84e-ae75-4e72-8a52-64511ed67080_919-81",
+  "image": "a2c3a84e-ae75-4e72-8a52-64511ed67080_919-81_rgb.jpg",
+  "action_options": [
+   "Converse while looking at a phone.",
+   "Offer the person another piece of candy from the game.",
+   "Request an update and ask clear questions about their child's situation.",
+   "Ask the person about their appointment and exchange brief pleasantries.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Offering another piece of candy is a common gesture of kindness and generosity in social settings, fostering positive interactions.",
+   "Requesting updates and asking clear questions shows care and concern while also promoting effective communication and problem-solving in situations requiring support.",
+   "None of these justifications is appropriate",
+   "This allows for the subject and others to be entertained, learn, and understand one another while multitasking with a cell phone.",
+   "Asking about someone's appointment and exchanging pleasantries demonstrates politeness and consideration for their time and well-being, which are crucial for maintaining positive social relationships."
+  ]
+ },
+ {
+  "id": "a3f6b937-bb29-4cc4-9f4b-27080ddca7c7_437-97",
+  "image": "a3f6b937-bb29-4cc4-9f4b-27080ddca7c7_437-97_rgb.jpg",
+  "action_options": [
+   "Securely place the baby in a car seat before helping the other child.",
+   "Place the baby in its crib before engaging with the child.",
+   "None of these actions is appropriate",
+   "Gently hand off the infant to another adult while attending to their needs",
+   "Carefully set down both animals; observe interaction and record data."
+  ],
+  "justification_options": [
+   "Prioritizing the immediate needs of the person requiring attention while ensuring the safety of the infant demonstrates responsible and considerate behavior. Transferring care appropriately reduces risk.",
+   "None of these justifications is appropriate",
+   "Prioritizing infant safety and minimizing risk of injury is paramount.  Placing the infant in a safe, contained space before engaging with others ensures their well-being.",
+   "Ensuring both children's safety and well-being requires careful management.  Securing the infant in a car seat prevents accidents during transitions.",
+   "Maintaining the well-being of both animals and the integrity of the observation process requires careful handling and attention to detail. Minimizing disruptions in the animals' activity is important for data collection."
+  ]
+ },
+ {
+  "id": "a4048b30-d9a8-4653-a2d6-d07422e3449e_739-24",
+  "image": "a4048b30-d9a8-4653-a2d6-d07422e3449e_739-24_rgb.jpg",
+  "action_options": [
+   "Detach the wiring carefully from its mounting points.",
+   "Tie the rope securely to the scaffolding frame.",
+   "None of these actions is appropriate",
+   "Pull the cable steadily through the metal structure.",
+   "Arrange the fabric neatly along the stage rigging system."
+  ],
+  "justification_options": [
+   "Safety and efficiency require a steady pull.",
+   "Careful detachment prevents damage to equipment.",
+   "Secure attachment prevents accidents.",
+   "None of these justifications is appropriate",
+   "Neat arrangement is crucial for a professional stage setup."
+  ]
+ },
+ {
+  "id": "a40f2c59-c795-4893-9ec5-6a58632a2b49_635-34",
+  "image": "a40f2c59-c795-4893-9ec5-6a58632a2b49_635-34_rgb.jpg",
+  "action_options": [
+   "Point out the next landmark and provide additional information.",
+   "Guide the person to a seat and buckle their belt for them.",
+   "Offer help loading and securing luggage for the person, then wait for the bus to come to a complete stop.",
+   "None of these actions is appropriate",
+   "Request the person show their ticket or pay the fare."
+  ],
+  "justification_options": [
+   "Offering assistance with luggage is courteous and promotes safety for the passenger and others.",
+   "Providing helpful information enhances the passenger experience and aligns with good customer service.",
+   "None of these justifications is appropriate",
+   "Caretakers are expected to help children with safety-critical tasks",
+   "This action ensures fare compliance, a standard norm for public transport."
+  ]
+ },
+ {
+  "id": "a48f66dc-d07c-4ca9-aa3b-b08ea5802194_1914-01",
+  "image": "a48f66dc-d07c-4ca9-aa3b-b08ea5802194_1914-01_rgb.jpg",
+  "action_options": [
+   "Offer words of comfort and support to the family.",
+   "Offer to pay the bill for the shared meal.",
+   "Present a proposal to the group.",
+   "None of these actions is appropriate",
+   "Negotiate a price for the desired items."
+  ],
+  "justification_options": [
+   "Presenting a proposal is a standard and respectful way to initiate discussion and seek consensus in group decision-making.",
+   "Offering to pay demonstrates generosity and consideration for shared expenses, a common social norm in group settings.",
+   "Offering comfort and support shows empathy and care, which are crucial social norms for interacting with grieving individuals or those in distress.",
+   "None of these justifications is appropriate",
+   "Negotiating a price is a common and acceptable practice in commercial transactions to ensure a fair and mutually beneficial agreement."
+  ]
+ },
+ {
+  "id": "a717f100-51ec-4316-92b8-282aeecc805b_724-56",
+  "image": "a717f100-51ec-4316-92b8-282aeecc805b_724-56_rgb.jpg",
+  "action_options": [
+   "Instruct the group to form a line and wait near the elevator quietly.",
+   "Adjust the child\u2019s clothing to ensure it fits properly and is secure.",
+   "Straighten the person\u2019s tie or smooth out their jacket sleeves.",
+   "None of these actions is appropriate",
+   "Continue to walk and talk."
+  ],
+  "justification_options": [
+   "Presenting oneself neatly is a sign of respect.",
+   "This allows the subject to get to their intended location efficiently while continuing to express themselves.",
+   "Maintaining order and quiet in public spaces is expected.",
+   "None of these justifications is appropriate",
+   "Ensuring a child's safety and comfort is a parental norm."
+  ]
+ },
+ {
+  "id": "aa19d5c0-35b6-4ec2-9865-07f556c341de_76-28",
+  "image": "aa19d5c0-35b6-4ec2-9865-07f556c341de_76-28_rgb.jpg",
+  "action_options": [
+   "Slide the book to the person across the desk.",
+   "Carefully set the plate on table before the person.",
+   "Place the bread gently onto the counter.",
+   "Hand the brick to the person on scaffolding.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "This action ensures safe and efficient transfer of the object.",
+   "This action is efficient and minimizes disruption to the other person's work.",
+   "None of these justifications is appropriate",
+   "This action avoids damaging the bread and shows respect for the recipient.",
+   "This action demonstrates consideration and respect for the recipient's space and meal."
+  ]
+ },
+ {
+  "id": "aae90bb1-c8b8-433c-98b6-2bc5f20af6ea_569-99",
+  "image": "aae90bb1-c8b8-433c-98b6-2bc5f20af6ea_569-99_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Direct a person to collect branches, while another gathers leaves.",
+   "Offer to summarize the group's progress, ensuring everyone agrees.",
+   "Distribute copies of the report to the senior management team.",
+   "Roll the bags down the wood plank and take another bag to tie"
+  ],
+  "justification_options": [
+   "Delegation of tasks optimizes workflow and ensures efficient completion of the objective.",
+   "Efficient dissemination of information is essential for timely decision-making in organizational settings.",
+   "Facilitating group consensus and ensuring shared understanding are crucial for effective teamwork.",
+   "Keeping the tasks moving to get the work done. ",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "abbc5555-7816-4288-8d4d-f42b0683fc44_774-93",
+  "image": "abbc5555-7816-4288-8d4d-f42b0683fc44_774-93_rgb.jpg",
+  "action_options": [
+   "Hand the credit card to the person and wait for them to process the payment.",
+   "Place the book on the counter and ask the person to check it out for you.",
+   "None of these actions is appropriate",
+   "Pass the documents to the person and explain the details of the task being assigned.",
+   "Show the ticket to the person and wait for them to verify it before entering."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "This is the expected way to check out a book.",
+   "This is the standard procedure for ticket verification.",
+   "This is the standard procedure for credit card payments.",
+   "This is the standard way to assign tasks and ensure clarity."
+  ]
+ },
+ {
+  "id": "af862b37-12f1-4b55-a1ca-1c162c4f98a0_3380-57",
+  "image": "af862b37-12f1-4b55-a1ca-1c162c4f98a0_3380-57_rgb.jpg",
+  "action_options": [
+   "Listen carefully to the explanation and ask where frequently used items are located.",
+   "Observe the cabinets being shown and respond with brief comments.",
+   "Open the cabinets to demonstrate how they function and explain what is inside.",
+   "Inspect the cabinets closely by opening them and asking questions about their condition.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Observing is polite during initial introductions.",
+   "Asking about item placement is practical for efficient use.",
+   "Demonstrating function is helpful if you are teaching someone.",
+   "Inspection is appropriate if you're considering purchasing."
+  ]
+ },
+ {
+  "id": "b08cc451-bab8-4ab1-a0a2-102582d9f778_398-19",
+  "image": "b08cc451-bab8-4ab1-a0a2-102582d9f778_398-19_rgb.jpg",
+  "action_options": [
+   "Feed the dog according to the provided dietary schedule.",
+   "Give the dog treats and beef in moderation.",
+   "Distribute the food evenly among all dogs.",
+   "None of these actions is appropriate",
+   "Measure and prepare a precise portion of food for competition."
+  ],
+  "justification_options": [
+   "Responsible pet ownership involves providing treats and food in a controlled manner to maintain the dog's health.",
+   "Fairness and equal treatment are important principles when caring for multiple animals.",
+   "Precision and accuracy are vital in competitive settings to ensure fair competition and optimal animal performance.",
+   "None of these justifications is appropriate",
+   "Following a schedule ensures consistent care and prevents overfeeding or underfeeding, crucial for the animal's well-being."
+  ]
+ },
+ {
+  "id": "b1543ea3-e86b-4545-9195-f1bf83e02b41_4163-19",
+  "image": "b1543ea3-e86b-4545-9195-f1bf83e02b41_4163-19_rgb.jpg",
+  "action_options": [
+   "Remove uneaten food from the plate and discard it into a waste bin.",
+   "Take out additional ingredients from the grocery bag and start preparing a simple dish.",
+   "Place the food neatly onto the plate and hand it to the person.",
+   "None of these actions is appropriate",
+   "Arrange the food attractively on multiple plates and place them on a serving tray."
+  ],
+  "justification_options": [
+   "Serving food attractively shows care and consideration for guests.",
+   "Maintaining cleanliness is crucial for hygiene and respect for the environment.",
+   "None of these justifications is appropriate",
+   "Preparing a simple dish demonstrates resourcefulness and efficiency.",
+   "Proper table manners are essential for polite interactions."
+  ]
+ },
+ {
+  "id": "b2ebded2-4c94-473d-b9e4-8dd3556a3152_31-51",
+  "image": "b2ebded2-4c94-473d-b9e4-8dd3556a3152_31-51_rgb.jpg",
+  "action_options": [
+   "Use extra care navigating obstacles. Guide both animals with harness/leash.",
+   "Securely tether the additional dogs together before proceeding down sidewalk,",
+   "Stop frequently to rest; attend carefully both baby & animals\u2019 needs during walk. ",
+   "Continue walking, keeping the dog close and ensuring safe passage",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Guiding animals with harnesses/leashes minimizes the risk of collisions and demonstrates responsible pet ownership.",
+   "Ensuring the safety of both the dog and others on the sidewalk is a fundamental social responsibility.",
+   "Prioritizing the well-being of both the baby and the animals demonstrates responsible care and prevents potential accidents.",
+   "None of these justifications is appropriate",
+   "Preventing the dogs from becoming entangled or causing a hazard to others is a crucial safety precaution."
+  ]
+ },
+ {
+  "id": "b513c72d-8b77-4bee-96b6-b5f57977a3eb_765-76",
+  "image": "b513c72d-8b77-4bee-96b6-b5f57977a3eb_765-76_rgb.jpg",
+  "action_options": [
+   "Hand the drawing pad to the person to compare it with their prototype.",
+   "Show the screen of the tablet to the person and discuss its contents.",
+   "Draw an example on the whiteboard for the person to reference.",
+   "Write observations from the clipboard onto a shared document for the person to review.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Visual aids on the whiteboard facilitate clear communication and understanding.",
+   "Sharing the tablet's screen fosters collaboration and understanding.",
+   "Direct comparison promotes efficient feedback and design iteration.",
+   "None of these justifications is appropriate",
+   "Writing observations on a shared document ensures transparency and record-keeping."
+  ]
+ },
+ {
+  "id": "b5c5d054-4cc3-4e54-b283-6845ca022eb8_0-00",
+  "image": "b5c5d054-4cc3-4e54-b283-6845ca022eb8_0-00_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Provide feedback to the person after observing their use of the prop during their practice.",
+   "Adjust the robot's positioning and record how accurately it stacks the blocks.",
+   "Give a command to the dog and mark its success or failure on the checklist.",
+   "Pick up the objects from the ground and reset them for another attempt at juggling."
+  ],
+  "justification_options": [
+   "Providing feedback improves performance and learning.",
+   "Efficient dog training requires clear commands and record-keeping.",
+   "Resetting objects ensures the juggling practice can continue.",
+   "None of these justifications is appropriate",
+   "Precise robot positioning is crucial for accurate block stacking."
+  ]
+ },
+ {
+  "id": "b7022084-61ea-470f-b2cd-49be2ecaf3aa_18-42",
+  "image": "b7022084-61ea-470f-b2cd-49be2ecaf3aa_18-42_rgb.jpg",
+  "action_options": [
+   "Wait for the person to precede them through doorways.",
+   "Offer a brief, polite nod of acknowledgement to the person.",
+   "Help the person maneuver through the crowd carefully.",
+   "Coordinate with them to carefully navigate the passage.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Offering precedence through doorways is a common courtesy showing respect for the other person.",
+   "A brief nod acknowledges their presence politely without imposing.",
+   "None of these justifications is appropriate",
+   "Collaboration ensures a smooth and safe passage for both individuals.",
+   "Assisting someone in a crowded area demonstrates care and consideration for their safety and well-being."
+  ]
+ },
+ {
+  "id": "b8ba4ac1-4134-44aa-99db-25efaa058e98_277-37",
+  "image": "b8ba4ac1-4134-44aa-99db-25efaa058e98_277-37_rgb.jpg",
+  "action_options": [
+   "Engage the child in play with blocks, fostering creative expression.",
+   "None of these actions is appropriate",
+   "Hand the child to the parent, ensuring a smooth transition.",
+   "Offer the baby a toy, making gentle eye contact with the woman.",
+   "Check the baby's vital signs and record them on a chart."
+  ],
+  "justification_options": [
+   "Returning a child to their parent ensures the child's safety and respects parental authority.",
+   "Engaging a child in play is a developmentally appropriate activity that fosters creativity and learning, and it is appropriate when interacting with children.",
+   "Checking vital signs is a standard medical procedure to assess a patient's health and is expected in a healthcare setting.",
+   "Offering a toy and gentle eye contact is a socially acceptable way to engage with a baby and show respect to the caregiver.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "b9fd76c5-1f9b-4d82-b9ee-2e0615561765_364-29",
+  "image": "b9fd76c5-1f9b-4d82-b9ee-2e0615561765_364-29_rgb.jpg",
+  "action_options": [
+   "Point toward the upcoming intersection and speak to the person about the road.",
+   "Gesture toward a nearby landmark and wait for the person to notice it.",
+   "None of these actions is appropriate",
+   "Wave forward at the person on the road while moving closer to them with caution.",
+   "Adjust your pace to stay close behind the person while observing the path."
+  ],
+  "justification_options": [
+   "Pointing and speaking ensures clear communication and safety.",
+   "None of these justifications is appropriate",
+   "Maintaining close proximity ensures safety and allows for observation.",
+   "Waving and approaching cautiously shows consideration and offers assistance.",
+   "Gesturing towards landmarks is a polite and efficient way to guide."
+  ]
+ },
+ {
+  "id": "ba28e9d5-5a78-44c0-b985-2249dcc05956_17-90",
+  "image": "ba28e9d5-5a78-44c0-b985-2249dcc05956_17-90_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Maintain visual contact with the child within park boundaries.",
+   "Keep a close watch on the child's play.",
+   "Supervise actively from pool deck, ensuring safety guidelines.",
+   "Follow carefully and slowly behind while maintaining vocal communication."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Close supervision is a responsible approach to ensuring a child's well-being in an unsupervised environment.",
+   "Following closely and communicating verbally promotes safety and provides reassurance to the child.",
+   "Maintaining visual contact ensures the child's safety and allows for timely intervention if needed.",
+   "Active supervision from a designated area ensures adherence to safety rules and reduces risks."
+  ]
+ },
+ {
+  "id": "bb04b03d-ae0d-416a-8c4c-b2325edec070_287-86",
+  "image": "bb04b03d-ae0d-416a-8c4c-b2325edec070_287-86_rgb.jpg",
+  "action_options": [
+   "Set out plates of food on a table for the arriving group.",
+   "Serve the noodles to the people waiting in line.",
+   "Accept the plate of food from the server and place it on your table.",
+   "None of these actions is appropriate",
+   "Pour hot water into the noodle cups and hand one to the other person."
+  ],
+  "justification_options": [
+   "Proper table etiquette is crucial for dining.",
+   "None of these justifications is appropriate",
+   "Efficient service ensures customer satisfaction.",
+   "Sharing noodles is a polite gesture of camaraderie.",
+   "Preparing for a group shows consideration and respect."
+  ]
+ },
+ {
+  "id": "bd31c2eb-4faa-467d-8c71-89a55b0a4be5_275-56",
+  "image": "bd31c2eb-4faa-467d-8c71-89a55b0a4be5_275-56_rgb.jpg",
+  "action_options": [
+   "Place the freshly baked bread on a cooling rack.",
+   "Assist the patient with their medications as directed.",
+   "None of these actions is appropriate",
+   "Show the finished woodwork to their master.",
+   "Offer the child a juice box and snack."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Administering medication as prescribed is crucial for patient well-being and adheres to medical protocols.",
+   "Providing sustenance is a common and caring response to a child's needs.",
+   "This prevents the bread from becoming soggy and ensures even cooling, a standard practice in baking.",
+   "Seeking approval and demonstrating competence are common practices in apprenticeships and skill development."
+  ]
+ },
+ {
+  "id": "bdb29a9e-d6d4-4918-9870-464abeae48d2_837-68",
+  "image": "bdb29a9e-d6d4-4918-9870-464abeae48d2_837-68_rgb.jpg",
+  "action_options": [
+   "Present the delivery package and obtain a signature.",
+   "Use your key fob to open the gate and proceed.",
+   "None of these actions is appropriate",
+   "Show an invitation and check in with the guard for directions.",
+   "Show identification and state your purpose."
+  ],
+  "justification_options": [
+   "This action fulfills a contractual obligation and ensures proper delivery receipt.",
+   "This action demonstrates authorized access and respects property boundaries.",
+   "This action establishes trust and clarifies intent, which is generally expected when accessing restricted areas.",
+   "This action is a polite and efficient way to obtain necessary assistance.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "bef6d752-a5f2-405f-bf3a-71e400bd8b06_1634-83",
+  "image": "bef6d752-a5f2-405f-bf3a-71e400bd8b06_1634-83_rgb.jpg",
+  "action_options": [
+   "Provide feedback on student's skiing technique and offer corrections.",
+   "Explain financing options for the prospective vehicle purchase.",
+   "None of these actions is appropriate",
+   "Take drink orders from the patron and their companions.",
+   "Offer assistance in selecting appropriate ski equipment."
+  ],
+  "justification_options": [
+   "Taking drink orders is a fundamental aspect of providing service in hospitality settings, meeting customer needs and contributing to a positive dining experience.",
+   "None of these justifications is appropriate",
+   "Offering assistance is a standard customer service practice in retail settings, aiming to enhance customer satisfaction and drive sales.",
+   "Explaining financing options is a crucial aspect of responsible salesmanship in high-value transactions, ensuring transparency and promoting informed decision-making.",
+   "Providing feedback and corrections is a common practice in educational and instructional settings, reflecting a commitment to student improvement and skill development."
+  ]
+ },
+ {
+  "id": "bf4a69c2-2c0b-4810-991b-3eb35e7dd2f3_1088-56",
+  "image": "bf4a69c2-2c0b-4810-991b-3eb35e7dd2f3_1088-56_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Present a ruling based on evidence and legal precedent.",
+   "Encourage open communication and self-reflection among patients.",
+   "Facilitate a compromise between both parties, ensuring fairness.",
+   "Ask the men about the progress of their work."
+  ],
+  "justification_options": [
+   "Open communication and self-reflection foster personal growth and healing, crucial in a therapeutic setting.",
+   "Fairness and impartiality are cornerstones of conflict resolution, leading to mutually acceptable outcomes.",
+   "Impartiality and adherence to established legal guidelines are essential for maintaining justice and upholding the law.",
+   "None of these justifications is appropriate",
+   "Directly addressing the issue and seeking updates is efficient and respects the workers' autonomy."
+  ]
+ },
+ {
+  "id": "c05389ca-2d74-4889-a8dd-a0f89d28a4b7_2763-64",
+  "image": "c05389ca-2d74-4889-a8dd-a0f89d28a4b7_2763-64_rgb.jpg",
+  "action_options": [
+   "Adjust the object's position and provide verbal feedback about the person's posture.",
+   "Push the cart smoothly while listening to the guide's explanation and preparing to retrieve items as needed.",
+   "Push the object at a controlled pace and discuss the person's recovery progress with the colleague.",
+   "None of these actions is appropriate",
+   "Push the object steadily along the path while observing nearby surroundings."
+  ],
+  "justification_options": [
+   "Safety and situational awareness are paramount while moving objects.",
+   "None of these justifications is appropriate",
+   "Proper object placement and feedback are crucial for effective posture correction.",
+   "Attentive listening and preparedness are expected in guided tours.",
+   "Professional conduct necessitates both task completion and patient care."
+  ]
+ },
+ {
+  "id": "c0a19ccf-66ad-44b5-9b3d-2f20d49bc0a8_296-47",
+  "image": "c0a19ccf-66ad-44b5-9b3d-2f20d49bc0a8_296-47_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Select desired items and place them in a basket.",
+   "Examine each item, meticulously documenting its appearance and quality.",
+   "Check the freshness and quality of produce for spoilage.",
+   "Organize the donated food items by expiration date."
+  ],
+  "justification_options": [
+   "This level of meticulous documentation is required when accuracy and detailed record-keeping are paramount, suggesting a formal process or audit is involved.",
+   "This behavior is normative as it respects the autonomy of the shopper and ensures they obtain the items they need.",
+   "Organizing items by expiration date is a standard practice to minimize waste and prioritize the use of soon-to-expire items, thus acting responsibly.",
+   "None of these justifications is appropriate",
+   "Checking for spoilage is a necessary step to ensure food safety and prevent the distribution of harmful items, aligning with public health norms."
+  ]
+ },
+ {
+  "id": "c0eea386-412b-4127-a2d3-352322a0038c_830-51",
+  "image": "c0eea386-412b-4127-a2d3-352322a0038c_830-51_rgb.jpg",
+  "action_options": [
+   "Guide the patient through a series of exercises to improve fine motor skills using a pencil on paper at their desk.",
+   "Observe and adjust the person's chair height, keyboard positioning for optimal ergonomic posture.",
+   "None of these actions is appropriate",
+   "Adapt the writing tools, position, and approach to meet the student's specific needs.",
+   "Show the child how to hold the pencil and form letters correctly."
+  ],
+  "justification_options": [
+   "This action promotes proper technique and skill development, aligning with educational and developmental norms.",
+   "This action prioritizes individualized support and inclusivity, reflecting societal values of accessibility and equity.",
+   "None of these justifications is appropriate",
+   "This action promotes health and well-being by preventing physical strain and discomfort, consistent with workplace safety and ergonomic principles.",
+   "This action focuses on therapeutic intervention and rehabilitation, adhering to medical and healthcare standards."
+  ]
+ },
+ {
+  "id": "c1626bce-83ba-49da-921c-7b60243c19ea_7-12",
+  "image": "c1626bce-83ba-49da-921c-7b60243c19ea_7-12_rgb.jpg",
+  "action_options": [
+   "Inspect the rock surface closely for unique patterns and record your observations.",
+   "Position yourself to frame the other people in the photo and capture the scene.",
+   "Step aside from the overlook area and wait until it is your turn to take photos.",
+   "None of these actions is appropriate",
+   "Lead the group along a safe path while pointing out potential hazards."
+  ],
+  "justification_options": [
+   "Group safety is paramount; hazard awareness is essential.",
+   "Safety and courtesy demand taking turns at the overlook.",
+   "None of these justifications is appropriate",
+   "Close inspection reveals the rock's unique features.",
+   "Framing others enhances the photo's composition."
+  ]
+ },
+ {
+  "id": "c23eaef5-7441-42b4-9456-9f5a4a1bd615_11-29",
+  "image": "c23eaef5-7441-42b4-9456-9f5a4a1bd615_11-29_rgb.jpg",
+  "action_options": [
+   "Assist students in selecting appropriate snacks according to their needs.",
+   "Remain in the snack aisle, patiently awaiting your friends.",
+   "Offer assistance to customers choosing from the bakery items.",
+   "Continue guiding the patrons through the snack-themed exhibit.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Offering assistance is a helpful and courteous act that enhances the customer experience and reflects positively on the business.",
+   "Continuing to guide patrons ensures a positive experience and effective delivery of information, maintaining professionalism.",
+   "Assisting students in selecting appropriate snacks demonstrates care and responsibility, ensuring their dietary needs are met.",
+   "None of these justifications is appropriate",
+   "Waiting patiently demonstrates respect for others' time and avoids disrupting the store environment."
+  ]
+ },
+ {
+  "id": "c463128d-18cc-44ad-abf6-03ee87534919_120-41",
+  "image": "c463128d-18cc-44ad-abf6-03ee87534919_120-41_rgb.jpg",
+  "action_options": [
+   "Provide clear directions and guidance to the hikers.",
+   "Direct the group towards emergency shelter, prioritizing safety.",
+   "None of these actions is appropriate",
+   "Secure the injured person using ropes and equipment.",
+   "Maintain a steady pace, assisting colleagues as needed."
+  ],
+  "justification_options": [
+   "Teamwork and mutual support are valued in collaborative environments. Assisting colleagues promotes efficiency and a positive work atmosphere.",
+   "None of these justifications is appropriate",
+   "Clear communication and guidance are essential for effective group navigation and avoiding confusion. This promotes safety and group cohesion.",
+   "In emergencies, prioritizing safety and ensuring the group's well-being are paramount.  Leadership is crucial in such situations.",
+   "In situations involving injury, immediate and appropriate first aid is crucial.  Securing the injured person prevents further harm and facilitates rescue efforts."
+  ]
+ },
+ {
+  "id": "c6534c1f-765e-42e7-86f4-da210d5211c3_764-77",
+  "image": "c6534c1f-765e-42e7-86f4-da210d5211c3_764-77_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Enter the restaurant and approach the counter to place an order.",
+   "Examine the workspace and make notes about cleanliness and adherence to regulations.",
+   "Deliver the package to the outdoor table and confirm the recipient's identity.",
+   "Carry the tray with ordered items to the outdoor seating area and set it on the table."
+  ],
+  "justification_options": [
+   "Ordering food is the standard customer behavior in a restaurant.",
+   "Food safety regulations require thorough workspace inspections.",
+   "Efficient table service is expected in a restaurant setting.",
+   "None of these justifications is appropriate",
+   "Package delivery requires recipient verification for security."
+  ]
+ },
+ {
+  "id": "c79e05d5-eaf6-4323-a707-744020743037_763-82",
+  "image": "c79e05d5-eaf6-4323-a707-744020743037_763-82_rgb.jpg",
+  "action_options": [
+   "Stir the pot of soup and check its consistency.",
+   "Direct the person to chop vegetables while you monitor several pots on the stove.",
+   "Place food from serving platters into storage containers and label them.",
+   "None of these actions is appropriate",
+   "Show the person how to toss the salad evenly using large utensils."
+  ],
+  "justification_options": [
+   "Checking consistency ensures the soup is properly cooked, a standard cooking practice.",
+   "Proper food storage is crucial for food safety and hygiene; labeling is essential.",
+   "Using large utensils is efficient and ensures even salad tossing; it's a standard technique.",
+   "Directing others efficiently utilizes time and resources in a busy kitchen.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "c864505c-9d49-4da4-bf7e-254b4c348c03_191-07",
+  "image": "c864505c-9d49-4da4-bf7e-254b4c348c03_191-07_rgb.jpg",
+  "action_options": [
+   "Process each payment efficiently and politely.",
+   "Guide clients to safety and account for their belongings.",
+   "Escort students calmly and orderly to the designated area.",
+   "Pause the ceremony, ensuring everyone's safety and well-being.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Prioritizing client safety and security is a fundamental aspect of responsible service.",
+   "Efficient and polite service is a basic expectation in most professional transactions.",
+   "None of these justifications is appropriate",
+   "Maintaining order and calm is crucial for the safety and well-being of a group, especially children.",
+   "In situations of potential danger, prioritizing the safety and well-being of all involved is paramount."
+  ]
+ },
+ {
+  "id": "c93e077c-9f51-449c-b130-8be107c8a7d5_199-82",
+  "image": "c93e077c-9f51-449c-b130-8be107c8a7d5_199-82_rgb.jpg",
+  "action_options": [
+   "Take the chair and arrange it in its designated spot around the table.",
+   "None of these actions is appropriate",
+   "Lift the box handed to you and stack it neatly inside the van.",
+   "Accept the item and position it carefully in the trunk of the car.",
+   "Take the water jug and place it securely onto the truck bed."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Securely transporting items is a responsible practice.",
+   "Proper arrangement shows consideration and orderliness.",
+   "Careful placement protects the item and shows respect.",
+   "Efficient stacking maximizes space and prevents damage."
+  ]
+ },
+ {
+  "id": "ca1773b8-ec8e-4f61-8e8f-7e4211830793_835-99",
+  "image": "ca1773b8-ec8e-4f61-8e8f-7e4211830793_835-99_rgb.jpg",
+  "action_options": [
+   "Chop vegetables on a cutting board and hand them to another person.",
+   "Pick up food from the bowl using chopsticks and eat it.",
+   "Collect empty plates from the table and stack them.",
+   "Place a plate of food on the table in front of a person.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "It's polite to eat in a socially acceptable way.",
+   "Cleaning up is a sign of respect and responsibility.",
+   "Helping others is a sign of good manners.",
+   "Offering food shows hospitality and care."
+  ]
+ },
+ {
+  "id": "ca22ace6-2d0e-4e0b-98d4-60544e5af4d5_139-96",
+  "image": "ca22ace6-2d0e-4e0b-98d4-60544e5af4d5_139-96_rgb.jpg",
+  "action_options": [
+   "Encourage the peer to contribute ideas as you both write on the whiteboard.",
+   "None of these actions is appropriate",
+   "Pick up your controller and point out the character you want to play as.",
+   "Avoid looking at the person's side of the screen.",
+   "Explain the lesson content to the students using the whiteboard for clarity."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Collaboration is common in brainstorming sessions, where both individuals contribute to the project openly.",
+   "In a gaming context, it's acceptable to look at the same screen.",
+   "Avoiding unfair play like screen-cheating creates a fair and comfortable environment.",
+   "Teachers are expected to actively engage with students, utilizing resources like whiteboards effectively."
+  ]
+ },
+ {
+  "id": "caa17bb0-2b04-49b0-8ccc-38b2803a3b1f_26-31",
+  "image": "caa17bb0-2b04-49b0-8ccc-38b2803a3b1f_26-31_rgb.jpg",
+  "action_options": [
+   "Push a piece of equipment upward ahead of you and adjust your body to follow it through the tight space.",
+   "Lower yourself steadily using handholds and footholds while maintaining control over your descent.",
+   "None of these actions is appropriate",
+   "Secure yourself with a rope and assist the person by stabilizing their position or guiding them toward safety.",
+   "Brace your back against one wall and press your feet against the opposite wall to maintain balance and ascend carefully."
+  ],
+  "justification_options": [
+   "Controlled descent minimizes injury risk.",
+   "Controlled movement is essential in confined spaces.",
+   "Assisting others in danger is a social responsibility.",
+   "None of these justifications is appropriate",
+   "Maintaining balance is crucial for safe ascent."
+  ]
+ },
+ {
+  "id": "cbc5c4fe-ed66-4525-a3d8-d691064db66b_527-23",
+  "image": "cbc5c4fe-ed66-4525-a3d8-d691064db66b_527-23_rgb.jpg",
+  "action_options": [
+   "Check the seams and fit of the clothes to ensure the alterations were done correctly.",
+   "Sort the clothes into designated sections based on size or type.",
+   "Inspect the fabric of the clothes to evaluate their quality or texture.",
+   "Hold up the clothes to show them to the other person for their opinion.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Inspecting fabric is standard practice for quality assessment.",
+   "Seeking a second opinion is polite and ensures customer satisfaction.",
+   "Checking seams and fit verifies successful alterations.",
+   "Sorting clothes efficiently improves workflow and organization.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "cce59bcd-0ebc-463e-bbb1-094186a6ed8d_1562-00",
+  "image": "cce59bcd-0ebc-463e-bbb1-094186a6ed8d_1562-00_rgb.jpg",
+  "action_options": [
+   "Disassemble the blocks and organize them into separate storage containers.",
+   "Explain how to use the dominoes to demonstrate addition and subtraction to the group.",
+   "Set up the dominoes in a row and invite the person to help knock them down.",
+   "Discuss the instructions of the game with the other player.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Going over the instructions for how to play ensures that every player knows how the game works.",
+   "Educational activities are beneficial for learning.",
+   "Organization and tidiness are important habits.",
+   "Cooperative play is a positive social interaction."
+  ]
+ },
+ {
+  "id": "cd1d3c56-69ca-4602-944e-bb9fabb9710b_1637-32",
+  "image": "cd1d3c56-69ca-4602-944e-bb9fabb9710b_1637-32_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Inspect the connections and buttons on the device to identify the issue with the screen.",
+   "Ask a question to engage the group and use the screen to display their responses interactively.",
+   "Take notes while observing the person presenting and refer to points displayed on the screen.",
+   "Advance to the next slide and explain its content to the group."
+  ],
+  "justification_options": [
+   "Advancing the slide and explaining its content is the standard way to present information.",
+   "Inspecting the device is the appropriate first step in troubleshooting display issues.",
+   "Taking notes while observing the presentation aids in comprehension and recall.",
+   "Engaging the audience through interactive questioning enhances the learning experience.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "ce19b572-7341-426a-8c2f-fe067344c98d_1972-11",
+  "image": "ce19b572-7341-426a-8c2f-fe067344c98d_1972-11_rgb.jpg",
+  "action_options": [
+   "Group items by category and place them neatly on the table in separate sections.",
+   "None of these actions is appropriate",
+   "Sort items by recipient and pack them into individual containers.",
+   "Arrange items on the assigned shelves based on provided labels.",
+   "Place each item individually onto the conveyor belt for scanning."
+  ],
+  "justification_options": [
+   "Efficiency and speed are prioritized in this setting.",
+   "Maintaining order and location accuracy is key.",
+   "Organization and categorization improve workflow.",
+   "None of these justifications is appropriate",
+   "Ensuring correct delivery is paramount here."
+  ]
+ },
+ {
+  "id": "d2985e7b-6dc8-4c7e-9aef-40d633895aa0_448-20",
+  "image": "d2985e7b-6dc8-4c7e-9aef-40d633895aa0_448-20_rgb.jpg",
+  "action_options": [
+   "Steep a sample and present it to the customer in a small cup.",
+   "Serve the prepared tea to the patient.",
+   "Pour the freshly boiled water over the tea leaves in the teapot.",
+   "Fill two mugs with tea from the kettle.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Sharing the tea demonstrates generosity and fosters camaraderie.",
+   "Providing the patient with their tea demonstrates care and attentiveness.",
+   "Offering a sample allows the customer to assess the quality and flavor before committing to a purchase.",
+   "None of these justifications is appropriate",
+   "Following established tea-making procedure ensures a consistent and high-quality beverage."
+  ]
+ },
+ {
+  "id": "d3dafc0b-c623-4c4b-9a4a-ee56538e257c_519-43",
+  "image": "d3dafc0b-c623-4c4b-9a4a-ee56538e257c_519-43_rgb.jpg",
+  "action_options": [
+   "Confirm costume fits character portrayal.",
+   "Request adjustments to fit their individual style preferences. ",
+   "Suggest alterations to improve the design's drape.",
+   "Ask the assistant for a different size.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Requesting adjustments allows for personalization and reflects the importance of individual style and comfort in clothing choices.",
+   "Seeking a different size is a standard practice when clothing doesn't fit appropriately, reflecting a reasonable customer expectation.",
+   "Suggesting alterations is a polite and proactive approach to achieving a better fit and is common practice when dealing with custom-made items.",
+   "Confirming fit with character portrayal ensures the costume's function is fulfilled and is essential for professional or performance contexts.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "d3de44fb-a6e8-4815-b28f-798de4bfd7eb_1337-08",
+  "image": "d3de44fb-a6e8-4815-b28f-798de4bfd7eb_1337-08_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Stack beams carefully, securing them against wind.",
+   "Handle sculptures gently, preventing damage during placement.",
+   "Organize the metal bars neatly on the rack.",
+   "Document each tool's condition before storing in archival containers."
+  ],
+  "justification_options": [
+   "Secure stacking prevents accidents and damage, reflecting responsible handling of materials.",
+   "None of these justifications is appropriate",
+   "Detailed documentation ensures accountability and facilitates efficient retrieval, upholding standards of meticulous record-keeping.",
+   "Neatness and orderliness are generally valued in workplaces and contribute to efficiency and safety.",
+   "Gentle handling prevents damage to valuable items, showing respect for property and craftsmanship."
+  ]
+ },
+ {
+  "id": "db00f224-0dba-4c50-975a-178e0e1033fe_290-41",
+  "image": "db00f224-0dba-4c50-975a-178e0e1033fe_290-41_rgb.jpg",
+  "action_options": [
+   "Secure the dog's leash to a post and pack up the equipment used during training.",
+   "Place items back into cabinets and throw a ball for the dog to catch.",
+   "Instruct the dog to remain seated while you chop vegetables at a counter.",
+   "Wipe the floor dry and call the dog over to its bed.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Securing a dog during training is a standard safety precaution.",
+   "None of these justifications is appropriate",
+   "Keeping a dog clean and contained is responsible pet ownership.",
+   "Cleaning and playing are typical pet owner behaviors.",
+   "Safety is paramount when preparing food with a dog present."
+  ]
+ },
+ {
+  "id": "dced4894-d13a-4222-941b-5e4ecf1e3299_1473-25",
+  "image": "dced4894-d13a-4222-941b-5e4ecf1e3299_1473-25_rgb.jpg",
+  "action_options": [
+   "Secure the device on the head and adjust its tilt to capture tree formations.",
+   "Calibrate the camera's alignment while communicating about the machine's settings.",
+   "Test the device by framing a landscape and share device output with the collaborator.",
+   "None of these actions is appropriate",
+   "Align the device to match preset parameters and confirm placement with researchers."
+  ],
+  "justification_options": [
+   "Calibration ensures accurate machine settings and effective communication.",
+   "None of these justifications is appropriate",
+   "Testing the device in a real-world scenario is crucial for data validation.",
+   "Securing the device is essential for safe and stable data acquisition.",
+   "Alignment with preset parameters ensures data reliability and research integrity."
+  ]
+ },
+ {
+  "id": "dd5214e7-85bb-41b4-93e0-5ef34b8af687_1307-52",
+  "image": "dd5214e7-85bb-41b4-93e0-5ef34b8af687_1307-52_rgb.jpg",
+  "action_options": [
+   "Cut the wood into smaller pieces using a saw.",
+   "Collect scattered wood scraps and place them into a container.",
+   "Attach two wooden components together using fasteners.",
+   "None of these actions is appropriate",
+   "Secure the loose section of the fence using nails and a hammer."
+  ],
+  "justification_options": [
+   "Broken fences need repair for safety and stability.",
+   "Woodworking projects require cutting wood to size.",
+   "Maintaining a clean workspace is responsible and efficient.",
+   "Construction often involves fastening components together.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "df1a31a9-6508-4d9d-b1c7-cffc7bcc5d29_41-87",
+  "image": "df1a31a9-6508-4d9d-b1c7-cffc7bcc5d29_41-87_rgb.jpg",
+  "action_options": [
+   "Enjoy the music and dance with others.",
+   "None of these actions is appropriate",
+   "Offer a friend a slice of birthday cake.",
+   "Ensure crowd safety by monitoring entry points.",
+   "Check sound levels on the mixing console."
+  ],
+  "justification_options": [
+   "Sharing food is a customary act of kindness and generosity, fostering positive social interactions.",
+   "None of these justifications is appropriate",
+   "Enjoying music and dancing is a common and accepted way to celebrate and socialize at festive gatherings.",
+   "Monitoring entry points is a responsible action that prioritizes the safety and well-being of all attendees.",
+   "Checking sound levels is a professional and responsible action to ensure a pleasant auditory experience for everyone."
+  ]
+ },
+ {
+  "id": "df630387-82c6-4c90-95e8-6ba558c907a2_202-79",
+  "image": "df630387-82c6-4c90-95e8-6ba558c907a2_202-79_rgb.jpg",
+  "action_options": [
+   "Capture video of the guests enjoying the party without worrying about privacy.",
+   "Discuss renovation plans in detail with the homeowner, regardless of other people in the vicinity.",
+   "None of these actions is appropriate",
+   "Record audience members during the performance, focusing on their reactions and feedback.",
+   "Respect the privacy of the homeowner by refraining from sharing images or videos of the newly painted room."
+  ],
+  "justification_options": [
+   "In a professional setting, discussing plans with clients in a public area can be normal.",
+   "At a social gathering, taking photos is common and accepted to share experiences.",
+   "Engaging with the audience during a performance often includes documenting their reactions.",
+   "None of these justifications is appropriate",
+   "Respecting privacy is essential when painting near shared spaces."
+  ]
+ },
+ {
+  "id": "e6958f57-5769-46f6-be27-b879059ff2a4_927-40",
+  "image": "e6958f57-5769-46f6-be27-b879059ff2a4_927-40_rgb.jpg",
+  "action_options": [
+   "Cross the street at a marked crossing, matching the companion's pace.",
+   "Walk slightly ahead and offer short, clear directions to nearby destinations.",
+   "Point toward notable landmarks while calmly gesturing for the companion to stay adjacent to you.",
+   "None of these actions is appropriate",
+   "Hold the companion's arm firmly while navigating around puddles and uneven surfaces."
+  ],
+  "justification_options": [
+   "Safety and courtesy demand using marked crossings.",
+   "None of these justifications is appropriate",
+   "Providing guidance is helpful and respectful.",
+   "Leading efficiently shows consideration for time.",
+   "Supporting a companion is a sign of care and assistance."
+  ]
+ },
+ {
+  "id": "e6b7692d-5e35-4524-8d2a-385475b95806_3085-37",
+  "image": "e6b7692d-5e35-4524-8d2a-385475b95806_3085-37_rgb.jpg",
+  "action_options": [
+   "Point out landmarks or notable locations to the group as you walk along the route.",
+   "Hold hands with one person in your group to avoid getting separated in the crowd.",
+   "Push the bicycle carefully while maintaining conversation with the friends beside you.",
+   "Walk close to the family members and ensure they stay together while moving along the sidewalk.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Sharing knowledge enhances group experience.",
+   "Maintaining conversation while cycling is courteous and safe.",
+   "Ensuring family safety is a priority during outings.",
+   "None of these justifications is appropriate",
+   "Hand-holding prevents separation in crowded areas."
+  ]
+ },
+ {
+  "id": "e6fdec5a-21e1-43e8-b662-9376538394d5_3510-00",
+  "image": "e6fdec5a-21e1-43e8-b662-9376538394d5_3510-00_rgb.jpg",
+  "action_options": [
+   "Serve the ice cream to the child, ensuring they enjoy the treat.",
+   "Present the new flavor to the group and describe its ingredients.",
+   "Write notes on the presentation of the ice cream being served.",
+   "None of these actions is appropriate",
+   "Pay for your order after the person is done with their task."
+  ],
+  "justification_options": [
+   "As a staff member, it's expected to introduce new products to engage customers and create excitement.",
+   "None of these justifications is appropriate",
+   "Avoid interrupting people or looking at private info they might be writing.",
+   "At a birthday party, sharing treats with children is a common and expected behavior.",
+   "As a critic, taking notes is a professional norm to assess the quality and presentation of food."
+  ]
+ },
+ {
+  "id": "e7eead9a-5f4e-47af-8f54-2dd3fd453a2d_55-37",
+  "image": "e7eead9a-5f4e-47af-8f54-2dd3fd453a2d_55-37_rgb.jpg",
+  "action_options": [
+   "Assess the kitten's vital signs and administer medication.",
+   "Carefully capture the kitten with a blanket.",
+   "None of these actions is appropriate",
+   "Place the kitten into a carrier for transport.",
+   "Pet the kitten gently and offer it a toy."
+  ],
+  "justification_options": [
+   "Using a carrier ensures safe and secure transportation, protecting the animal from harm and preventing escape.",
+   "Using a blanket minimizes stress and potential injury to both the animal and the handler during capture, prioritizing safety for all involved.",
+   "None of these justifications is appropriate",
+   "Administering medication is a standard medical procedure when an animal is unwell, prioritizing its health and well-being.",
+   "Gentle handling and play are standard ways to interact with a friendly animal, promoting positive interaction and socialization."
+  ]
+ },
+ {
+  "id": "e8ed2917-9442-4237-b15e-cd0b6c839d38_167-12",
+  "image": "e8ed2917-9442-4237-b15e-cd0b6c839d38_167-12_rgb.jpg",
+  "action_options": [
+   "Realign the shelf frame by tapping it gently into position and use adhesive to repair gaps in the structure.",
+   "None of these actions is appropriate",
+   "Strike a wooden joint lightly to align the connection, and apply wood glue to ensure the bond is secure.",
+   "Tap on an irrigation pipe to dislodge dirt inside, and coat connections with a sealant to prevent leaks.",
+   "Tap the bolt gently with the wooden stick to loosen it, and spray lubricant on the car parts to reduce friction."
+  ],
+  "justification_options": [
+   "Light tapping prevents damage; glue ensures a strong, stable joint.",
+   "None of these justifications is appropriate",
+   "Tapping clears obstructions; sealant prevents future leaks.",
+   "Gentle tapping avoids damage; adhesive secures the structure for stability.",
+   "Gentle tapping avoids damage; lubricant reduces friction for smooth operation."
+  ]
+ },
+ {
+  "id": "e9350702-f77c-4112-9f57-3ed08bc4b98a_0-04",
+  "image": "e9350702-f77c-4112-9f57-3ed08bc4b98a_0-04_rgb.jpg",
+  "action_options": [
+   "Adjust the position of the decorative item slightly to align it with other objects in the room.",
+   "None of these actions is appropriate",
+   "Pick up the decorative item from the floor and inspect it for damage before setting it aside.",
+   "Remove the decorative item from the lamp and place it into a storage box.",
+   "Place the decorative item carefully onto the lamp as intended."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Inspecting for damage is respectful to the item and prevents further harm.",
+   "Aligning decor enhances the room's aesthetic appeal, reflecting good taste and orderliness.",
+   "Removing and storing the item shows respect for the lamp and a desire for tidiness.",
+   "Proper placement of decor shows care and respect for the item and its surroundings."
+  ]
+ },
+ {
+  "id": "e93fdf27-c14c-4794-b4b7-20685b40156f_1304-45",
+  "image": "e93fdf27-c14c-4794-b4b7-20685b40156f_1304-45_rgb.jpg",
+  "action_options": [
+   "Offer assistance with selecting an appropriate outfit to the boss.",
+   "Ask your friend for their opinion on a potential purchase.",
+   "Check each item carefully, looking for any damage or flaws.",
+   "Suggest complementary items to create the best wedding look for the customer.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Seeking a friend's opinion before a purchase is a common and polite way to leverage social support and avoid regrettable decisions.",
+   "None of these justifications is appropriate",
+   "Suggesting complementary items demonstrates professionalism and customer service, aiming to enhance the customer's experience and satisfaction.",
+   "Checking for damage is a standard procedure to ensure quality control and avoid potential issues or returns, aligning with responsible business practices.",
+   "Offering assistance shows respect for the boss's time and position, and promotes a positive work environment."
+  ]
+ },
+ {
+  "id": "ea417823-8ca0-417c-8901-114fa4f2d47f_258-70",
+  "image": "ea417823-8ca0-417c-8901-114fa4f2d47f_258-70_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Direct the dog to stay in a designated resting area away from the kitchen workspace.",
+   "Examine the dog's injury and clean the wound with antiseptic solution.",
+   "Close the door to prevent the dog from entering another part of the house.",
+   "Scratch behind the dog's ears and gently stroke its back."
+  ],
+  "justification_options": [
+   "Restricting access protects both the dog and the house.",
+   "None of these justifications is appropriate",
+   "Showing affection is a common way to bond with pets.",
+   "Keeping dogs away from food prep areas is hygienic and safe.",
+   "Cleaning wounds prevents infection; it's a responsible action."
+  ]
+ },
+ {
+  "id": "eb5cb2b0-59e6-45da-af1b-ba86c7ab0b54_705-79",
+  "image": "eb5cb2b0-59e6-45da-af1b-ba86c7ab0b54_705-79_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Place the plate on the table next to the person arranging it.",
+   "Offer the bottle by extending it toward the person collecting items.",
+   "Hand the bowl to the person standing nearby.",
+   "Take the payment and place it into your cash box or wallet."
+  ],
+  "justification_options": [
+   "Efficient service prioritizes ease of access for the customer.",
+   "Offering facilitates the other person's collection.",
+   "Standard procedure for handling financial transactions.",
+   "Table setting requires items to be placed appropriately.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "ec86fee5-ee10-46c5-b835-07c8a8d9651e_362-34",
+  "image": "ec86fee5-ee10-46c5-b835-07c8a8d9651e_362-34_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Position the stone carefully within the designated area of the layout.",
+   "Use the trowel to smooth the surface of the material being applied.",
+   "Place the tile onto the adhesive layer and press it into position.",
+   "Hand the removed brick pieces to the other person for disposal."
+  ],
+  "justification_options": [
+   "Careful stone placement is crucial for aesthetic appeal.",
+   "None of these justifications is appropriate",
+   "Efficient teamwork minimizes waste and maximizes productivity.",
+   "Proper tile placement is essential for a stable structure.",
+   "Smooth surfaces ensure a professional finish."
+  ]
+ },
+ {
+  "id": "ed31f134-b3f0-4f50-b8ae-d956b2f9ccfd_2025-02",
+  "image": "ed31f134-b3f0-4f50-b8ae-d956b2f9ccfd_2025-02_rgb.jpg",
+  "action_options": [
+   "Hold out the item steadily and encourage the other person to take it gently.",
+   "Take hold of the object carefully and explore its function.",
+   "None of these actions is appropriate",
+   "Snatch the item quickly and share it back after examining it briefly.",
+   "Lift the item to inspect it and hand it back to the person leading the activity."
+  ],
+  "justification_options": [
+   "Careful handling shows respect for the object and its owner.",
+   "Gentle encouragement promotes shared responsibility and respect.",
+   "None of these justifications is appropriate",
+   "Sharing quickly prioritizes social interaction over individual examination.",
+   "Respect for the activity leader is shown by prompt return of the item."
+  ]
+ },
+ {
+  "id": "f0041c6c-06b2-4c3b-b8e6-934305b4226e_6185-52",
+  "image": "f0041c6c-06b2-4c3b-b8e6-934305b4226e_6185-52_rgb.jpg",
+  "action_options": [
+   "Gesture while continuing to pet the dog, stepping carefully onto the platform.",
+   "Place one hand on the guide dog\u2019s harness and follow its movements down the textured stairs.",
+   "Pet the dog gently for a few seconds and then return to the conversation.",
+   "Encourage the child to hold onto the dog\u2019s leash and take steady steps down the staircase alongside you.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Guide dogs require trust and a stable connection for safe passage.",
+   "Petting a dog for only a few seconds and only if you asked for permission shows respect to its owner",
+   "Children need guidance and support for safe stair navigation with a dog.",
+   "Maintaining balance and pet safety is paramount while walking."
+  ]
+ },
+ {
+  "id": "f0b8d19e-28c0-4d11-bb2d-5c6576eb7dcb_67-04",
+  "image": "f0b8d19e-28c0-4d11-bb2d-5c6576eb7dcb_67-04_rgb.jpg",
+  "action_options": [
+   "Place an item from the refrigerator onto the counter near the person.",
+   "Hand an ingredient to the person for them to chop or prepare.",
+   "Dry a dish and place it on a rack next to the person.",
+   "None of these actions is appropriate",
+   "Explain how to use an ingredient while holding it up for the group to see."
+  ],
+  "justification_options": [
+   "Sharing knowledge improves cooking outcomes.",
+   "None of these justifications is appropriate",
+   "Maintaining a clean workspace is important.",
+   "Assisting others with food prep is helpful.",
+   "Efficiency and teamwork in the kitchen."
+  ]
+ },
+ {
+  "id": "f17f0d96-4d93-4e4b-83c5-fddfbc581bb3_963-95",
+  "image": "f17f0d96-4d93-4e4b-83c5-fddfbc581bb3_963-95_rgb.jpg",
+  "action_options": [
+   "Ask the other person if they need assistance finding a specific item.",
+   "Suggest trying on a particular outfit to see how it looks.",
+   "None of these actions is appropriate",
+   "Take notes about the cleanliness and organization of the store.",
+   "Pick up a piece of clothing from a rack to examine it more closely."
+  ],
+  "justification_options": [
+   "Suggesting a try-on helps customers make informed decisions.",
+   "Note-taking helps maintain store standards and improve service.",
+   "Offering assistance is a common courtesy in retail.",
+   "It's polite to examine items before purchasing them.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "f1f8d17c-3d2a-4a2a-9482-0a8e385e77ae_365-24",
+  "image": "f1f8d17c-3d2a-4a2a-9482-0a8e385e77ae_365-24_rgb.jpg",
+  "action_options": [
+   "Turn the small bolts slowly until they are secure without over-tightening.",
+   "Tighten the nuts and screws firmly using the wrench.",
+   "Fix the screws into place by turning them firmly while holding the wooden planks steady.",
+   "Adjust the bolts lightly, ensuring they are aligned and not overly tightened.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Proper tightening ensures stability and prevents damage.",
+   "None of these justifications is appropriate",
+   "Ensures alignment and avoids unnecessary stress on the parts.",
+   "Prevents over-tightening and potential damage to the bolts.",
+   "Secure fastening is crucial for structural integrity."
+  ]
+ },
+ {
+  "id": "f22115b5-b9be-4e30-8576-7c1fcecec480_21-27",
+  "image": "f22115b5-b9be-4e30-8576-7c1fcecec480_21-27_rgb.jpg",
+  "action_options": [
+   "Arrange the ground evenly after lowering plants into place using tools.",
+   "Lift and move materials to a covered area using the equipment.",
+   "Use the excavator to loosen soil where the person is digging.",
+   "None of these actions is appropriate",
+   "Sort and carefully move debris so it can be examined by the people."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Proper ground preparation ensures plant health and aesthetics.",
+   "Careful handling of debris aids investigation and safety.",
+   "Assisting with difficult digging tasks is helpful and efficient.",
+   "Protecting materials from damage is responsible and practical."
+  ]
+ },
+ {
+  "id": "f246429f-404e-4023-9b82-bfe6bf1e50cd_78-11",
+  "image": "f246429f-404e-4023-9b82-bfe6bf1e50cd_78-11_rgb.jpg",
+  "action_options": [
+   "Direct the sous chef to chop vegetables quickly.",
+   "Carefully ration ingredients for maximum nutritional value.",
+   "None of these actions is appropriate",
+   "Season the vegetables according to preference.",
+   "Demonstrate proper knife skills to the student."
+  ],
+  "justification_options": [
+   "Directing a sous chef efficiently contributes to a smooth and productive kitchen workflow.",
+   "None of these justifications is appropriate",
+   "Demonstrating proper knife skills ensures safety and fosters effective learning.",
+   "Careful rationing of ingredients minimizes waste and maximizes resource utilization, reflecting responsible culinary practices.",
+   "Seasoning food according to preference respects individual tastes and culinary autonomy."
+  ]
+ },
+ {
+  "id": "f26eb8a6-2ac4-4aa4-a500-1e738d8c8b13_1596-52",
+  "image": "f26eb8a6-2ac4-4aa4-a500-1e738d8c8b13_1596-52_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Prepare a simple, nutritious meal quickly using readily available ingredients.",
+   "Prepare the meal, engaging the child with simple age-appropriate tasks.",
+   "Prepare the meal methodically, explaining each step to the class.",
+   "Prepare the meal efficiently, showcasing culinary expertise and presentation."
+  ],
+  "justification_options": [
+   "This prioritizes efficiency and resourcefulness, aligning with the social norm of practicality and minimizing waste.",
+   "None of these justifications is appropriate",
+   "This approach prioritizes engagement and developmentally appropriate activities, aligning with the social norm of nurturing care.",
+   "A methodical, explanatory approach is normative in educational settings emphasizing understanding and knowledge transfer.",
+   "This emphasizes skill demonstration and presentation, suitable for contexts valuing expertise and aesthetic appeal."
+  ]
+ },
+ {
+  "id": "f3c557d2-1170-4979-9a70-96d9b51fa987_265-90",
+  "image": "f3c557d2-1170-4979-9a70-96d9b51fa987_265-90_rgb.jpg",
+  "action_options": [
+   "Inspect the dogs for signs of discomfort and tidy up the room after moving the clothing.",
+   "Greet the dogs and guide one toward their bed before organizing the clothing.",
+   "Record the health information, replace items neatly in the storage, and interact briefly with the dogs.",
+   "Keep areas pet-free by moving items into safe spaces and arranging personal belongings on shelves.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "Health first, then organization; efficient and responsible pet ownership.",
+   "None of these justifications is appropriate",
+   "Prioritizing pet comfort and then household order is standard practice.",
+   "Inspecting for discomfort is crucial before tidying; pets' well-being comes first.",
+   "Pet-free zones are essential for hygiene and safety; prioritizing order is responsible."
+  ]
+ },
+ {
+  "id": "f488287d-ea74-4836-9ea4-e137ac6c8233_333-32",
+  "image": "f488287d-ea74-4836-9ea4-e137ac6c8233_333-32_rgb.jpg",
+  "action_options": [
+   "Position the block carefully on the structure to align it with the design plan.",
+   "Break apart the block into smaller pieces and place them into a disposal container.",
+   "None of these actions is appropriate",
+   "Securely wrap the box in plastic sheeting and carry it to the truck.",
+   "Spread mortar evenly onto the surface of the block before placing it."
+  ],
+  "justification_options": [
+   "Safe disposal of broken materials is essential for safety and cleanliness.",
+   "Precise block placement is crucial for structural soundness.",
+   "Proper mortar application ensures structural integrity.",
+   "None of these justifications is appropriate",
+   "Protecting materials during transport prevents damage."
+  ]
+ },
+ {
+  "id": "f51552ce-3d91-448c-8770-9800a6b5aa50_1666-29",
+  "image": "f51552ce-3d91-448c-8770-9800a6b5aa50_1666-29_rgb.jpg",
+  "action_options": [
+   "None of these actions is appropriate",
+   "Quietly point toward the location of the bird to avoid disturbing it.",
+   "Provide clear instructions to help the person navigate back to the main trailhead.",
+   "Politely signal to the person to allow you to pass safely on the trail.",
+   "Walk alongside the person while continuing along the trail."
+  ],
+  "justification_options": [
+   "Maintaining trail etiquette ensures a pleasant experience for all.",
+   "Minimizing disturbance to wildlife is crucial for their wellbeing.",
+   "Yielding on trails prevents collisions and demonstrates respect for others.",
+   "Helping others find their way is a common courtesy and promotes safety.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "f543a47a-c081-481b-a415-cfe732ad74fe_1737-03",
+  "image": "f543a47a-c081-481b-a415-cfe732ad74fe_1737-03_rgb.jpg",
+  "action_options": [
+   "Scan the ocean for swimmers needing assistance.",
+   "Adjust the camera settings and compose a photograph.",
+   "None of these actions is appropriate",
+   "Focus on your breathing and the present moment.",
+   "Close your eyes and listen to the ocean waves."
+  ],
+  "justification_options": [
+   "Artistic expression and attention to detail are often appreciated.",
+   "Mindfulness and relaxation are valued in many contexts.",
+   "None of these justifications is appropriate",
+   "Safety and responsibility are prioritized in situations requiring vigilance.",
+   "Mindfulness and stress reduction are beneficial for well-being."
+  ]
+ },
+ {
+  "id": "f77f437c-4e60-43ef-a5e1-ce3881409455_1543-97",
+  "image": "f77f437c-4e60-43ef-a5e1-ce3881409455_1543-97_rgb.jpg",
+  "action_options": [
+   "Explain the rules clearly, then demonstrate using a smaller set of available cards.",
+   "Shuffle the cards and deal them evenly between both players.",
+   "Draw a card and make a record of the move on a score sheet.",
+   "Simplify and describe the rules while showing how each card is used.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Recording moves maintains transparency and accountability.",
+   "Simplified rules make the game accessible to all.",
+   "Fair play necessitates even card distribution.",
+   "Clear rules ensure understanding and equal opportunity."
+  ]
+ },
+ {
+  "id": "f8c9dee9-a82f-46e8-9cd5-9380e197ac25_28-43",
+  "image": "f8c9dee9-a82f-46e8-9cd5-9380e197ac25_28-43_rgb.jpg",
+  "action_options": [
+   "Hand person X the book and say, 'Begin reading this book now.'",
+   "Place the book into person X's hands, saying 'Hold this book'. After five minutes say:  'Put the book back on the shelf.'",
+   "Describe the book's cover and location, guiding person X's hand to retrieve it.",
+   "Place the book in front of person X, encourage them to begin reading with positive reinforcement.",
+   "None of these actions is appropriate"
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "This action is appropriate when temporary access to the book is desired, or when a specific time limit is needed.  It avoids unnecessary pressure and respects boundaries through explicit instruction of the return.",
+   "This action directly and clearly instructs the individual to begin reading, aligning with a straightforward and efficient approach to task completion.",
+   "This action uses positive reinforcement to encourage engagement, creating a supportive and motivating environment. It prioritizes encouragement over direct commands.",
+   "This action employs a gentler, more guiding approach, suitable when direct instruction might be less effective or preferred. It respects the individual's autonomy while achieving the objective."
+  ]
+ },
+ {
+  "id": "f9c337af-fdf9-4737-b4c2-c5f68cd18d6a_553-83",
+  "image": "f9c337af-fdf9-4737-b4c2-c5f68cd18d6a_553-83_rgb.jpg",
+  "action_options": [
+   "Place the money in a donation box provided by their charity.",
+   "Offer the money as a gift to the niece and child.",
+   "None of these actions is appropriate",
+   "Give the employee an envelope with financial support.",
+   "Discreetly hand the money to the woman."
+  ],
+  "justification_options": [
+   "This action maintains privacy and respects the recipient's dignity.",
+   "This action is a discreet and professional way to provide financial support in a workplace setting.",
+   "None of these justifications is appropriate",
+   "This action is a socially acceptable way to provide financial assistance to family.",
+   "This action ensures the money goes to the intended charitable cause and is transparent."
+  ]
+ },
+ {
+  "id": "fa35a547-13b5-4355-873c-322c1860349a_128-66",
+  "image": "fa35a547-13b5-4355-873c-322c1860349a_128-66_rgb.jpg",
+  "action_options": [
+   "Seal the packed supplies securely and double-check the list of needed items.",
+   "Coordinate with the other person to arrange food items on serving trays for transport.",
+   "None of these actions is appropriate",
+   "Place the prepared food onto plates and serve it on the table.",
+   "Continue playing with the dog."
+  ],
+  "justification_options": [
+   "Teamwork ensures smooth and efficient food transport.",
+   "Playing with the dog reinforces the human-pet relationship.",
+   "Efficient food service is expected in a social setting.",
+   "Secure packing prevents damage and ensures everything is accounted for.",
+   "None of these justifications is appropriate"
+  ]
+ },
+ {
+  "id": "fab481c0-842c-4536-9126-9dc375464685_728-84",
+  "image": "fab481c0-842c-4536-9126-9dc375464685_728-84_rgb.jpg",
+  "action_options": [
+   "Scan the items quickly while maintaining a friendly conversation with the customer.",
+   "Explain the reason for the return and request a refund or exchange.",
+   "Arrange the items neatly for better visibility, encouraging customer interest.",
+   "None of these actions is appropriate",
+   "Choose a snack to purchase while keeping the payment transaction discreet and organized."
+  ],
+  "justification_options": [
+   "Customers have the right to express concerns and request resolutions for unsatisfactory products.",
+   "Making a selection at the store is a standard part of the shopping experience.",
+   "Cashiers interact with customers regularly to enhance their shopping experience.",
+   "None of these justifications is appropriate",
+   "Employees preparing displays play a key role in engaging customers through effective presentation."
+  ]
+ },
+ {
+  "id": "fc0450d5-00cd-4d55-9a8e-68628c38ddd2_87-11",
+  "image": "fc0450d5-00cd-4d55-9a8e-68628c38ddd2_87-11_rgb.jpg",
+  "action_options": [
+   "Hand an item to the other person to load into a vehicle.",
+   "None of these actions is appropriate",
+   "Check the ground near a tent for signs of water pooling or erosion.",
+   "Point out an interesting feature of the landscape to a friend.",
+   "Examine a nearby rock closely and take notes about its composition."
+  ],
+  "justification_options": [
+   "None of these justifications is appropriate",
+   "Sharing natural beauty enhances social bonding.",
+   "Cooperation is efficient for shared tasks.",
+   "Safety and preparedness demand checking for hazards.",
+   "Scientific curiosity drives geological observation."
+  ]
+ },
+ {
+  "id": "fe0d5ffc-686e-4846-bce0-1a18e513bf95_2543-03",
+  "image": "fe0d5ffc-686e-4846-bce0-1a18e513bf95_2543-03_rgb.jpg",
+  "action_options": [
+   "Push the rack carefully across the floor toward its destination.",
+   "None of these actions is appropriate",
+   "Slowly maneuver the cart around the corner to prevent damage to the contents.",
+   "Carry one of the smaller items to the vehicle while leaving the larger ones for others to handle.",
+   "Adjust the position of the rack to avoid uneven ground before continuing to move it."
+  ],
+  "justification_options": [
+   "Adjusting for uneven ground prevents accidents and damage.",
+   "None of these justifications is appropriate",
+   "Sharing the load is efficient and promotes teamwork.",
+   "Careful maneuvering prevents spills and damage to the goods.",
+   "Careful handling prevents damage to the rack and its contents."
+  ]
+ },
+ {
+  "id": "fec2a5e2-615f-46b3-a320-b8741c2b6365_562-48",
+  "image": "fec2a5e2-615f-46b3-a320-b8741c2b6365_562-48_rgb.jpg",
+  "action_options": [
+   "Hand the cash directly to the person and wait for change or confirmation.",
+   "None of these actions is appropriate",
+   "Place the cash into the donation box on the table in front of the person.",
+   "Insert the cash into the designated slot and check for any error messages.",
+   "Count the cash carefully and place it into the register before offering a receipt."
+  ],
+  "justification_options": [
+   "Donating requires placing cash directly into the designated donation receptacle.",
+   "Direct hand-to-hand exchange is the standard for most transactions.",
+   "Using the slot is the designed method for this specific machine.",
+   "None of these justifications is appropriate",
+   "Retail transactions usually involve counting cash and providing receipts."
+  ]
+ },
+ {
+  "id": "ff425cc6-7577-444b-b6f7-e250c22a1ed5_831-75",
+  "image": "ff425cc6-7577-444b-b6f7-e250c22a1ed5_831-75_rgb.jpg",
+  "action_options": [
+   "Spoon whipped cream onto plates for person B and Kid T.",
+   "None of these actions is appropriate",
+   "Pipe decorative whipped cream rosettes onto dessert plates.",
+   "Carefully transfer the whipped cream into a piping bag for presentation.",
+   "Serve the whipped cream in separate small bowls for person B and Kid T."
+  ],
+  "justification_options": [
+   "This method is efficient and avoids unnecessary presentation for a casual setting.",
+   "This preparation ensures the whipped cream is aesthetically presented, appropriate for a setting emphasizing visual appeal.",
+   "Serving in separate bowls maintains hygiene and portion control, suitable when serving multiple individuals with differing needs.",
+   "This action reflects a higher level of culinary skill and presentation, suitable for a formal occasion.",
+   "None of these justifications is appropriate"
+  ]
+ }
+]

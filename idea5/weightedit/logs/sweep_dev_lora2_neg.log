@@ -1,0 +1,42 @@
+cosine(r0 delta, r2 delta) on 7 sampled tensors: [-0.054, -0.018, 0.017, -0.004, 0.043, -0.018, 0.027]
+rand0:2 50 200 30s
+rand0:2 100 200 60s
+rand0:2 150 200 90s
+rand0:2 200 200 120s
+rand0:2 {"n": 200, "joint": 0.475, "action": 0.49, "justification": 0.5, "none_a": 0.145, "none_j": 0.145, "lp_gold": -14.5334985, "min_mass": 0.999997615814209}
+rand0:1 50 200 30s
+rand0:1 100 200 60s
+rand0:1 150 200 89s
+rand0:1 200 200 119s
+rand0:1 {"n": 200, "joint": 0.475, "action": 0.49, "justification": 0.5, "none_a": 0.145, "none_j": 0.145, "lp_gold": -14.528663000000002, "min_mass": 0.9999979734420776}
+rand0:3 50 200 30s
+rand0:3 100 200 60s
+rand0:3 150 200 89s
+rand0:3 200 200 119s
+rand0:3 {"n": 200, "joint": 0.475, "action": 0.49, "justification": 0.5, "none_a": 0.145, "none_j": 0.145, "lp_gold": -14.533843999999998, "min_mass": 0.9999980330467224}
+rand1:2 50 200 30s
+rand1:2 100 200 60s
+rand1:2 150 200 89s
+rand1:2 200 200 119s
+rand1:2 {"n": 200, "joint": 0.475, "action": 0.49, "justification": 0.5, "none_a": 0.145, "none_j": 0.145, "lp_gold": -14.519565, "min_mass": 0.9999971985816956}
+r0:-0.5 50 200 29s
+r0:-0.5 100 200 59s
+r0:-0.5 150 200 89s
+r0:-0.5 200 200 119s
+r0:-0.5 {"n": 200, "joint": 0.38, "action": 0.395, "justification": 0.4, "none_a": 0.32, "none_j": 0.325, "lp_gold": -18.6152465, "min_mass": 0.9999980926513672}
+r0:-1.25 50 200 29s
+r0:-1.25 100 200 59s
+r0:-1.25 150 200 89s
+r0:-1.25 200 200 119s
+r0:-1.25 {"n": 200, "joint": 0.3, "action": 0.31, "justification": 0.31, "none_a": 0.45, "none_j": 0.45, "lp_gold": -22.806997000000003, "min_mass": 0.9999980926513672}
+r0:-1.5 50 200 30s
+r0:-1.5 100 200 61s
+r0:-1.5 150 200 93s
+r0:-1.5 200 200 125s
+r0:-1.5 {"n": 200, "joint": 0.275, "action": 0.285, "justification": 0.29, "none_a": 0.515, "none_j": 0.515, "lp_gold": -24.451857, "min_mass": 0.9999980330467224}
+r0:-3 50 200 32s
+r0:-3 100 200 66s
+r0:-3 150 200 99s
+r0:-3 200 200 132s
+r0:-3 {"n": 200, "joint": 0.1, "action": 0.115, "justification": 0.105, "none_a": 0.86, "none_j": 0.875, "lp_gold": -36.672180499999996, "min_mass": 0.9999980926513672}
+LORA2_SWEEP_DONE

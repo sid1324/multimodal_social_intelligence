@@ -1,0 +1,41 @@
+delta Frobenius norms (layer 0, alpha=1): {'self_attn.q_proj.weight': 0.0216, 'self_attn.v_proj.weight': 0.0112, 'self_attn.k_proj.weight': 0.0107, 'mlp.down_proj.weight': 0.0229, 'self_attn.o_proj.weight': 0.0226, 'mlp.up_proj.weight': 0.0378, 'mlp.gate_proj.weight': 0.0375}
+rounding if merged in bf16: [{"tensor": "language_model.model.layers.9.self_attn.v_proj.weight", "delta_fro": 0.01171234529465437, "weight_fro": 59.85972595214844, "bf16_realized_fro": 0.005339231342077255, "bf16_cosine": 0.34533374327785926, "bf16_entries_changed": 0.0482025146484375}, {"tensor": "language_model.model.layers.9.self_attn.q_proj.weight", "delta_fro": 0.02193623222410679, "weight_fro": 99.79886627197266, "bf16_realized_fro": 0.009713643230497837, "bf16_cosine": 0.3330517822115019, "bf16_entries_changed": 0.055013835430145264}, {"tensor": "language_model.model.layers.9.self_attn.o_proj.weight", "delta_fro": 0.022203044965863228, "weight_fro": 104.98848724365234, "bf16_realized_fro": 0.009378325194120407, "bf16_cosine": 0.31778815199553373, "bf16_entries_changed": 0.05247986316680908}]
+alpha 0.5 50 200 28s
+alpha 0.5 100 200 57s
+alpha 0.5 150 200 85s
+alpha 0.5 200 200 113s
+0.5 {"n": 200, "joint": 0.53, "action": 0.545, "justification": 0.545, "none_a": 0.05, "none_j": 0.055, "lp_gold": -12.465475999999999, "min_mass": 0.9999980926513672}
+alpha 1 50 200 28s
+alpha 1 100 200 56s
+alpha 1 150 200 84s
+alpha 1 200 200 112s
+1.0 {"n": 200, "joint": 0.545, "action": 0.555, "justification": 0.56, "none_a": 0.035, "none_j": 0.035, "lp_gold": -12.13554, "min_mass": 0.9999969005584717}
+alpha 2 50 200 28s
+alpha 2 100 200 57s
+alpha 2 150 200 85s
+alpha 2 200 200 113s
+2.0 {"n": 200, "joint": 0.55, "action": 0.56, "justification": 0.57, "none_a": 0.01, "none_j": 0.015, "lp_gold": -11.7247415, "min_mass": 0.9999979734420776}
+alpha 3 50 200 28s
+alpha 3 100 200 57s
+alpha 3 150 200 85s
+alpha 3 200 200 113s
+3.0 {"n": 200, "joint": 0.53, "action": 0.555, "justification": 0.555, "none_a": 0.0, "none_j": 0.0, "lp_gold": -11.744323, "min_mass": 0.9999969601631165}
+alpha -1 50 200 28s
+alpha -1 100 200 57s
+alpha -1 150 200 85s
+alpha -1 200 200 114s
+-1.0 {"n": 200, "joint": 0.345, "action": 0.355, "justification": 0.35, "none_a": 0.385, "none_j": 0.385, "lp_gold": -20.946088500000002, "min_mass": 0.9999979734420776}
+alpha -2 50 200 28s
+alpha -2 100 200 57s
+alpha -2 150 200 85s
+alpha -2 200 200 114s
+-2.0 {"n": 200, "joint": 0.22, "action": 0.23, "justification": 0.23, "none_a": 0.65, "none_j": 0.65, "lp_gold": -28.3878605, "min_mass": 0.9999980330467224}
+ alpha  joint    act   just  noneA  noneJ  lpgold  fix/brk
+  base  0.475  0.490  0.500  0.145  0.145 -14.536   0/0  
+   0.5  0.530  0.545  0.545  0.050  0.055 -12.465  12/1  
+     1  0.545  0.555  0.560  0.035  0.035 -12.136  15/1  
+     2  0.550  0.560  0.570  0.010  0.015 -11.725  21/6  
+     3  0.530  0.555  0.555  0.000  0.000 -11.744  20/9  
+    -1  0.345  0.355  0.350  0.385  0.385 -20.946   2/28 
+    -2  0.220  0.230  0.230  0.650  0.650 -28.388   6/57 
+LORA_SWEEP_DONE
